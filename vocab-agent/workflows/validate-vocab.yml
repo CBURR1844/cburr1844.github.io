@@ -1,0 +1,26 @@
+# Copy this file to .github/workflows/validate-vocab.yml in your fork.
+name: Validate Domain Vocabulary
+
+on:
+  pull_request:
+    paths:
+      - "vocab/**"
+      - "vocab-agent/**"
+  push:
+    branches: [main]
+    paths:
+      - "vocab/**"
+      - "vocab-agent/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate schema, duplicates, and related_terms
+        run: PYTHONDONTWRITEBYTECODE=1 ./vocab-agent/scripts/vocab-agent validate
+      - name: Run unit tests
+        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s vocab-agent/tests -v

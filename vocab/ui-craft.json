@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.2.0",
+  "domain": "ui-craft",
+  "title": "UI Polish & Craft",
+  "description": "High-leverage CSS and interaction details that separate polished apps from generic AI layouts.",
+  "terms": [
+    {
+      "id": "craft.scrim",
+      "term": "Scrim",
+      "domain": "ui-craft",
+      "definition": "A semi-transparent dark or tinted layer placed between busy background imagery and foreground text so headlines stay effortlessly readable.",
+      "aliases": [
+        "dark shade behind text",
+        "overlay tint for readability",
+        "gradient fade under headline",
+        "backdrop dim"
+      ],
+      "prompt_phrase": "Place a dark linear-gradient scrim over the hero photo behind white text so contrast stays above WCAG AA (4.5:1) across every viewport.",
+      "use_when": "Text, titles, or buttons placed over photos, video loops, or animated backgrounds.",
+      "avoid_when": "Solid clean backgrounds that already pass contrast without extra layers.",
+      "real_examples": [
+        "Netflix & Apple TV: title cards over posters",
+        "Spotify: album header gradient fade",
+        "ADHD Hub hero over animated ASCII aurora"
+      ],
+      "swatch": "chiaroscuro",
+      "demo_widget": "scrim",
+      "related_terms": [
+        "cmp.modal-dialog",
+        "ui.glassmorphism",
+        "craft.focus-ring"
+      ],
+      "examples": [
+        "Toggle the scrim inside this card to see text legibility snap instantly.",
+        "Say scrim instead of 'put a see-through black box under the white words'."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Scrim_(lighting)"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-21"
+    },
+    {
+      "id": "craft.affordance",
+      "term": "Affordance",
+      "domain": "ui-craft",
+      "definition": "Visual cues on an element (border, arrow, cursor, hover lift, shadow) that tell a visitor at a glance that it can be clicked, dragged, or typed into.",
+      "aliases": [
+        "looks clickable",
+        "visual click clue",
+        "button cue",
+        "clear interactive look"
+      ],
+      "prompt_phrase": "Give every interactive card clear affordance: subtle border contrast, hover border shift, slight lift, and a trailing arrow label.",
+      "use_when": "Cards, links inside prose, sliders, drag handles, and primary action buttons.",
+      "avoid_when": "Non-interactive labels (do not style plain stats like clickable pill buttons).",
+      "real_examples": [
+        "iOS switches & tactile buttons",
+        "Stripe docs: hover-lifted cards with arrows",
+        "YouTube thumbnail hover previews"
+      ],
+      "swatch": "skeuo",
+      "demo_widget": "affordance",
+      "related_terms": [
+        "ui.skeuomorphism",
+        "craft.focus-ring",
+        "ui.visual-hierarchy"
+      ],
+      "examples": [
+        "Flat text without underline or arrow lacks affordance; users skip clicking it.",
+        "Compare the dead tile vs. hover-lifted button inside this card."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Affordance"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-21"
+    },
+    {
+      "id": "craft.optimistic-ui",
+      "term": "Optimistic UI",
+      "domain": "ui-craft",
+      "definition": "Updating the screen immediately when a user clicks an action, assuming the server succeeds, then quietly rolling back with a notice if it fails.",
+      "aliases": [
+        "instant button update",
+        "updates before server finishes",
+        "zero-lag like button",
+        "snappy local state"
+      ],
+      "prompt_phrase": "Use optimistic UI for the toggle button: update state and counter immediately on click, then roll back with an error toast if the API fails.",
+      "use_when": "Likes, bookmarks, checkboxes, status flips, and chat sends with high success rates.",
+      "avoid_when": "Payments, irreversible deletes, or legal confirmations that require server proof first.",
+      "real_examples": [
+        "X / Instagram: instant heart toggle",
+        "Todoist / Apple Reminders: checkbox snap",
+        "Slack / iMessage: immediate message bubble"
+      ],
+      "swatch": "easing",
+      "demo_widget": "optimistic",
+      "related_terms": [
+        "cmp.toast",
+        "cmp.skeleton-loader",
+        "mot.easing-curves"
+      ],
+      "examples": [
+        "Click both heart buttons inside this card to feel optimistic UI vs. 800ms wait.",
+        "Always add rollback handling so failed optimistic updates never lie to the user."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Optimistic_concurrency_control"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-21"
+    },
+    {
+      "id": "craft.progressive-disclosure",
+      "term": "Progressive Disclosure",
+      "domain": "ui-craft",
+      "definition": "Keeping screens calm by showing only the core choices first and tucking rare or advanced settings behind a click, accordion, or details drawer.",
+      "aliases": [
+        "hide advanced stuff until clicked",
+        "expandable options",
+        "keep it simple first",
+        "clean accordion settings"
+      ],
+      "prompt_phrase": "Apply progressive disclosure: display the primary controls up front and collapse advanced CLI flags inside a native <details> block.",
+      "use_when": "Settings screens, search filters, onboarding forms, and dev docs serving beginners and pros.",
+      "avoid_when": "Hiding the single primary action or key pricing facts users always need.",
+      "real_examples": [
+        "macOS Print dialog (Show Details)",
+        "Gmail search advanced filter tray",
+        "The CLI block at the bottom of this page"
+      ],
+      "swatch": "bento",
+      "demo_widget": "disclosure",
+      "related_terms": [
+        "cmp.drawer",
+        "cmp.command-palette",
+        "ui.negative-space"
+      ],
+      "examples": [
+        "Progressive disclosure prevents beginners from abandoning crowded dashboards.",
+        "Use native HTML <details>/<summary> for zero-JS accessible disclosure."
+      ],
+      "sources": [
+        "https://www.nngroup.com/articles/progressive-disclosure/"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-21"
+    },
+    {
+      "id": "craft.tabular-nums",
+      "term": "Tabular Numerals",
+      "domain": "ui-craft",
+      "definition": "CSS font setting (font-variant-numeric: tabular-nums) giving every digit identical width so live counters, timers, and pricing columns stop jittering.",
+      "aliases": [
+        "stop numbers from jumping",
+        "fixed width numbers",
+        "aligned price columns",
+        "tabular-nums"
+      ],
+      "prompt_phrase": "Apply font-variant-numeric: tabular-nums to all timers, counters, and pricing tables so columns stay vertically aligned without horizontal jitter.",
+      "use_when": "Timers, stopwatches, financial tables, stock tickers, and live scoreboards.",
+      "avoid_when": "Long narrative prose sentences where proportional digits read more naturally.",
+      "real_examples": [
+        "iOS Stopwatch & Clock app",
+        "Stripe invoices & pricing tables",
+        "TradingView & Yahoo Finance tickers"
+      ],
+      "swatch": "swiss",
+      "demo_widget": "tabular",
+      "related_terms": [
+        "ui.swiss-grid",
+        "cmp.skeleton-loader",
+        "ui.visual-hierarchy"
+      ],
+      "examples": [
+        "Watch both ticking counters inside this card: tabular-nums stays locked straight.",
+        "One CSS line fixes jittery countdown clocks across every proportional font."
+      ],
+      "sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-21"
+    },
+    {
+      "id": "craft.focus-ring",
+      "term": "Focus Ring",
+      "domain": "ui-craft",
+      "definition": "A high-contrast outline triggered only for keyboard navigation (:focus-visible), showing Tab users exactly which button or link is active.",
+      "aliases": [
+        "keyboard highlight outline",
+        "tab selection ring",
+        "focus-visible border",
+        "accessibility outline"
+      ],
+      "prompt_phrase": "Never disable outline globally; style :focus-visible with a 2px high-contrast accent ring and 3px offset for clean keyboard navigation.",
+      "use_when": "Every button, link, input, chip, modal close button, and interactive card.",
+      "avoid_when": "Mouse clicks (:focus-visible automatically hides the ring for pointer clicks).",
+      "real_examples": [
+        "GitHub & Linear keyboard focus outlines",
+        "macOS system focus rings",
+        "Every control on this page"
+      ],
+      "swatch": "rim-light",
+      "demo_widget": "focus-ring",
+      "related_terms": [
+        "craft.affordance",
+        "cmp.command-palette",
+        "cmp.modal-dialog"
+      ],
+      "examples": [
+        "Press Tab inside this card to see :focus-visible light up only keyboard targets.",
+        "Replacing :focus with :focus-visible keeps mouse clicks crisp and keyboard use accessible."
+      ],
+      "sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus-visible"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-21"
+    },
+    {
+      "id": "craft.above-the-fold",
+      "term": "Above the Fold & Sticky Header",
+      "domain": "ui-craft",
+      "definition": "Placing the core headline and primary action inside the opening viewport (390x664 on phones) and pinning a slim navigation bar while scrolling.",
+      "aliases": [
+        "visible without scrolling",
+        "pinned top nav bar",
+        "first screen fit",
+        "sticky bar"
+      ],
+      "prompt_phrase": "Keep the value proposition and primary CTA strictly above the fold on 390x664 mobile and 1440x900 desktop; use a compact position: sticky header.",
+      "use_when": "Landing pages, app home screens, documentation hubs, and mobile shopping filters.",
+      "avoid_when": "Stacking giant sticky banners that steal 25% of a small phone viewport.",
+      "real_examples": [
+        "Stripe & Vercel landing heroes",
+        "MDN Docs sticky section bar",
+        "YouTube mobile top bar"
+      ],
+      "swatch": "parallax",
+      "demo_widget": "sticky",
+      "related_terms": [
+        "ui.visual-hierarchy",
+        "cmp.bottom-sheet",
+        "ui.negative-space"
+      ],
+      "examples": [
+        "Scroll the mini phone frame inside this card to see a sticky header hold its spot.",
+        "Always check 390x664 (browser chrome subtracted), not only 390x844 full screen."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Above_the_fold",
+        "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-21"
+    }
+  ]
+}

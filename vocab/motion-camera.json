@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.2.0",
+  "domain": "motion-camera",
+  "title": "Motion & Camera",
+  "description": "Animation timing, camera movement, and transition words that turn stiff slides into fluid motion.",
+  "terms": [
+    {
+      "id": "mot.easing-curves",
+      "term": "Easing Curves",
+      "domain": "motion-camera",
+      "definition": "Acceleration profiles (like ease-out or spring physics) that control how motion starts and settles instead of sliding at flat robotic speed.",
+      "aliases": [
+        "smooth snappy motion",
+        "not robotic linear movement",
+        "natural slide speed",
+        "cubic-bezier"
+      ],
+      "prompt_phrase": "Use snappy cubic-bezier ease-out transitions (240ms to 360ms) with gentle settle and zero linear robotic sliding; respect prefers-reduced-motion.",
+      "swatch": "easing",
+      "related_terms": [
+        "mot.smear-frames",
+        "mot.parallax",
+        "mot.kinetic-typography"
+      ],
+      "examples": [
+        "Instead of 'make it glide nicely instead of stopping dead', specify an ease-out easing curve.",
+        "One shared easing curve keeps drawers, tabs, and modals feeling like one app."
+      ],
+      "sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Drawers, modals, tab switches, hover states, and every UI transition that mimics real weight.",
+      "avoid_when": "Progress bars or spinning loaders that should move at steady linear speed.",
+      "real_examples": [
+        "iOS sheet spring settle",
+        "Stripe checkout card reveal",
+        "CSS cubic-bezier(0.22, 1, 0.36, 1)"
+      ],
+      "preview_img": "../assets/shots/brain-kata-b2-today.jpg",
+      "preview_caption": "Brain Kata (ADHD app) · smooth native card transitions"
+    },
+    {
+      "id": "mot.smear-frames",
+      "term": "Smear Frames",
+      "domain": "motion-camera",
+      "definition": "Brief stretched or ghosted between-frames in animation that convey explosive speed across 1 to 3 frames without blurring the whole shot.",
+      "aliases": [
+        "stretched fast cartoon motion",
+        "anime punch blur lines",
+        "speed stretch frame",
+        "action squash and stretch"
+      ],
+      "prompt_phrase": "Hand-drawn animation smear frames during rapid swings and dashes to sell snappy momentum while keeping resting poses sharp.",
+      "swatch": "smear",
+      "related_terms": [
+        "art.cel-shading",
+        "mot.easing-curves",
+        "mot.panning-shot"
+      ],
+      "examples": [
+        "Say smear frames instead of 'stretch the character out for a split second when they swing'.",
+        "Smear frames hit harder in 2D timing games than generic digital motion blur."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smear_frame"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "2D timing games, fast sword/punch arcs, cartoon dashes, and snappy short clips.",
+      "avoid_when": "Corporate explainer videos or UI buttons where distorted shapes feel sloppy.",
+      "real_examples": [
+        "Looney Tunes & Samurai Jack swings",
+        "Cuphead boss attacks",
+        "Gate Relay katana slash timing"
+      ],
+      "preview_img": "../assets/shots/gate-relay-2.jpg",
+      "preview_caption": "Gate Relay (ADHD app) · fast katana windup frame"
+    },
+    {
+      "id": "mot.parallax",
+      "term": "Parallax Depth",
+      "domain": "motion-camera",
+      "definition": "Layered motion where foreground items scroll or pan faster than distant backgrounds, creating immediate depth on a flat screen.",
+      "aliases": [
+        "layered scrolling depth",
+        "background moves slower",
+        "3D layered scroll effect",
+        "foreground drift"
+      ],
+      "prompt_phrase": "Subtle multi-layer parallax depth as the user scrolls, moving foreground cards slightly faster than the dimmed background canvas.",
+      "swatch": "parallax",
+      "related_terms": [
+        "mot.easing-curves",
+        "mot.panning-shot",
+        "ui.glassmorphism"
+      ],
+      "examples": [
+        "Use parallax depth instead of 'make the layers drift at different speeds while scrolling'.",
+        "Keep parallax subtle so scrolling never triggers motion sickness."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Parallax_scrolling"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Storytelling landing pages, 2D side-scrollers, and subtle layered depth hero scenes.",
+      "avoid_when": "Text-heavy docs or mobile pages where heavy scroll handlers cause jank.",
+      "real_examples": [
+        "Apple AirPods Pro scroll stories",
+        "Hollow Knight layered caverns",
+        "Firewatch parallax hills"
+      ]
+    },
+    {
+      "id": "mot.rack-focus",
+      "term": "Rack Focus",
+      "domain": "motion-camera",
+      "definition": "Shifting sharp camera focus smoothly from a foreground object to a background subject (or back) to steer the viewer's eye without cutting.",
+      "aliases": [
+        "shift blur from front to back",
+        "focus pull",
+        "blur foreground reveal background",
+        "depth focus switch"
+      ],
+      "prompt_phrase": "Smooth cinematic rack focus pulling sharpness from the foreground hand directly onto the neon-lit subject behind it.",
+      "swatch": "rack-focus",
+      "related_terms": [
+        "mot.dolly-zoom",
+        "mot.panning-shot",
+        "ui.visual-hierarchy"
+      ],
+      "examples": [
+        "Ask for a rack focus instead of 'start blurry in back and snap clear on the product'.",
+        "Rack focus works cleanly for opening shots when introducing two competing ideas."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rack_focus"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Opening video shots that shift attention between two characters, props, or product angles.",
+      "avoid_when": "Fast tutorial cuts where blur stalls reading on screen text or code.",
+      "real_examples": [
+        "Cinema dialogue over-the-shoulder pulls",
+        "iPhone Cinematic Mode",
+        "Product unboxing reveals"
+      ]
+    },
+    {
+      "id": "mot.panning-shot",
+      "term": "Panning Shot",
+      "domain": "motion-camera",
+      "definition": "Rotating or tracking a camera horizontally alongside a moving subject so the subject stays sharp while the background streaks past in motion blur.",
+      "aliases": [
+        "car side motion blur shot",
+        "camera follows sideways",
+        "whip pan",
+        "speeding background blur"
+      ],
+      "prompt_phrase": "Low-angle horizontal panning shot tracking a sharp foreground vehicle against directional motion-blurred background streaks.",
+      "swatch": "panning",
+      "related_terms": [
+        "mot.smear-frames",
+        "mot.parallax",
+        "mot.rack-focus"
+      ],
+      "examples": [
+        "Say panning shot instead of 'keep the car clear while the road streaks blurry sideways'.",
+        "Panning shots convey speed immediately in hero banners and launch clips."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panning_(camera)"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Automotive clips, running subjects, sports highlights, and energetic launch banners.",
+      "avoid_when": "Static product comparisons where motion blur hides fine specs.",
+      "real_examples": [
+        "F1 & WRC tracking car photos",
+        "Speed-blurred motorsport hero shots",
+        "Action movie hallway pans"
+      ]
+    },
+    {
+      "id": "mot.dolly-zoom",
+      "term": "Dolly Zoom",
+      "domain": "motion-camera",
+      "definition": "Moving the camera closer while zooming out (or the reverse) so the subject stays one size while the background warps dramatically.",
+      "aliases": [
+        "vertigo camera effect",
+        "background stretches away",
+        "Jaws zoom effect",
+        "warping hall zoom"
+      ],
+      "prompt_phrase": "Subtle dolly zoom (Vertigo effect) keeping the central subject locked in scale while the background hallway compresses dramatically.",
+      "swatch": "dolly-zoom",
+      "related_terms": [
+        "mot.rack-focus",
+        "mot.panning-shot",
+        "light.chiaroscuro"
+      ],
+      "examples": [
+        "Specify dolly zoom instead of 'that creepy movie zoom where the walls stretch behind them'.",
+        "Use a dolly zoom sparingly once per video for maximum impact."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dolly_zoom"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "One dramatic reveal, realization beat, or suspense turn in a trailer or YouTube hook.",
+      "avoid_when": "Repeated transitions or UI pages — overusing it triggers viewer nausea fast.",
+      "real_examples": [
+        "Alfred Hitchcock: Vertigo (1958)",
+        "Jaws (1975) beach realization",
+        "Goodfellas diner push-pull"
+      ]
+    },
+    {
+      "id": "mot.kinetic-typography",
+      "term": "Kinetic Typography",
+      "domain": "motion-camera",
+      "definition": "Animated headlines and captions whose timing, scale, weight, and path reinforce the spoken rhythm instead of fading in flatly.",
+      "aliases": [
+        "punchy moving text",
+        "animated lyric style words",
+        "dynamic video captions",
+        "bouncing headline text"
+      ],
+      "prompt_phrase": "Tight kinetic typography entering word-by-word on beat with crisp mask reveals and subtle overshoot settle; static fallback under reduced motion.",
+      "swatch": "kinetic-type",
+      "related_terms": [
+        "mot.easing-curves",
+        "ui.visual-hierarchy",
+        "art.brutalist-graphic"
+      ],
+      "examples": [
+        "Ask for kinetic typography instead of 'make the words pop and slam onto the screen'.",
+        "Pair kinetic typography with high contrast so phone viewers read every phrase at a glance."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kinetic_typography"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "YouTube cold opens, launch reels, lyric clips, and punchy callout titles.",
+      "avoid_when": "Long documentation paragraphs where moving words destroy reading speed.",
+      "real_examples": [
+        "Apple keynote rapid title cuts",
+        "Vox explainer quote reveals",
+        "Ali Abdaal / tech YouTube hooks"
+      ]
+    }
+  ]
+}

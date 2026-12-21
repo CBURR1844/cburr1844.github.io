@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.2.0",
+  "domain": "art-styles",
+  "title": "Art Styles",
+  "description": "Named illustration, print, and animation styles so you can skip vague visual descriptions.",
+  "terms": [
+    {
+      "id": "art.akira-era-anime",
+      "term": "Akira-Era Hand-Inked Anime",
+      "domain": "art-styles",
+      "definition": "Late-1980s and 1990s theatrical anime look with dense hand-inked linework, cel-shaded figures, matte painted backgrounds, rich neon accents, subtle halation, and 35mm film grain.",
+      "aliases": [
+        "90s matte cartoon",
+        "90s rustic matted color cartoon",
+        "1990s cyberpunk anime style",
+        "retro hand-drawn anime",
+        "Akira art style"
+      ],
+      "prompt_phrase": "1990s hand-inked cyberpunk anime style (Akira era): cel-shaded figures, matte gouache backgrounds, crisp dark linework, muted shadows with neon accents, subtle halation and 35mm film grain.",
+      "swatch": "akira-anime",
+      "related_terms": [
+        "art.cel-shading",
+        "light.halation",
+        "light.muted-matte-palette"
+      ],
+      "examples": [
+        "Instead of '90s rustic matted color gradient lines like a cartoon', ask for Akira-era hand-inked anime.",
+        "Pair Akira-era hand-inked anime with rim lighting for rain-slicked night scenes."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Akira_(1988_film)",
+        "https://en.wikipedia.org/wiki/Film_grain"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Sci-fi trailers, night-city title cards, moody YouTube thumbnails, and retro-futuristic action.",
+      "avoid_when": "Clean B2B SaaS dashboards or minimalist financial reports where dense ink adds clutter.",
+      "real_examples": [
+        "Akira (1988) Neo-Tokyo bike scene",
+        "Ghost in the Shell (1995)",
+        "Cyberpunk: Edgerunners background plates"
+      ],
+      "preview_img": "../gallery/img/neon-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (cyberpunk neon mood)"
+    },
+    {
+      "id": "art.cel-shading",
+      "term": "Cel Shading",
+      "domain": "art-styles",
+      "definition": "A non-photorealistic rendering look using flat color fills, hard-edged shadow bands, and crisp dark outlines to mimic hand-painted animation cels.",
+      "aliases": [
+        "toon shading",
+        "hard shadow cartoon look",
+        "flat cartoon shading",
+        "stepped shadow lines"
+      ],
+      "prompt_phrase": "Cel-shaded illustration with flat color fills, crisp two-step hard-edge shadows, and clean dark ink outlines; no smooth airbrushed 3D gradients.",
+      "swatch": "cel-shading",
+      "related_terms": [
+        "art.akira-era-anime",
+        "art.ligne-claire",
+        "mot.smear-frames"
+      ],
+      "examples": [
+        "Swap 'semi-high-definition cartoon shading' for cel shading with two-step shadow bands.",
+        "Cel shading keeps 3D characters readable next to hand-painted backgrounds."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cel_shading"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Stylized 3D games, crisp explainer videos, and character art that must read sharply on small phones.",
+      "avoid_when": "Photorealistic automotive renders or medical visuals where soft light falloff matters.",
+      "real_examples": [
+        "The Legend of Zelda: Wind Waker",
+        "Jet Set Radio & Hi-Fi Rush",
+        "Into the Spider-Verse ink lines"
+      ],
+      "preview_img": "../gallery/img/manga-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (crisp inked manga tones)"
+    },
+    {
+      "id": "art.ukiyo-e-woodblock",
+      "term": "Ukiyo-e Woodblock",
+      "domain": "art-styles",
+      "definition": "Traditional Japanese woodblock print style with flat mineral color planes, flowing carved outlines, wave or cloud motifs, asymmetry, and subtle paper grain.",
+      "aliases": [
+        "japanese woodblock look",
+        "old japanese wave print",
+        "carved ink print style",
+        "ukiyo-e"
+      ],
+      "prompt_phrase": "Ukiyo-e woodblock print aesthetic: crisp carved ink outlines, flat muted mineral colors, asymmetric composition, stylized clouds or waves, and warm textured washi paper grain.",
+      "swatch": "ukiyo-e",
+      "related_terms": [
+        "art.halftone-print",
+        "light.muted-matte-palette",
+        "ui.negative-space"
+      ],
+      "examples": [
+        "Instead of 'like that classic Japanese wave painting', specify ukiyo-e woodblock with indigo and vermilion flats.",
+        "Keep modern UI labels clean over ukiyo-e woodblock artwork by reserving negative space."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ukiyo-e"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Cultural storytelling, game themes with ink-and-paper identity, and bold poster hero art.",
+      "avoid_when": "Dense data tables or real-time dashboards where paper texture hurts legibility.",
+      "real_examples": [
+        "Hokusai: The Great Wave off Kanagawa",
+        "Okami (video game)",
+        "Gate Relay (ADHD iOS app)"
+      ],
+      "preview_img": "../gallery/img/ukiyoe-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (ukiyo-e woodblock UI)"
+    },
+    {
+      "id": "art.ligne-claire",
+      "term": "Ligne Claire",
+      "domain": "art-styles",
+      "definition": "European comics style using uniform-weight clean black ink outlines, flat unshaded color blocks, detailed backgrounds, and little or no cross-hatching.",
+      "aliases": [
+        "clean line comic style",
+        "uniform black outline art",
+        "Tintin style",
+        "crisp flat comic"
+      ],
+      "prompt_phrase": "Ligne claire illustration: consistent thin black ink contours, flat mid-century color blocks, minimal shading, zero hatching, and crisp architectural detail.",
+      "swatch": "ligne-claire",
+      "related_terms": [
+        "art.cel-shading",
+        "art.risograph",
+        "ui.hairline-borders"
+      ],
+      "examples": [
+        "Ask for ligne claire instead of 'clean comic book drawing without messy shadows'.",
+        "Ligne claire scales sharply at phone icon sizes because every line stays one weight."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ligne_claire",
+        "https://en.wikipedia.org/wiki/Line_art"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Product walkthrough comics, clean architectural explainers, and icons that scale down tightly.",
+      "avoid_when": "Heavy horror or atmospheric night shots that rely on smoky shadows and lens grain.",
+      "real_examples": [
+        "The Adventures of Tintin (Herge)",
+        "Moebius illustrations",
+        "Noirpop Design Gallery study"
+      ],
+      "preview_img": "../gallery/img/noirpop-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (clean inked frame panels)"
+    },
+    {
+      "id": "art.risograph",
+      "term": "Risograph Print",
+      "domain": "art-styles",
+      "definition": "Spot-color stencil printing aesthetic using 2 to 4 vivid translucent inks, slight layer misregistration, grainy ink texture, and crisp overprint color mixes.",
+      "aliases": [
+        "riso print",
+        "misaligned retro poster ink",
+        "grainy 2-color zine look",
+        "indie stencil print"
+      ],
+      "prompt_phrase": "Risograph print aesthetic: limited 3-color fluorescent spot inks, subtle plate misregistration offset, powdery ink grain, and overlapping multiply-blend color planes.",
+      "swatch": "risograph",
+      "related_terms": [
+        "art.halftone-print",
+        "art.ligne-claire",
+        "light.color-grading"
+      ],
+      "examples": [
+        "Use risograph print instead of 'that grainy offset zine poster look'.",
+        "Slight teal-and-magenta misregistration sells a risograph thumbnail immediately."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Risograph"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Indie launches, event posters, zine-style landing pages, and tactile limited-color brand drops.",
+      "avoid_when": "Subtle photo galleries or brand identities requiring exact Pantone skin tones.",
+      "real_examples": [
+        "Indie music festival gig posters",
+        "Editorial zines & album sleeves",
+        "Design Gallery pop-comic study"
+      ],
+      "preview_img": "../gallery/img/comic-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (vivid spot-color pop ink)"
+    },
+    {
+      "id": "art.halftone-print",
+      "term": "Halftone Dot Screen",
+      "domain": "art-styles",
+      "definition": "A print shading technique that builds gradients and shadows from evenly spaced dots whose size varies across the surface.",
+      "aliases": [
+        "comic book dots",
+        "retro dot gradient",
+        "newspaper dot shading",
+        "ben-day dots"
+      ],
+      "prompt_phrase": "Shading built with retro halftone dot screens transitioning smoothly from dense large dots in shadows to crisp micro-dots in highlights.",
+      "swatch": "halftone",
+      "related_terms": [
+        "art.risograph",
+        "art.ukiyo-e-woodblock",
+        "art.cel-shading"
+      ],
+      "examples": [
+        "Instead of 'tiny polka dots that fade out like a comic', write halftone dot screen.",
+        "Halftone gradients avoid cheap digital banding on poster backgrounds."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halftone"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Pop-art thumbnails, retro sports graphics, comic transitions, and textured gradient accents.",
+      "avoid_when": "Body-text backgrounds where dots distract the eye or reduce WCAG contrast.",
+      "real_examples": [
+        "Roy Lichtenstein pop-art paintings",
+        "Spider-Verse shadow dot overlays",
+        "Wear The Dot (Design Gallery)"
+      ],
+      "preview_img": "../gallery/img/benday-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (Ben-Day halftone print)"
+    },
+    {
+      "id": "art.brutalist-graphic",
+      "term": "Brutalist Graphic Style",
+      "domain": "art-styles",
+      "definition": "Raw, high-contrast visual style inspired by concrete brutalism: stark grids, heavy grotesque type, exposed borders, zero soft polish, and blunt color blocks.",
+      "aliases": [
+        "raw boxy poster style",
+        "stark concrete web look",
+        "anti-polished design",
+        "neo-brutalism"
+      ],
+      "prompt_phrase": "Brutalist graphic layout: heavy black outlines, stark high-contrast monochrome plus one raw accent color, oversized grotesque type, hard offset shadows, and zero soft gradients.",
+      "swatch": "brutalist",
+      "related_terms": [
+        "ui.swiss-grid",
+        "ui.hairline-borders",
+        "ui.visual-hierarchy"
+      ],
+      "examples": [
+        "Say brutalist graphic style when you want hard edges and unapologetic contrast.",
+        "Brutalist hard shadows contrast sharply against soft glassmorphism cards."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brutalist_architecture"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Developer tools, creative portfolios, manifestos, and bold challenger brands that want edge.",
+      "avoid_when": "Healthcare, banking, or calm accessibility-first reading apps that need soft reassurance.",
+      "real_examples": [
+        "Gumroad & Figma Config 2023 posters",
+        "Bloomberg Businessweek covers",
+        "Beton (Design Gallery)"
+      ],
+      "preview_img": "../gallery/img/beton-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (brutalist architecture UI)"
+    }
+  ]
+}

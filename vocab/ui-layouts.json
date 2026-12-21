@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.2.0",
+  "domain": "ui-layouts",
+  "title": "UI Layouts",
+  "description": "Interface surface, grid, and hierarchy terms so web and app prompts land on the exact structure.",
+  "terms": [
+    {
+      "id": "ui.glassmorphism",
+      "term": "Glassmorphism",
+      "domain": "ui-layouts",
+      "definition": "Semi-transparent card surfaces using backdrop blur, a faint inner highlight, and a crisp hairline border so background color shows softly behind readable text.",
+      "aliases": [
+        "shiny see-through box",
+        "frosted glass card",
+        "translucent blurred panel",
+        "liquid glass UI"
+      ],
+      "prompt_phrase": "Dark frosted glassmorphism panels with backdrop-filter blur, high-opacity dark backing for crisp contrast, and subtle 1px translucent hairline borders.",
+      "swatch": "glass",
+      "related_terms": [
+        "ui.hairline-borders",
+        "ui.bento-grid",
+        "mot.parallax",
+        "craft.scrim"
+      ],
+      "examples": [
+        "Say glassmorphism instead of 'those see-through Apple panels that blur stuff behind them'.",
+        "Raise panel opacity over busy backgrounds so glassmorphism keeps text easy to read."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Glassmorphism",
+        "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Floating toolbars, overlays over vivid photography, dark aurora hubs, and modern OS sheets.",
+      "avoid_when": "Low-opacity glass over busy text where backdrop bleed wrecks WCAG contrast.",
+      "real_examples": [
+        "Apple macOS Control Center & visionOS",
+        "ADHD Companion Hub cards",
+        "Frosted (Design Gallery)"
+      ],
+      "preview_img": "../gallery/img/frosted-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (frosted glass UI)"
+    },
+    {
+      "id": "ui.bento-grid",
+      "term": "Bento Grid",
+      "domain": "ui-layouts",
+      "definition": "A modular dashboard-style layout packing unequal rectangular cards of mixed spans tightly inside aligned rounded boxes, like a Japanese bento box.",
+      "aliases": [
+        "Apple style feature boxes",
+        "mixed size tile grid",
+        "neat compartment cards",
+        "asymmetric tile layout"
+      ],
+      "prompt_phrase": "Responsive bento grid combining one wide hero tile, two square stat tiles, and aligned rounded cards with uniform gutters; collapses cleanly to 1 column on mobile.",
+      "swatch": "bento",
+      "related_terms": [
+        "ui.swiss-grid",
+        "ui.visual-hierarchy",
+        "ui.glassmorphism"
+      ],
+      "examples": [
+        "Ask for a bento grid instead of 'put some big and small rounded boxes next to each other'.",
+        "Each bento grid tile should do one clear job with one dominant visual element."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bento",
+        "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Product feature overviews, launch summary slides, and executive stat dashboards.",
+      "avoid_when": "Sequential step-by-step tutorials where left-to-right order must stay linear.",
+      "real_examples": [
+        "Apple keynote feature summary grid",
+        "Linear & Vercel feature showcases",
+        "Bento.me profile pages"
+      ],
+      "preview_img": "../assets/shots/brain-kata-b2-progress.jpg",
+      "preview_caption": "Brain Kata (ADHD app) · modular progress cards"
+    },
+    {
+      "id": "ui.swiss-grid",
+      "term": "Swiss Editorial Grid",
+      "domain": "ui-layouts",
+      "definition": "Strict mathematical column alignment pairing disciplined sans-serif type, left-aligned copy, generous margins, and crisp structural rules.",
+      "aliases": [
+        "clean magazine columns",
+        "International Typographic Style",
+        "super aligned modern layout",
+        "editorial column grid"
+      ],
+      "prompt_phrase": "Swiss editorial grid with strict 12-column alignment, flush-left grotesque typography, deliberate whitespace, and sharp single-pixel horizontal dividers.",
+      "swatch": "swiss",
+      "related_terms": [
+        "ui.negative-space",
+        "ui.hairline-borders",
+        "art.brutalist-graphic"
+      ],
+      "examples": [
+        "Use Swiss editorial grid instead of 'clean serious magazine layout where everything lines up'.",
+        "A Swiss editorial grid instantly removes clutter from documentation and glossary hubs."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/International_Typographic_Style",
+        "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Documentation hubs, editorial blogs, SaaS pricing pages, and dense reference glossaries.",
+      "avoid_when": "Playful kids games or experimental art zines built around asymmetry and chaos.",
+      "real_examples": [
+        "Stripe & Linear docs",
+        "Josef Muller-Brockmann posters",
+        "Buch (Design Gallery)"
+      ],
+      "preview_img": "../gallery/img/buch-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (Swiss typographic grid)"
+    },
+    {
+      "id": "ui.hairline-borders",
+      "term": "Hairline Borders",
+      "domain": "ui-layouts",
+      "definition": "Ultra-thin low-opacity 1px structural dividers used to separate rows and cards cleanly without heavy shadows or bulky boxed outlines.",
+      "aliases": [
+        "super thin divider lines",
+        "subtle 1px outline",
+        "crisp faint borders",
+        "razor thin edge rules"
+      ],
+      "prompt_phrase": "Separate panels with crisp 1px low-opacity hairline borders and flat surfaces instead of heavy drop shadows or thick borders.",
+      "swatch": "hairline",
+      "related_terms": [
+        "ui.glassmorphism",
+        "ui.swiss-grid",
+        "art.ligne-claire"
+      ],
+      "examples": [
+        "Specify hairline borders when thick bright outlines make a page feel noisy.",
+        "Hairline borders keep dark-mode dashboards tidy on small phone screens."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grid_(graphic_design)"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Dark-mode dashboards, dense toolbars, settings lists, and clean tables without heavy shadows.",
+      "avoid_when": "Low-contrast displays where 1px 5%-opacity lines vanish completely.",
+      "real_examples": [
+        "Linear & Vercel dark UI chrome",
+        "Raycast panel dividers",
+        "Wegweiser (Design Gallery)"
+      ],
+      "preview_img": "../gallery/img/wegweiser-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (crisp structural rules)"
+    },
+    {
+      "id": "ui.negative-space",
+      "term": "Negative Space",
+      "domain": "ui-layouts",
+      "definition": "Intentional empty room around text, cards, and focal art that gives the eye resting room and makes the primary action stand out instantly.",
+      "aliases": [
+        "breathing room",
+        "open empty space",
+        "whitespace",
+        "less crammed layout"
+      ],
+      "prompt_phrase": "Generous negative space surrounding the hero headline and primary action, keeping each screen section uncluttered and scannable.",
+      "swatch": "negative-space",
+      "related_terms": [
+        "ui.visual-hierarchy",
+        "ui.swiss-grid",
+        "art.ukiyo-e-woodblock"
+      ],
+      "examples": [
+        "Ask for more negative space when a page feels cramped without deleting real content.",
+        "Negative space does more work on mobile than decorative background borders."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Negative_space"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Landing heroes, luxury product pages, calm reading apps, and ADHD-friendly mobile screens.",
+      "avoid_when": "Power-user trading terminals that intentionally pack dense live numbers per square inch.",
+      "real_examples": [
+        "Apple product pages",
+        "Google search homepage",
+        "Sumi Silence (Design Gallery)"
+      ],
+      "preview_img": "../gallery/img/sumi-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (sumi-e negative space)"
+    },
+    {
+      "id": "ui.visual-hierarchy",
+      "term": "Visual Hierarchy",
+      "domain": "ui-layouts",
+      "definition": "Ordering size, weight, color, contrast, and spacing so viewers immediately read item 1 first, item 2 second, and secondary metadata last.",
+      "aliases": [
+        "clear reading order",
+        "what pops first",
+        "priority scale",
+        "eye flow order"
+      ],
+      "prompt_phrase": "Strong visual hierarchy: one oversized focal headline, high-contrast primary action, quiet body copy, and muted tertiary metadata.",
+      "swatch": "hierarchy",
+      "related_terms": [
+        "ui.negative-space",
+        "ui.bento-grid",
+        "mot.kinetic-typography"
+      ],
+      "examples": [
+        "Say visual hierarchy when every button and badge shouts at the same volume.",
+        "Fixing visual hierarchy usually helps clarity more than changing colors."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Visual_hierarchy"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Every single screen — ensures the user reads title, core action, and metadata in order.",
+      "avoid_when": "Never skip it; flat equal-size walls of text fail both desktop and phone readers.",
+      "real_examples": [
+        "NYTimes front page headline scale",
+        "Stripe hero CTA contrast",
+        "GitHub PR header vs. diff metadata"
+      ],
+      "preview_img": "../assets/shots/brain-kata-b2-belt-up.jpg",
+      "preview_caption": "Brain Kata (ADHD app) · clear focal hierarchy"
+    },
+    {
+      "id": "ui.skeuomorphism",
+      "term": "Skeuomorphism",
+      "domain": "ui-layouts",
+      "definition": "Interface elements styled to resemble physical materials and hardware, such as brushed metal knobs, stitched leather, paper tabs, or tactile switches.",
+      "aliases": [
+        "real-world knob and button look",
+        "physical hardware UI",
+        "retro tactile switch style",
+        "realistic fake buttons"
+      ],
+      "prompt_phrase": "Restrained tactile skeuomorphism: matte anodized buttons with crisp recessed bevels, micro-grain texture, and realistic directional contact shadows.",
+      "swatch": "skeuo",
+      "related_terms": [
+        "light.ambient-occlusion",
+        "ui.glassmorphism",
+        "light.muted-matte-palette"
+      ],
+      "examples": [
+        "Use skeuomorphism when you want audio controls or dashboards to feel like physical gear.",
+        "Pair light skeuomorphism with crisp typography so nostalgia never hurts usability."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Skeuomorph"
+      ],
+      "status": "verified",
+      "last_updated": "2026-12-20",
+      "use_when": "Audio plugins, synth knobs, camera dials, car gauge apps, and tactile hobby tools.",
+      "avoid_when": "Dense enterprise CRUD tables where fake leather or bevels hurt scannability.",
+      "real_examples": [
+        "Apple GarageBand & Logic Pro",
+        "Teenage Engineering OP-1 UI",
+        "Classic iOS Compass & Voice Memos"
+      ],
+      "preview_img": "../gallery/img/wabi-web-560.webp",
+      "preview_caption": "AI-generated study · Design Gallery (tactile material study)"
+    }
+  ]
+}

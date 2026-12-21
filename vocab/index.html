@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" data-theme="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design &amp; UI Vocab · Real-World Examples · ADHD</title>
+  <meta name="description" content="43 real-world UI, developer polish, art style, lighting, and motion terms with clickable live demos, Design Gallery studies, use-when rules, and copy-ready prompt phrases.">
+  <meta name="theme-color" content="#06070d">
+  <link rel="canonical" href="https://cburr1844.github.io/vocab/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ADHD · AI Driven Haptic Design">
+  <meta property="og:title" content="Design &amp; UI Vocab · Real-World Examples · ADHD">
+  <meta property="og:description" content="Stop saying 'popup' or '90s matte cartoon'. Look up exact UI component and visual style terms with live interactive demos and copyable prompt phrases.">
+  <meta property="og:url" content="https://cburr1844.github.io/vocab/">
+  <meta property="og:image" content="https://cburr1844.github.io/assets/og/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The ADHD wordmark over a glowing field of 0s and 1s">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../app.css">
+  <link rel="stylesheet" href="../hub.css">
+  <link rel="stylesheet" href="vocab.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <span id="copy-live" class="sr-only" aria-live="polite"></span>
+
+  <header class="hero hub-hero">
+    <nav class="glass nav" aria-label="Primary">
+      <a class="mark" href="../index.html">adhd<span class="caret">_</span></a>
+      <div class="nav-links">
+        <a href="../creations/index.html">creations</a>
+        <a href="../skills/index.html">skills</a>
+        <a href="../snippets/index.html">snippets</a>
+        <a href="../lessons/index.html">lessons</a>
+        <a href="index.html" aria-current="page">vocab</a>
+        <a href="../gallery/index.html">gallery</a>
+        <a href="../index.html#contact">contact</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">menu</button>
+    </nav>
+
+    <div class="hub-hero-body">
+      <div class="app-hero-copy vocab-hero-bar">
+        <p class="prompt"><span class="ps1">~/adhd/vocab $</span> <span class="cmd-nowrap">name-the-look<span class="cursor" aria-hidden="true"></span></span></p>
+        <h1 class="app-title">DESIGN &amp; UI VOCAB<span class="sub">REAL EXAMPLES. LIVE DEMOS.</span></h1>
+        <p class="vocab-hero-lede">Stop saying &ldquo;popup&rdquo; or &ldquo;90s matte cartoon.&rdquo; Search by messy description to get exact terms, real-world examples, when to use them, and clickable UI demos.</p>
+        <div class="vocab-cmd-row">
+          <label class="vocab-cmd">
+            <span class="vocab-cmd-prefix">describe it &gt;</span>
+            <input id="vocab-input" type="search" placeholder="Describe a UI widget or look..." autocomplete="off" spellcheck="false" aria-label="Describe a UI component or visual style" aria-describedby="vocab-status">
+            <button type="button" class="vocab-clear" id="vocab-clear" hidden>clear</button>
+          </label>
+          <button type="button" class="vocab-k-btn" id="vocab-k-btn" aria-label="Open Command Palette (Cmd+K)">&#8984;K</button>
+        </div>
+        <div class="vocab-toolbar">
+          <div class="hub-chip-row" role="group" aria-label="Filter vocabulary by domain" id="vocab-domains"></div>
+          <div class="vocab-samples">
+            <span class="vocab-sample-lbl">try:</span>
+            <button type="button" class="vocab-sample" data-q="popup box">popup box</button>
+            <button type="button" class="vocab-sample" data-q="dark shade behind text">dark shade</button>
+            <button type="button" class="vocab-sample" data-q="90s rustic matted color cartoon">90s matte cartoon</button>
+            <button type="button" class="vocab-sample" data-q="make lighting look real">real lighting</button>
+          </div>
+        </div>
+        <p class="hub-meta-line" aria-label="Vocabulary summary">
+          <span><strong id="vocab-meta-domains">6</strong> domains</span>
+          <span><strong id="vocab-meta-terms">43</strong> terms</span>
+          <span>15 live UI demos</span>
+          <span><a class="vocab-jump" href="#add-terms">&darr; add terms (CLI)</a></span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="hub-main">
+    <noscript>
+      <div class="glass vocab-noscript">
+        JavaScript is off. Open the raw JSON files:
+        <a href="schema.json">schema.json</a>,
+        <a href="ui-components.json">ui-components.json</a>,
+        <a href="ui-craft.json">ui-craft.json</a>,
+        <a href="ui-layouts.json">ui-layouts.json</a>,
+        <a href="art-styles.json">art-styles.json</a>,
+        <a href="lighting-color.json">lighting-color.json</a>,
+        <a href="motion-camera.json">motion-camera.json</a>.
+      </div>
+    </noscript>
+
+    <div class="vocab-results-head">
+      <p class="hub-status" id="vocab-status" aria-live="polite">Loading real-world vocabulary...</p>
+      <span class="vocab-gate-pill" id="vocab-gate">6 DOMAINS</span>
+    </div>
+
+    <section class="glass hub-card vocab-gap-panel" id="vocab-gap-panel" hidden aria-live="polite">
+      <div class="vocab-card-top">
+        <h2 class="vocab-gap-title">Not in the glossary yet: draft preview</h2>
+        <span class="hub-badge warm">Offline preview (no live API)</span>
+      </div>
+      <p class="card-copy">Nothing matched at 0.72 or higher. Use the optional <code>vocab-agent</code> CLI locally to draft a checked entry and open a PR branch for human review.</p>
+      <p class="vocab-gap-closest" id="vocab-gap-closest"></p>
+      <div class="code-shell vocab-code">
+        <div class="code-bar">
+          <span id="vocab-gap-file">vocab/art-styles.json · draft PR preview</span>
+          <button type="button" class="copy-btn" id="vocab-gap-copy-btn" data-label="copy" aria-label="Copy draft term JSON">copy</button>
+        </div>
+        <pre tabindex="0"><code id="vocab-gap-json"></code></pre>
+      </div>
+    </section>
+
+    <section id="vocab-cards" class="vocab-cards" aria-label="Visual and UI vocabulary cards"></section>
+
+    <details class="glass vocab-contrib" id="add-terms">
+      <summary>
+        <span><span style="color:var(--hot);"># </span>How to add new terms (optional <code>vocab-agent</code> CLI)</span>
+        <span class="hub-badge">Schema v1.2.0 · zero deps</span>
+      </summary>
+      <div class="vocab-contrib-body">
+        <p class="card-copy">All 43 cards load directly from six JSON files with required <code>use_when</code>, <code>avoid_when</code>, <code>real_examples</code>, and <code>prompt_phrase</code> fields. Note: art previews reuse AI-generated studies already published in the ADHD Design Gallery and app screenshots.</p>
+        <div class="code-shell vocab-code">
+          <div class="code-bar">
+            <span>quickstart.sh · dry-run examples</span>
+            <button type="button" class="copy-btn" id="vocab-cli-copy" data-label="copy" aria-label="Copy CLI quickstart commands">copy</button>
+          </div>
+          <pre tabindex="0"><code id="vocab-cli-code">./vocab-agent/scripts/vocab-agent validate
+./vocab-agent/scripts/vocab-agent query "popup box" --dry-run
+./vocab-agent/scripts/vocab-agent query "90s rustic matted color cartoon" --dry-run
+./vocab-agent/scripts/vocab-agent query "dark shade behind text" --dry-run</code></pre>
+        </div>
+        <div class="vocab-links-grid">
+          <a class="vocab-file-link" href="ui-components.json"><span>vocab/ui-components.json<small>8 interactive overlay &amp; state terms</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="vocab-file-link" href="ui-craft.json"><span>vocab/ui-craft.json<small>7 frontend polish &amp; CSS craft terms</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="vocab-file-link" href="ui-layouts.json"><span>vocab/ui-layouts.json<small>7 grid &amp; surface terms</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="vocab-file-link" href="art-styles.json"><span>vocab/art-styles.json<small>7 art &amp; animation styles</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="vocab-file-link" href="lighting-color.json"><span>vocab/lighting-color.json<small>7 lighting &amp; palette terms</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="vocab-file-link" href="motion-camera.json"><span>vocab/motion-camera.json<small>7 motion &amp; camera terms</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="vocab-file-link" href="schema.json"><span>vocab/schema.json<small>Strict JSON Schema v1.2.0</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="vocab-file-link" href="../vocab-agent/README.md"><span>vocab-agent/README.md<small>CLI, tests &amp; CI workflow</small></span><span class="vf-arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <!-- Live global UI demo overlays -->
+  <dialog id="demo-modal" class="demo-modal" aria-labelledby="demo-modal-title">
+    <div style="display:grid;gap:12px;">
+      <div class="vocab-card-top">
+        <strong id="demo-modal-title" style="font-size:18px;">Delete repository? (Demo)</strong>
+        <button type="button" class="menu-close vocab-dialog-close" id="demo-modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="card-copy">This is a real blocking <code>&lt;dialog&gt;</code> modal with a dimmed scrim. Click outside, press Escape, or choose an action below.</p>
+      <div class="wdg-row" style="justify-content:flex-end;">
+        <button type="button" class="wdg-btn" id="demo-modal-cancel">Cancel</button>
+        <button type="button" class="wdg-btn danger" id="demo-modal-confirm">Confirm delete</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="demo-drawer" class="demo-drawer" aria-labelledby="demo-drawer-title">
+    <div style="display:flex;flex-direction:column;height:100%;gap:14px;">
+      <div class="vocab-card-top">
+        <strong id="demo-drawer-title" style="font-size:18px;">Side Drawer Demo</strong>
+        <button type="button" class="menu-close vocab-dialog-close" id="demo-drawer-close" aria-label="Close drawer">&times;</button>
+      </div>
+      <p class="card-copy">Notice how the main page stays dimly visible on the left. Use drawers for filters, carts, and secondary inspection panels.</p>
+      <label style="display:flex;gap:8px;align-items:center;font:13px var(--mono);"><input type="checkbox" checked> Live interactive demos</label>
+      <label style="display:flex;gap:8px;align-items:center;font:13px var(--mono);"><input type="checkbox" checked> Design Gallery studies</label>
+      <button type="button" class="wdg-btn primary" id="demo-drawer-apply" style="margin-top:auto;">Apply filters</button>
+    </div>
+  </dialog>
+
+  <dialog id="demo-sheet" class="demo-sheet" aria-labelledby="demo-sheet-title">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div style="display:grid;gap:12px;">
+      <div class="vocab-card-top">
+        <strong id="demo-sheet-title" style="font-size:18px;">Bottom Sheet Demo</strong>
+        <button type="button" class="menu-close vocab-dialog-close" id="demo-sheet-close" aria-label="Close bottom sheet">&times;</button>
+      </div>
+      <p class="card-copy">Anchored to the bottom edge for comfortable thumb reach on phones, like Apple Maps or Spotify track options.</p>
+      <div class="wdg-row">
+        <button type="button" class="wdg-btn">Share link</button>
+        <button type="button" class="wdg-btn">Save bookmark</button>
+        <button type="button" class="wdg-btn">Copy prompt</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="cmdk-dialog" class="cmdk-dialog" aria-label="Command palette">
+    <input id="cmdk-input" type="search" class="cmdk-input" placeholder="Jump to any term (e.g. scrim, modal, akira)..." autocomplete="off">
+    <ul id="cmdk-list" class="cmdk-list"></ul>
+  </dialog>
+
+  <div id="demo-toast" class="demo-toast" role="status" aria-live="polite" hidden>
+    <span id="demo-toast-msg">Saved draft term.</span>
+    <button type="button" class="wdg-btn" id="demo-toast-undo" style="min-height:30px;padding:3px 10px;">Undo</button>
+  </div>
+
+  <!-- Term detail inspector modal -->
+  <dialog id="vocab-detail" class="vocab-detail" aria-labelledby="vocab-detail-title">
+    <div class="vocab-detail-body">
+      <div class="vocab-card-top">
+        <span class="vocab-id" id="vocab-detail-id"></span>
+        <div class="vocab-detail-close-wrap">
+          <span class="vocab-esc-hint">Esc to close</span>
+          <button type="button" class="menu-close vocab-dialog-close" id="vocab-detail-close" aria-label="Close term details">&times;</button>
+        </div>
+      </div>
+      <div class="vocab-detail-grid">
+        <div class="vocab-detail-col">
+          <div id="vocab-detail-media" class="vocab-detail-media"></div>
+          <h2 id="vocab-detail-title" class="vocab-detail-title"></h2>
+          <p id="vocab-detail-def" class="card-copy"></p>
+          <div class="vocab-prompt-box">
+            <span class="vocab-detail-label" style="margin:0;">Copy-ready prompt phrase</span>
+            <p id="vocab-detail-prompt"></p>
+            <button type="button" class="vocab-prompt-btn" id="vocab-detail-prompt-btn" style="justify-self:start;">copy prompt</button>
+          </div>
+          <div class="vocab-usage">
+            <p><span class="u-yes">Use when:</span> <span id="vocab-detail-use"></span></p>
+            <p><span class="u-no">Skip when:</span> <span id="vocab-detail-avoid"></span></p>
+          </div>
+          <div>
+            <span class="vocab-detail-label">Real-world examples</span>
+            <ul id="vocab-detail-reals" class="vocab-sources"></ul>
+          </div>
+          <p class="why-box"><strong>Replaces:</strong> <span id="vocab-detail-aliases"></span></p>
+          <div>
+            <span class="vocab-detail-label">Related terms</span>
+            <div id="vocab-detail-rel" class="vocab-rel-row"></div>
+          </div>
+          <div>
+            <span class="vocab-detail-label">Verified sources</span>
+            <ul id="vocab-detail-sources" class="vocab-sources"></ul>
+          </div>
+        </div>
+        <div class="vocab-detail-col">
+          <div class="code-shell vocab-code">
+            <div class="code-bar">
+              <span>entry.json</span>
+              <button type="button" class="copy-btn" id="vocab-detail-copy" data-label="copy" aria-label="Copy term JSON">copy</button>
+            </div>
+            <pre tabindex="0"><code id="vocab-detail-json"></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="site-menu" class="menu-dialog" aria-label="Site navigation">
+    <div class="menu-head">
+      <span class="menu-title">adhd<span class="caret">_</span> navigation</span>
+      <button type="button" class="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><a href="../index.html"><span>home</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../creations/index.html"><span>creations</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../skills/index.html"><span>skills &amp; storyboards</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../snippets/index.html"><span>snippets</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../lessons/index.html"><span>lessons learned</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="index.html" aria-current="page"><span>design vocab</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../gallery/index.html"><span>design gallery</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../index.html#contact"><span>contact</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </dialog>
+
+  <footer><span class="ps1">$</span> echo "© 2026 ADHD · AI Driven Haptic Design" <span class="sep">·</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></footer>
+
+  <script src="../adhd.js"></script>
+  <script src="../hub.js"></script>
+  <script src="vocab.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.2.0",
+  "schema": "schema.json",
+  "generated_by": "vocab-agent index",
+  "total_terms": 43,
+  "domains": [
+    {
+      "domain": "art-styles",
+      "title": "Art Styles",
+      "description": "Named illustration, print, and animation styles so you can skip vague visual descriptions.",
+      "file": "art-styles.json",
+      "count": 7,
+      "verified_count": 7,
+      "draft_count": 0
+    },
+    {
+      "domain": "lighting-color",
+      "title": "Lighting & Color",
+      "description": "Exact lighting, shading, atmosphere, and palette terms that snap renders and video scenes into focus.",
+      "file": "lighting-color.json",
+      "count": 7,
+      "verified_count": 7,
+      "draft_count": 0
+    },
+    {
+      "domain": "motion-camera",
+      "title": "Motion & Camera",
+      "description": "Animation timing, camera movement, and transition words that turn stiff slides into fluid motion.",
+      "file": "motion-camera.json",
+      "count": 7,
+      "verified_count": 7,
+      "draft_count": 0
+    },
+    {
+      "domain": "ui-components",
+      "title": "UI Components",
+      "description": "Overlays, menus, and feedback components developers mix up when prompting AI. Try the live widget on every card.",
+      "file": "ui-components.json",
+      "count": 8,
+      "verified_count": 8,
+      "draft_count": 0
+    },
+    {
+      "domain": "ui-craft",
+      "title": "UI Polish & Craft",
+      "description": "High-leverage CSS and interaction details that separate polished apps from generic AI layouts.",
+      "file": "ui-craft.json",
+      "count": 7,
+      "verified_count": 7,
+      "draft_count": 0
+    },
+    {
+      "domain": "ui-layouts",
+      "title": "UI Layouts",
+      "description": "Interface surface, grid, and hierarchy terms so web and app prompts land on the exact structure.",
+      "file": "ui-layouts.json",
+      "count": 7,
+      "verified_count": 7,
+      "draft_count": 0
+    }
+  ]
+}
