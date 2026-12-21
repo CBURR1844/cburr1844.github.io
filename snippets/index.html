@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en" data-theme="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snippets &amp; Patterns · ADHD</title>
+  <meta name="description" content="Eight real, sanitized, copy-ready workflow snippets from ADHD builds: blind AI visual review prompts, CSS @property transitions, Chrome CDP mobile QA, and safe GitHub Pages publishing.">
+  <meta name="theme-color" content="#06070d">
+  <link rel="canonical" href="https://cburr1844.github.io/snippets/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ADHD · AI Driven Haptic Design">
+  <meta property="og:title" content="Snippets &amp; Patterns · ADHD">
+  <meta property="og:description" content="Eight copy-ready public workflow snippets for blind AI reviews, smooth CSS theme tokens, 390px Chrome CDP QA, and clean GitHub Pages publishing.">
+  <meta property="og:url" content="https://cburr1844.github.io/snippets/">
+  <meta property="og:image" content="https://cburr1844.github.io/assets/og/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The ADHD wordmark over a glowing field of 0s and 1s">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../app.css">
+  <link rel="stylesheet" href="../hub.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <span id="copy-live" class="sr-only" aria-live="polite"></span>
+
+  <header class="hero hub-hero">
+    <nav class="glass nav" aria-label="Primary">
+      <a class="mark" href="../index.html">adhd<span class="caret">_</span></a>
+      <div class="nav-links">
+        <a href="../creations/index.html">creations</a>
+        <a href="../skills/index.html">skills</a>
+        <a href="../snippets/index.html" aria-current="page">snippets</a>
+        <a href="../lessons/index.html">lessons</a>
+        <a href="../gallery/index.html">gallery</a>
+        <a href="../index.html#contact">contact</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">menu</button>
+    </nav>
+
+    <div class="hub-hero-body">
+      <div class="app-hero-copy">
+        <p class="prompt"><span class="ps1">~/adhd/snippets $</span> <span class="cmd-nowrap">ls -1 ./patterns<span class="cursor" aria-hidden="true"></span></span></p>
+        <h1 class="app-title">SNIPPETS<span class="sub">WORKFLOW PATTERNS</span></h1>
+        <p class="lede">Eight real, public-safe patterns pulled straight from my YouTube builds and review pipeline, stripped of private paths or credentials and ready to copy.</p>
+        <p class="hub-meta-line" aria-label="Snippets summary">
+          <span><strong>8</strong> copy-ready snippets</span>
+          <span><strong>4</strong> workflow tracks</span>
+          <span>zero external dependencies</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="hub-main">
+    <section class="hub-controls glass" data-hub-filter="snippets-list" data-item-noun="snippets" aria-label="Filter workflow snippets">
+      <div class="hub-controls-top">
+        <label class="hub-search">
+          <span class="hub-search-label">search</span>
+          <input type="search" class="hub-search-input" placeholder="@property, 390px, dialog" autocomplete="off" spellcheck="false" aria-describedby="snippets-status">
+        </label>
+      </div>
+      <div class="hub-chip-row" role="group" aria-label="Filter snippets by category">
+        <button type="button" class="hub-chip" data-cat="" aria-pressed="true">All <span class="n">8</span></button>
+        <button type="button" class="hub-chip" data-cat="ai-review" aria-pressed="false">AI Review <span class="n">2</span></button>
+        <button type="button" class="hub-chip" data-cat="css-ui" aria-pressed="false">CSS &amp; UI <span class="n">2</span></button>
+        <button type="button" class="hub-chip" data-cat="browser-qa" aria-pressed="false">Browser QA <span class="n">2</span></button>
+        <button type="button" class="hub-chip" data-cat="github-pages" aria-pressed="false">GitHub Pages <span class="n">2</span></button>
+      </div>
+      <p class="hub-status" id="snippets-status" aria-live="polite">
+        <span class="hub-status-text">showing 8 of 8 snippets</span>
+        <button type="button" class="hub-btn secondary hub-clear" hidden>clear filters</button>
+      </p>
+    </section>
+
+    <h2 class="section-title"><span class="hash">#</span> copy-ready patterns</h2>
+
+    <div id="snippets-list" class="snippets-grid">
+      <article class="hub-card glass" id="blind-visual-critic-prompt" data-filter-item data-category="ai-review" data-search="blind visual critic prompt ai review zero-context ab rubric neutral filenames">
+        <div class="hub-card-head">
+          <h3>Blind Visual Critic Prompt</h3>
+          <span class="hub-badge">AI Review</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> Fresh critics with zero build history catch layout and contrast flaws that the builder model rationalizes away. Hiding roles, filenames, and prior scores keeps the verdict honest.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>critic-prompt.txt · Prompt</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy Blind Visual Critic Prompt">copy</button>
+          </div>
+          <pre tabindex="0"><code>Read only the listed images: screen-A.png and screen-B.png.
+Score A and B independently against the attached goal and rubric
+before ranking them. Do not guess which version is newer.
+
+For each screen, score 0 to 100 on:
+hierarchy, contrast, layout balance, mobile fit, visual craft.
+
+List consequential visible problems with screen, element, and
+observable evidence. Write "clear" if none. Write "inaccessible"
+for any unreadable image.
+
+Lock your scores first, then pick A or B and state the top gap.</code></pre>
+        </div>
+        <p class="card-copy">Send this prompt to a fresh reviewer from a different model family than the builder, with neutral image names and the answer key stored outside the prompt packet.</p>
+      </article>
+
+      <article class="hub-card glass" id="order-balanced-round-gain" data-filter-item data-category="ai-review" data-search="order balanced round gain formula ai review position bias critics javascript python lead1 lead2 lead3">
+        <div class="hub-card-head">
+          <h3>Order-Balanced Round Gain Formula</h3>
+          <span class="hub-badge">AI Review</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> Visual critics show strong presentation-order bias. Splitting presentation order across the panel and averaging each order equally removes that position bias from round-over-round comparisons.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>round-gain.js · JavaScript</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy Order-Balanced Round Gain Formula">copy</button>
+          </div>
+          <pre tabindex="0"><code><span class="tok-c">// 3-critic panel: critics 1 &amp; 3 see A-then-B; critic 2 sees B-then-A.</span>
+<span class="tok-c">// Positive lead means the candidate outscored the baseline.</span>
+<span class="tok-k">export</span> <span class="tok-k">function</span> balancedThreeCriticGain(lead1, lead2, lead3) {
+  <span class="tok-k">return</span> (((lead1 + lead3) / <span class="tok-n">2</span>) + lead2) / <span class="tok-n">2</span>;
+}
+
+<span class="tok-c">// General form for any split panel (equal weight per order)</span>
+<span class="tok-k">export</span> <span class="tok-k">function</span> orderBalancedGain(orderABLeads, orderBALeads) {
+  <span class="tok-k">const</span> mean = (xs) =&gt; xs.reduce((sum, x) =&gt; sum + x, <span class="tok-n">0</span>) / xs.length;
+  <span class="tok-k">if</span> (!orderABLeads.length || !orderBALeads.length) {
+    throw <span class="tok-k">new</span> Error(<span class="tok-s">&quot;Need at least one critic in each order.&quot;</span>);
+  }
+  <span class="tok-k">return</span> (mean(orderABLeads) + mean(orderBALeads)) / <span class="tok-n">2</span>;
+}</code></pre>
+        </div>
+        <p class="card-copy">Lock every critic's score before revealing which letter is the candidate. If a round runs only one presentation order, disclose the gap and skip reporting a balanced gain.</p>
+      </article>
+
+      <article class="hub-card glass" id="smooth-theme-token-transitions" data-filter-item data-category="css-ui" data-search="smooth theme token transitions @property css ui custom properties color cross-fade prefers-reduced-motion">
+        <div class="hub-card-head">
+          <h3>Smooth Theme Token Transitions with @property</h3>
+          <span class="hub-badge hot">CSS &amp; UI</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> Standard CSS custom properties snap abruptly when swapped because browsers treat them as untyped strings. Registering each color token with @property lets :root cross-fade every surface together.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>theme-tokens.css · CSS</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy Smooth Theme Token Transitions with @property">copy</button>
+          </div>
+          <pre tabindex="0"><code>@property --bg     { syntax: <span class="tok-s">&quot;&lt;color&gt;&quot;</span>; inherits: <span class="tok-k">true</span>; initial-value: #05060a; }
+@property --ink    { syntax: <span class="tok-s">&quot;&lt;color&gt;&quot;</span>; inherits: <span class="tok-k">true</span>; initial-value: #e8f0ff; }
+@property --accent { syntax: <span class="tok-s">&quot;&lt;color&gt;&quot;</span>; inherits: <span class="tok-k">true</span>; initial-value: #3ef2e0; }
+@property --glow   { syntax: <span class="tok-s">&quot;&lt;color&gt;&quot;</span>; inherits: <span class="tok-k">true</span>; initial-value: #9b6bff; }
+
+:root {
+  --bg: #05060a;
+  --ink: #e8f0ff;
+  --accent: #3ef2e0;
+  --glow: #9b6bff;
+  --theme-ease: <span class="tok-n">0.52s</span> cubic-bezier(<span class="tok-n">0.4</span>, <span class="tok-n">0</span>, <span class="tok-n">0.2</span>, <span class="tok-n">1</span>);
+  transition:
+    --bg var(--theme-ease),
+    --ink var(--theme-ease),
+    --accent var(--theme-ease),
+    --glow var(--theme-ease);
+}
+
+:root.theme-instant { transition: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --theme-ease: <span class="tok-n">0.22s</span> linear; }
+}</code></pre>
+        </div>
+        <p class="card-copy">This is the exact pattern powering palette transitions across this site. Toggle <code>.theme-instant</code> during initial boot so returning visitors never see a startup color flash.</p>
+      </article>
+
+      <article class="hub-card glass" id="true-390px-mobile-cdp" data-filter-item data-category="browser-qa" data-search="true 390px mobile emulation chrome cdp browser qa playwright setDeviceMetricsOverride innerWidth scrollWidth">
+        <div class="hub-card-head">
+          <h3>True 390px Mobile Emulation via Chrome CDP</h3>
+          <span class="hub-badge warm">Browser QA</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> Headless Chrome with a plain --window-size flag can crop a wider layout instead of reflowing to a real phone width. Sending CDP device metrics and asserting innerWidth and scrollWidth catches genuine overflow.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>mobile-cdp-qa.mjs · Playwright + CDP</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy True 390px Mobile Emulation via Chrome CDP">copy</button>
+          </div>
+          <pre tabindex="0"><code>import assert from <span class="tok-s">&quot;node:assert/strict&quot;</span>;
+import { chromium } from <span class="tok-s">&quot;playwright&quot;</span>;
+
+<span class="tok-k">const</span> url = process.argv[<span class="tok-n">2</span>] || <span class="tok-s">&quot;http://127.0.0.1:8080/snippets/&quot;</span>;
+<span class="tok-k">const</span> browser = <span class="tok-k">await</span> chromium.launch();
+<span class="tok-k">const</span> context = <span class="tok-k">await</span> browser.newContext({ hasTouch: <span class="tok-k">true</span>, isMobile: <span class="tok-k">true</span> });
+<span class="tok-k">const</span> page = <span class="tok-k">await</span> context.newPage();
+
+<span class="tok-k">const</span> cdp = <span class="tok-k">await</span> context.newCDPSession(page);
+<span class="tok-k">await</span> cdp.send(<span class="tok-s">&quot;Emulation.setDeviceMetricsOverride&quot;</span>, {
+  width: <span class="tok-n">390</span>,
+  height: <span class="tok-n">844</span>,
+  deviceScaleFactor: <span class="tok-n">2</span>,
+  mobile: <span class="tok-k">true</span>
+});
+
+<span class="tok-k">await</span> page.goto(url, { waitUntil: <span class="tok-s">&quot;networkidle&quot;</span> });
+<span class="tok-k">const</span> metrics = <span class="tok-k">await</span> page.evaluate(() =&gt; ({
+  innerWidth: window.innerWidth,
+  scrollWidth: document.documentElement.scrollWidth
+}));
+
+assert.equal(metrics.innerWidth, <span class="tok-n">390</span>, <span class="tok-s">`Expected 390px, got ${metrics.innerWidth}`</span>);
+assert.ok(metrics.scrollWidth &lt;= <span class="tok-n">390</span>, <span class="tok-s">`Overflow: ${metrics.scrollWidth}px`</span>);
+console.log(<span class="tok-s">&quot;PASS mobile 390px:&quot;</span>, metrics);
+<span class="tok-k">await</span> browser.close();</code></pre>
+        </div>
+        <p class="card-copy">Run this check against a local static server before capturing phone review stills. For hash-linked sections, navigate first and scroll explicitly before taking a screenshot.</p>
+      </article>
+
+      <article class="hub-card glass" id="clipped-label-detector" data-filter-item data-category="browser-qa" data-search="clipped label detector browser qa dom audit overflow hidden range getBoundingClientRect treewalker">
+        <div class="hub-card-head">
+          <h3>Clipped Label Detector</h3>
+          <span class="hub-badge warm">Browser QA</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> A page can pass document scrollWidth checks and still slice off the last characters of a button, chip, or heading inside an overflow-clipping parent. Measuring text ranges against clipping ancestors catches it.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>clipped-labels.js · JavaScript</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy Clipped Label Detector">copy</button>
+          </div>
+          <pre tabindex="0"><code><span class="tok-k">function</span> findClippedLabels(scope = document.body) {
+  <span class="tok-k">const</span> clipped = [];
+  <span class="tok-k">const</span> walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT);
+
+  <span class="tok-k">for</span> (<span class="tok-k">let</span> node = walker.nextNode(); node; node = walker.nextNode()) {
+    <span class="tok-k">const</span> text = node.textContent.trim();
+    <span class="tok-k">const</span> el = node.parentElement;
+    <span class="tok-k">if</span> (!text || !el || !el.getClientRects().length) continue;
+
+    <span class="tok-k">const</span> range = document.createRange();
+    range.selectNodeContents(node);
+    <span class="tok-k">const</span> rect = range.getBoundingClientRect();
+    <span class="tok-k">if</span> (rect.width &lt; <span class="tok-n">2</span> || rect.height &lt; <span class="tok-n">2</span>) continue;
+
+    <span class="tok-k">for</span> (<span class="tok-k">let</span> box = el; box; box = box.parentElement) {
+      <span class="tok-k">const</span> ox = getComputedStyle(box).overflowX;
+      <span class="tok-k">if</span> (ox === <span class="tok-s">&quot;visible&quot;</span> || box.clientWidth &lt; <span class="tok-n">2</span>) continue;
+      <span class="tok-k">if</span> ((ox === <span class="tok-s">&quot;auto&quot;</span> || ox === <span class="tok-s">&quot;scroll&quot;</span>) &amp;&amp; box.scrollWidth &gt; box.clientWidth) break;
+      <span class="tok-k">const</span> left = box.getBoundingClientRect().left + box.clientLeft;
+      <span class="tok-k">if</span> (rect.left &lt; left - <span class="tok-n">1</span> || rect.right &gt; left + box.clientWidth + <span class="tok-n">1</span>) {
+        clipped.push({ text: text.slice(<span class="tok-n">0</span>, <span class="tok-n">40</span>), container: box.tagName.toLowerCase() });
+        break;
+      }
+    }
+  }
+  <span class="tok-k">return</span> clipped;
+}</code></pre>
+        </div>
+        <p class="card-copy">Execute <code>findClippedLabels()</code> inside DevTools or Playwright at both 390px and 1440px. Inspect every flagged label at full resolution to separate intentional ellipsis from real cuts.</p>
+      </article>
+
+      <article class="hub-card glass" id="pre-publish-privacy-scan" data-filter-item data-category="github-pages" data-search="pre publish privacy secret scan github pages dist-pages bash grep email check">
+        <div class="hub-card-head">
+          <h3>Pre-Publish Privacy &amp; Secret Scan</h3>
+          <span class="hub-badge">GitHub Pages</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> Draft folders pick up local workstation paths, internal hostnames, and stray contact addresses. Scanning the staged dist-pages folder before pushing stops private data from reaching a public repository.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>pre-publish-scan.sh · Bash</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy Pre-Publish Privacy and Secret Scan">copy</button>
+          </div>
+          <pre tabindex="0"><code><span class="tok-c">#!/usr/bin/env bash</span>
+<span class="tok-k">set</span> -euo pipefail
+
+DIST=<span class="tok-s">&quot;${1:-dist-pages}&quot;</span>
+ALLOW_EMAIL=<span class="tok-s">&quot;${PUBLIC_EMAIL:?Set PUBLIC_EMAIL before scanning}&quot;</span>
+
+<span class="tok-c"># Pass local patterns via env so the scanner itself holds no private literals</span>
+HOME_PREFIX=<span class="tok-s">&quot;${HOME_DIR_PREFIX:-&lt;home-dir-prefix&gt;}&quot;</span>
+PRIVATE_NET=<span class="tok-s">&quot;${PRIVATE_IP_REGEX:-&lt;private-ip-regex&gt;}&quot;</span>
+EXTRA_DENY=<span class="tok-s">&quot;${DENY_PATTERN:-&lt;retired-brand-or-host&gt;}&quot;</span>
+
+<span class="tok-k">echo</span> <span class="tok-s">&quot;Scanning $DIST for local paths and private patterns...&quot;</span>
+<span class="tok-k">if</span> <span class="tok-k">grep</span> -rInE <span class="tok-s">&quot;${HOME_PREFIX}|${PRIVATE_NET}|${EXTRA_DENY}&quot;</span> <span class="tok-s">&quot;$DIST&quot;</span>; <span class="tok-k">then</span>
+  <span class="tok-k">echo</span> <span class="tok-s">&quot;FAIL: blocked pattern found in $DIST&quot;</span> &gt;&amp;<span class="tok-n">2</span>
+  exit <span class="tok-n">1</span>
+<span class="tok-k">fi</span>
+
+<span class="tok-k">echo</span> <span class="tok-s">&quot;Checking email addresses in $DIST...&quot;</span>
+<span class="tok-k">grep</span> -rIohE <span class="tok-s">&#x27;[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}&#x27;</span> <span class="tok-s">&quot;$DIST&quot;</span> \
+  | sort -u \
+  | <span class="tok-k">grep</span> -vxF <span class="tok-s">&quot;$ALLOW_EMAIL&quot;</span> \
+  &amp;&amp; { <span class="tok-k">echo</span> <span class="tok-s">&quot;FAIL: unexpected email found&quot;</span> &gt;&amp;<span class="tok-n">2</span>; exit <span class="tok-n">1</span>; } || <span class="tok-k">true</span>
+
+<span class="tok-k">echo</span> <span class="tok-s">&quot;PASS: $DIST is clear to stage.&quot;</span></code></pre>
+        </div>
+        <p class="card-copy">Run this against your packaged <code>dist-pages/</code> directory with your own local environment variables set, right after your static link checker passes and before any public git push.</p>
+      </article>
+
+      <article class="hub-card glass" id="github-pages-noreply-identity" data-filter-item data-category="github-pages" data-search="github pages noreply publish identity gh api user git user.email commit bash">
+        <div class="hub-card-head">
+          <h3>GitHub Pages Noreply Publish Identity</h3>
+          <span class="hub-badge">GitHub Pages</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> Publishing a static site from an isolated staging folder keeps drafts and raw screenshots out of history, while committing with GitHub's numeric noreply identity keeps personal email metadata off public commits.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>publish-pages.sh · Bash + gh CLI</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy GitHub Pages Noreply Publish Identity">copy</button>
+          </div>
+          <pre tabindex="0"><code>#!/usr/bin/env bash
+<span class="tok-k">set</span> -euo pipefail
+
+STAGE_DIR=<span class="tok-s">&quot;${1:-dist-pages}&quot;</span>
+GH_USER=<span class="tok-s">&quot;$(gh api user --jq .login)&quot;</span>
+GH_ID=<span class="tok-s">&quot;$(gh api user --jq .id)&quot;</span>
+NOREPLY=<span class="tok-s">&quot;${GH_ID}+${GH_USER}@users.noreply.github.com&quot;</span>
+
+cd <span class="tok-s">&quot;$STAGE_DIR&quot;</span>
+<span class="tok-k">git</span> init -q -b main
+<span class="tok-k">git</span> add -A
+<span class="tok-k">git</span> -c user.name=<span class="tok-s">&quot;$GH_USER&quot;</span> -c user.email=<span class="tok-s">&quot;$NOREPLY&quot;</span> \
+  commit -qm <span class="tok-s">&quot;Publish static site update&quot;</span>
+
+# Push staged output and check Pages build status
+<span class="tok-k">git</span> push -q origin HEAD:main
+<span class="tok-k">gh</span> api <span class="tok-s">&quot;repos/${GH_USER}/${GH_USER}.github.io/pages/builds/latest&quot;</span> --jq .status</code></pre>
+        </div>
+        <p class="card-copy">Always build and link-check a clean <code>dist-pages/</code> output first rather than pushing from a working draft tree, then confirm every live route returns HTTP 200 after Pages reports <code>built</code>.</p>
+      </article>
+
+      <article class="hub-card glass" id="accessible-dialog-focus-restoration" data-filter-item data-category="css-ui" data-search="accessible native dialog focus restoration css ui html modal showModal close aria-expanded keyboard">
+        <div class="hub-card-head">
+          <h3>Accessible Native &lt;dialog&gt; Focus Restoration</h3>
+          <span class="hub-badge hot">CSS &amp; UI</span>
+        </div>
+        <p class="why-box"><strong>Why I use this:</strong> Native HTML &lt;dialog&gt; provides top-layer stacking, backdrop styling, and Escape dismissal out of the box. Capturing the invoking control and root overflow keeps keyboard focus and scroll position predictable on close.</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <span>dialog-focus.js · JavaScript</span>
+            <button type="button" class="copy-btn" data-label="copy" aria-label="Copy Accessible Native dialog Focus Restoration">copy</button>
+          </div>
+          <pre tabindex="0"><code><span class="tok-k">function</span> bindModalDialog(triggerBtn, dialogEl) {
+  <span class="tok-k">let</span> invoker = <span class="tok-k">null</span>;
+  <span class="tok-k">let</span> prevOverflow = <span class="tok-s">&quot;&quot;</span>;
+
+  triggerBtn.addEventListener(<span class="tok-s">&quot;click&quot;</span>, () =&gt; {
+    invoker = document.activeElement || triggerBtn;
+    prevOverflow = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = <span class="tok-s">&quot;hidden&quot;</span>;
+    triggerBtn.setAttribute(<span class="tok-s">&quot;aria-expanded&quot;</span>, <span class="tok-s">&quot;true&quot;</span>);
+    dialogEl.showModal();
+  });
+
+  dialogEl.addEventListener(<span class="tok-s">&quot;close&quot;</span>, () =&gt; {
+    document.documentElement.style.overflow = prevOverflow;
+    triggerBtn.setAttribute(<span class="tok-s">&quot;aria-expanded&quot;</span>, <span class="tok-s">&quot;false&quot;</span>);
+    <span class="tok-k">if</span> (invoker &amp;&amp; typeof invoker.focus === <span class="tok-s">&quot;function&quot;</span>) {
+      invoker.focus();
+    }
+    invoker = <span class="tok-k">null</span>;
+  });
+
+  dialogEl.addEventListener(<span class="tok-s">&quot;click&quot;</span>, (e) =&gt; {
+    <span class="tok-k">if</span> (e.target === dialogEl) dialogEl.close();
+  });
+}</code></pre>
+        </div>
+        <p class="card-copy">Attach a visible close button to <code>dialogEl.close()</code> and rely on the native <code>close</code> event so Escape, backdrop clicks, and explicit button clicks all restore focus and scroll state identically.</p>
+      </article>
+    </div>
+
+    <div id="snippets-list-empty" class="glass empty-state" hidden>
+      <p>No snippets match that filter. Clear the search or pick another track to see all 8 patterns.</p>
+    </div>
+
+    <section class="yt-cta glass" aria-labelledby="yt-cta-heading">
+      <h2 id="yt-cta-heading"><span class="hash">#</span> from the youtube walkthroughs</h2>
+      <p>Every snippet on this page backs a real step in the ADHD workflow. Want the full process behind them, or want to request a pattern from a recent video? Explore the storyboards or send a note directly.</p>
+      <div class="card-actions">
+        <a class="hub-btn" href="../skills/index.html"><span class="ps1">$</span> open skills &amp; storyboards <span aria-hidden="true">&rarr;</span></a>
+        <a class="hub-btn secondary" href="../lessons/index.html"><span class="ps1">$</span> read lessons learned <span aria-hidden="true">&rarr;</span></a>
+        <a class="hub-btn secondary" href="mailto:cramirez18444@gmail.com?subject=ADHD%20Snippets%20Question">email cramirez18444@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="site-menu" class="menu-dialog" aria-label="Site navigation">
+    <div class="menu-head">
+      <span class="menu-title">adhd<span class="caret">_</span> navigation</span>
+      <button type="button" class="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><a href="../index.html"><span>home</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../creations/index.html"><span>creations</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../skills/index.html"><span>skills &amp; storyboards</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../snippets/index.html" aria-current="page"><span>snippets</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../lessons/index.html"><span>lessons learned</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../gallery/index.html"><span>design gallery</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../index.html#contact"><span>contact</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </dialog>
+
+  <footer><span class="ps1">$</span> echo "© 2026 ADHD · AI Driven Haptic Design" <span class="sep">·</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></footer>
+
+  <script src="../adhd.js"></script>
+  <script src="../hub.js"></script>
+</body>
+</html>

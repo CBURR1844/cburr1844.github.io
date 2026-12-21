@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ADHD · AI Driven Haptic Design</title>
-  <meta name="description" content="ADHD (AI Driven Haptic Design): native iPhone and iPad apps and games by Cristopher Ramirez, military veteran and AI engineer.">
+  <meta name="description" content="ADHD (AI Driven Haptic Design): YouTube companion hub with native iPhone and iPad apps, custom AI skill storyboards, code snippets, and engineering lessons by Cristopher Ramirez.">
   <meta name="theme-color" content="#05060a">
   <link rel="canonical" href="https://cburr1844.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ADHD · AI Driven Haptic Design">
   <meta property="og:title" content="ADHD · AI Driven Haptic Design">
-  <meta property="og:description" content="Native iPhone and iPad apps and games by Cristopher Ramirez, military veteran and AI engineer.">
+  <meta property="og:description" content="YouTube companion hub: native apps, 14 custom AI skill storyboards, workflow snippets, and engineering lessons by Cristopher Ramirez.">
   <meta property="og:url" content="https://cburr1844.github.io/">
   <meta property="og:image" content="https://cburr1844.github.io/assets/og/og-home.jpg">
   <meta property="og:image:width" content="1200">
@@ -21,38 +21,128 @@
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hub.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <!-- Animated ASCII/binary aurora field (see adhd.js). Purely decorative. -->
   <canvas id="field" aria-hidden="true"></canvas>
   <div class="scanlines" aria-hidden="true"></div>
 
-  <header class="hero">
-    <nav class="glass nav">
-      <span class="mark">adhd<span class="caret">_</span></span>
-      <a href="#about">about</a>
-      <a href="#projects">projects</a>
-      <a href="gallery/index.html">gallery</a>
-      <a href="#contact">contact</a>
+  <header class="hero home-hero">
+    <nav class="glass nav" aria-label="Primary">
+      <a class="mark" href="index.html" aria-current="page">adhd<span class="caret">_</span></a>
+      <div class="nav-links">
+        <a href="creations/index.html">creations</a>
+        <a href="skills/index.html">skills</a>
+        <a href="snippets/index.html">snippets</a>
+        <a href="lessons/index.html">lessons</a>
+        <a href="gallery/index.html">gallery</a>
+        <a href="#contact">contact</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">menu</button>
     </nav>
 
     <div class="hero-body">
-      <p class="prompt"><span class="ps1">~/adhd $</span> whoami --hyperfocus<span class="cursor" aria-hidden="true"></span></p>
+      <p class="prompt"><span class="ps1">~/adhd $</span> <span class="cmd-nowrap">whoami --youtube-hub<span class="cursor" aria-hidden="true"></span></span></p>
       <h1 class="tag-word" data-text="ADHD"><span class="sr-only">ADHD: AI Driven Haptic Design</span><span aria-hidden="true">ADHD</span></h1>
       <p class="expansion" aria-hidden="true"><span><b>A</b>I</span> <span><b>D</b>riven</span> <span><b>H</b>aptic</span> <span><b>D</b>esign</span></p>
-      <p class="lede">Native apps and games for iPhone and iPad, by Cristopher Ramirez: military veteran and AI engineer.</p>
-      <p class="stack"><span>swift</span><span>swiftui</span><span>spritekit</span></p>
+      <p class="lede">The public companion hub for my YouTube channel: native iOS apps, 14 custom AI skill storyboards, workflow snippets, and real engineering lessons by Cristopher Ramirez.</p>
+      <div class="hero-actions">
+        <a class="hero-cta-primary" href="skills/index.html">$ explore skills &rarr;</a>
+        <a class="hero-cta-secondary" href="creations/index.html">$ creations</a>
+        <a class="hero-cta-secondary" href="#contact">request access</a>
+      </div>
+      <p class="stack"><span>swiftui</span><span>spritekit</span><span>14 ai skills</span><span>8 snippets</span><span>17 lessons</span></p>
     </div>
   </header>
 
-  <main>
-    <section id="about" class="glass panel">
-      <h2><span class="hash">#</span> about</h2>
-      <p>I'm Cristopher Ramirez, a military veteran and an AI engineer. ADHD is my studio, and yes, the name is on purpose. I build native apps and games for iPhone and iPad, with clear interaction and a hand-crafted visual style.</p>
+  <main id="main-content" class="hub-main">
+    <section id="about" class="glass panel about-panel">
+      <div class="about-grid">
+        <div>
+          <h2><span class="hash">#</span> about</h2>
+          <p>I'm Cristopher Ramirez, a military veteran and AI engineer. ADHD is my studio, and yes, the name is on purpose. Most of my apps and agent skills live in private repositories while in development. This site is the public reference I point to in YouTube videos so you can inspect how each piece works and reach out if you want a walkthrough or early access.</p>
+        </div>
+        <aside class="about-rail" aria-label="Hub inventory">
+          <p class="about-rail-title">Inside this companion hub</p>
+          <ul class="about-rail-list">
+            <li><strong>14</strong> custom skills + <strong>56</strong> storyboard frames</li>
+            <li><strong>7</strong> public apps &amp; private-build previews</li>
+            <li><strong>8</strong> copy-ready workflow snippets</li>
+            <li><strong>17</strong> real field lessons learned</li>
+            <li><a href="mailto:cramirez18444@gmail.com?subject=ADHD%20YouTube%20Hub%20inquiry">cramirez18444@gmail.com</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="hub" aria-labelledby="hub-heading">
+      <h2 id="hub-heading" class="section-title"><span class="hash">#</span> explore the hub</h2>
+      <div class="hub-teasers">
+        <article class="hub-teaser-card glass">
+          <p class="meta">14 custom skills · 56 visual storyboard frames</p>
+          <h3><a href="skills/index.html">Skills &amp; Storyboards</a></h3>
+          <div class="teaser-strip" aria-hidden="true">
+            <div class="teaser-thumb">
+              <svg viewBox="0 0 220 138" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="22" width="60" height="94" rx="10" fill="none" stroke="var(--accent)" stroke-width="1.8"/>
+                <text x="36" y="62" text-anchor="middle" fill="var(--ink)" font-family="monospace" font-size="14" font-weight="700">Why</text>
+                <text x="36" y="84" text-anchor="middle" fill="var(--accent)" font-family="monospace" font-size="11.5">spark</text>
+                <path d="M68 69 L78 69" stroke="var(--hot)" stroke-width="2.2"/>
+                <rect x="80" y="22" width="60" height="94" rx="10" fill="none" stroke="var(--glow)" stroke-width="1.8"/>
+                <text x="110" y="62" text-anchor="middle" fill="var(--ink)" font-family="monospace" font-size="14" font-weight="700">Flow</text>
+                <text x="110" y="84" text-anchor="middle" fill="var(--glow)" font-family="monospace" font-size="11.5">gates</text>
+                <path d="M142 69 L152 69" stroke="var(--hot)" stroke-width="2.2"/>
+                <rect x="154" y="22" width="60" height="94" rx="10" fill="none" stroke="var(--warm)" stroke-width="1.8"/>
+                <text x="184" y="62" text-anchor="middle" fill="var(--ink)" font-family="monospace" font-size="14" font-weight="700">Ship</text>
+                <text x="184" y="84" text-anchor="middle" fill="var(--warm)" font-family="monospace" font-size="11.5">proof</text>
+              </svg>
+            </div>
+            <div class="teaser-thumb">
+              <svg viewBox="0 0 220 138" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="18" width="200" height="36" rx="8" fill="none" stroke="var(--accent)" stroke-width="1.8"/>
+                <text x="110" y="41" text-anchor="middle" fill="var(--accent)" font-family="monospace" font-size="13.5" font-weight="700">14 custom + 8 MIT</text>
+                <rect x="10" y="68" width="94" height="48" rx="8" fill="none" stroke="var(--hot)" stroke-width="1.6"/>
+                <text x="57" y="96" text-anchor="middle" fill="var(--ink)" font-family="monospace" font-size="12" font-weight="700">super-cook</text>
+                <rect x="116" y="68" width="94" height="48" rx="8" fill="none" stroke="var(--glow)" stroke-width="1.6"/>
+                <text x="163" y="96" text-anchor="middle" fill="var(--ink)" font-family="monospace" font-size="11.5" font-weight="700">select-model</text>
+              </svg>
+            </div>
+          </div>
+          <p>Step through why each custom AI skill was built, how it runs, what guardrails keep it honest, and the 8 third-party MIT skills credited alongside them.</p>
+          <p class="open"><a href="skills/index.html"><span class="ps1">$</span> open skills <span aria-hidden="true">&rarr;</span></a></p>
+        </article>
+
+        <article class="hub-teaser-card glass">
+          <p class="meta">7 projects · public apps &amp; previews</p>
+          <h3><a href="creations/index.html">Creations</a></h3>
+          <div class="teaser-strip">
+            <div class="teaser-thumb"><img src="assets/shots/gate-relay-1.jpg" alt="Gate Relay iPhone gameplay preview" width="432" height="940"></div>
+            <div class="teaser-thumb"><img class="thumb-brain" src="assets/shots/brain-kata-b2-today.jpg" alt="Brain Kata rotating woodblock Today screen" width="432" height="940"></div>
+          </div>
+          <p>Gate Relay, Brain Kata (104 free decks), Bible Study Lab, Design Gallery, Omarchy Game Boy Hub, plus high-level previews of Romeo and Optimus Tunes.</p>
+          <p class="open"><a href="creations/index.html"><span class="ps1">$</span> open creations <span aria-hidden="true">&rarr;</span></a></p>
+        </article>
+
+        <article class="hub-teaser-card glass">
+          <p class="meta">8 reusable patterns · copy-ready</p>
+          <h3><a href="snippets/index.html">Snippets</a></h3>
+          <p>Sanitized, copy-ready prompts, Chrome CDP mobile viewport checks, CSS token transitions, and GitHub Pages publishing guards pulled straight from real builds.</p>
+          <p class="open"><a href="snippets/index.html"><span class="ps1">$</span> open snippets <span aria-hidden="true">&rarr;</span></a></p>
+        </article>
+
+        <article class="hub-teaser-card glass">
+          <p class="meta">17 real incidents · field rules</p>
+          <h3><a href="lessons/index.html">Lessons Learned</a></h3>
+          <p>Short, blunt notes from real build failures: blind AI judge bias, order effects, voice-to-text traps, and the concrete rules I use on every project now.</p>
+          <p class="open"><a href="lessons/index.html"><span class="ps1">$</span> open lessons <span aria-hidden="true">&rarr;</span></a></p>
+        </article>
+      </div>
     </section>
 
     <section id="projects">
-      <h2 class="section-title"><span class="hash">#</span> projects</h2>
+      <h2 class="section-title"><span class="hash">#</span> featured apps</h2>
 
       <article class="project glass">
         <div class="project-copy">
@@ -77,10 +167,10 @@
 
       <article class="project glass flip">
         <div class="project-copy">
-          <p class="meta">app · iphone &amp; ipad · internal beta development</p>
+          <p class="meta">app · iphone &amp; ipad · internal beta · 104 free decks</p>
           <h3><a href="brain-kata/index.html">Brain Kata</a></h3>
           <p class="kata-tag">Repeat. Refine. Remember.</p>
-          <p>Native flashcards with FSRS-6 scheduling. Meet Braino in the latest internal candidate: warm-up scenes, training belts, rotating woodblock artwork and optional iCloud Drive backup.</p>
+          <p>Native flashcards with FSRS-6 scheduling. Meet Braino in the latest internal candidate: warm-up scenes, training belts, rotating woodblock artwork, a 104-deck open catalog, and optional iCloud Drive backup.</p>
           <p class="open"><a href="brain-kata/updates/index.html">Development update &rarr;</a> · <a href="brain-kata/index.html#links">Links &amp; support &rarr;</a></p>
           <p class="open"><a href="brain-kata/index.html"><span class="ps1">$</span> open brain-kata <span aria-hidden="true">&rarr;</span></a></p>
         </div>
@@ -97,6 +187,16 @@
           <a class="carousel-link" href="brain-kata/index.html" aria-label="Open the Brain Kata page"><span>open &rarr;</span></a>
         </div>
       </article>
+
+      <article class="glass panel teaser">
+        <p class="meta">app · iphone · free, offline, private</p>
+        <h3><a href="bible-study-lab/index.html">Bible Study Lab</a></h3>
+        <p>Read the Bible, then go as deep as you like. Hebrew and Greek word study, 17 versions, Passage Guide, notes. Free, offline, private.</p>
+        <p class="open">
+          <a href="bible-study-lab/index.html"><span class="ps1">$</span> open bible-study-lab <span aria-hidden="true">&rarr;</span></a>
+          <a href="creations/index.html">All 7 creations &rarr;</a>
+        </p>
+      </article>
     </section>
 
     <section id="design-gallery" class="glass panel teaser">
@@ -106,16 +206,34 @@
     </section>
 
     <section id="contact" class="glass panel">
-      <h2><span class="hash">#</span> contact</h2>
+      <h2><span class="hash">#</span> contact &amp; youtube companion</h2>
+      <p class="card-copy">Most of these tools live in private repositories while in active development. Saw a skill or project in a video and want to explore it? Send a note with the name of the item you want.</p>
       <ul class="links">
         <li><span class="arrow">&gt;</span> <a href="https://github.com/CBURR1844">github.com/CBURR1844</a></li>
-        <li><span class="arrow">&gt;</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></li>
+        <li><span class="arrow">&gt;</span> <a href="mailto:cramirez18444@gmail.com?subject=ADHD%20YouTube%20Hub%20inquiry">cramirez18444@gmail.com</a></li>
       </ul>
     </section>
   </main>
 
+  <dialog id="site-menu" class="menu-dialog" aria-label="Site navigation">
+    <div class="menu-head">
+      <span class="menu-title">adhd<span class="caret">_</span> navigation</span>
+      <button type="button" class="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><a href="index.html" aria-current="page"><span>home</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="creations/index.html"><span>creations</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="skills/index.html"><span>skills &amp; storyboards</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="snippets/index.html"><span>snippets</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="lessons/index.html"><span>lessons learned</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="gallery/index.html"><span>design gallery</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="#contact"><span>contact</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </dialog>
+
   <footer><span class="ps1">$</span> echo "© 2026 ADHD · AI Driven Haptic Design" <span class="sep">·</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></footer>
 
   <script src="adhd.js"></script>
+  <script src="hub.js"></script>
 </body>
 </html>

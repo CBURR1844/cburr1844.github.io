@@ -1,0 +1,303 @@
+{
+  "section": "lessons",
+  "title": "Lessons Learned Field Manual",
+  "subtitle": "Seventeen real engineering, design, and AI-workflow failures turned into standing house rules.",
+  "author": "Cristopher Ramirez",
+  "studio": "ADHD · AI Driven Haptic Design",
+  "canonical": "https://cburr1844.github.io/lessons/",
+  "total": 17,
+  "categories": [
+    {
+      "id": "ai-judges",
+      "label": "AI Judges",
+      "count": 4
+    },
+    {
+      "id": "design-taste",
+      "label": "Design Taste",
+      "count": 5
+    },
+    {
+      "id": "shipping-ops",
+      "label": "Shipping & Ops",
+      "count": 5
+    },
+    {
+      "id": "voice-workflow",
+      "label": "Voice & Workflow",
+      "count": 3
+    }
+  ],
+  "lessons": [
+    {
+      "id": "nine-judges-zero-votes",
+      "title": "Nine judges, zero votes, one winner.",
+      "category": "ai-judges",
+      "categoryLabel": "AI Judges",
+      "whatBroke": "Nine AI critics ranked the Daylight layout dead last every single time during concept testing. After 97 minutes building their top pick, I looked at the options for two minutes and picked Daylight. Critics score against written specs; they do not predict human taste.",
+      "ruleNow": "Use AI judges to find faults inside a chosen look. Let human eyes pick the aesthetic direction.",
+      "keywords": [
+        "judges",
+        "critics",
+        "daylight",
+        "taste",
+        "concept",
+        "direction"
+      ]
+    },
+    {
+      "id": "never-tell-a-judge-old",
+      "title": "Never tell a judge which page is the old one.",
+      "category": "ai-judges",
+      "categoryLabel": "AI Judges",
+      "whatBroke": "Labeling one capture live and the other new handed the AI critic a script. It dunked on the older page by 8 points purely because the label said it was old.",
+      "ruleNow": "Strip version labels and run every comparison blind, or the score does not count.",
+      "keywords": [
+        "blind",
+        "bias",
+        "labels",
+        "scores",
+        "judges",
+        "comparison"
+      ]
+    },
+    {
+      "id": "judges-love-second",
+      "title": "Judges love whatever they see second.",
+      "category": "ai-judges",
+      "categoryLabel": "AI Judges",
+      "whatBroke": "Showing the exact same two pages in A-then-B order shifted critic scores by 5 to 7 points toward whichever version appeared last. Position bias masqueraded as a design upgrade.",
+      "ruleNow": "Shuffle presentation order and compare reversed pairs across fresh critics before trusting any score gap.",
+      "keywords": [
+        "order",
+        "bias",
+        "shuffle",
+        "pairs",
+        "scores",
+        "judges"
+      ]
+    },
+    {
+      "id": "basic-is-a-full-sentence",
+      "title": "\"Basic\" is a full sentence.",
+      "category": "design-taste",
+      "categoryLabel": "Design Taste",
+      "whatBroke": "Eight safe, templated theme mockups went straight into the bin. Generic grids and timid palettes fail the first glance test on a brand built to stand out.",
+      "ruleNow": "Bring bold visual conviction on the first pass. Do not bring a beige knife to a car show.",
+      "keywords": [
+        "basic",
+        "themes",
+        "mockups",
+        "taste",
+        "generic",
+        "palette"
+      ]
+    },
+    {
+      "id": "make-names-not-spreadsheet",
+      "title": "A grid of make names is an Excel spreadsheet.",
+      "category": "design-taste",
+      "categoryLabel": "Design Taste",
+      "whatBroke": "Plain text grids of vehicle makes looked like a parts ledger instead of a flagship storefront, even after asking for emblems four separate times.",
+      "ruleNow": "Use crisp make badges sized to read at a glance, never raw text tables dressed up as navigation.",
+      "keywords": [
+        "badges",
+        "emblems",
+        "grid",
+        "excel",
+        "spreadsheet",
+        "navigation"
+      ]
+    },
+    {
+      "id": "page-should-not-breathe",
+      "title": "The page should not breathe.",
+      "category": "design-taste",
+      "categoryLabel": "Design Taste",
+      "whatBroke": "Pulsing cards, slow-fading glows, and ambient bobbing turned solid layouts into generic AI filler. Motion without intent distracts from the actual product.",
+      "ruleNow": "Cut idle breathing animations completely. Reserve motion for direct interaction and honor reduced-motion settings.",
+      "keywords": [
+        "breathing",
+        "animation",
+        "motion",
+        "slop",
+        "reduced-motion"
+      ]
+    },
+    {
+      "id": "put-hard-copy-bans-in-writing",
+      "title": "Put hard copy bans in writing.",
+      "category": "voice-workflow",
+      "categoryLabel": "Voice & Workflow",
+      "whatBroke": "Left to their own defaults, AI writers keep reaching for the same tired cliches and off-brand buzzwords, even ironically after you tell them to stop in chat.",
+      "ruleNow": "Put hard word bans in shared house rules and run an automated check on every draft before it ships.",
+      "keywords": [
+        "copy",
+        "banned",
+        "words",
+        "cliches",
+        "house-rules",
+        "writing"
+      ]
+    },
+    {
+      "id": "mirror-first",
+      "title": "Mirror first.",
+      "category": "design-taste",
+      "categoryLabel": "Design Taste",
+      "whatBroke": "An agent asked to refine an existing site wandered off and invented a dark orange redesign from scratch. Nobody asked for a restyle.",
+      "ruleNow": "Capture and mirror the live brand faithfully first, then change only the requested piece one step at a time.",
+      "keywords": [
+        "mirror",
+        "restyle",
+        "baseline",
+        "screenshots",
+        "brand",
+        "colors"
+      ]
+    },
+    {
+      "id": "skill-md-48kb-ceiling",
+      "title": "A SKILL.md over 48 KB gets bounced at the door.",
+      "category": "shipping-ops",
+      "categoryLabel": "Shipping & Ops",
+      "whatBroke": "Reverse Sear v10 grew to 56 KB and was rejected on upload because hosted agent platforms enforce a strict 48 KB limit per skill file.",
+      "ruleNow": "Keep core skill guides lean, move heavy judge templates into companion kit folders, and enforce the 48 KB cap in pre-commit checks.",
+      "keywords": [
+        "skill",
+        "48kb",
+        "size",
+        "limit",
+        "kit",
+        "templates",
+        "pre-commit"
+      ]
+    },
+    {
+      "id": "square-eats-your-headings",
+      "title": "Square eats your headings.",
+      "category": "shipping-ops",
+      "categoryLabel": "Shipping & Ops",
+      "whatBroke": "Product descriptions written with standard h2 tags came back stripped empty inside the Square storefront app because its HTML sanitizer drops heading elements.",
+      "ruleNow": "Stick to Square's allowed inline markup and format item subheadings with bold paragraphs instead of heading tags.",
+      "keywords": [
+        "square",
+        "headings",
+        "h2",
+        "html",
+        "sanitizer",
+        "storefront"
+      ]
+    },
+    {
+      "id": "probably-works-not-fitment",
+      "title": "\"Probably works\" is not a fitment.",
+      "category": "shipping-ops",
+      "categoryLabel": "Shipping & Ops",
+      "whatBroke": "Treating a footnoted maybe on a hardware compatibility sheet as a green light leads straight to broken installs and bad customer experiences.",
+      "ruleNow": "Any caveat or footnote on the compatibility sheet is an automatic no. Never list or ship an unverified fitment.",
+      "keywords": [
+        "fitment",
+        "compatibility",
+        "caveat",
+        "hardware",
+        "verification"
+      ]
+    },
+    {
+      "id": "never-click-reset-dns",
+      "title": "Never click \"Reset DNS records\".",
+      "category": "shipping-ops",
+      "categoryLabel": "Shipping & Ops",
+      "whatBroke": "A single hasty DNS reset wipes MX, SPF, DKIM, and DMARC records and silently kills incoming and outgoing business email.",
+      "ruleNow": "Back up and preserve every mail verification record before touching domain settings, and never use one-click DNS resets on a live domain.",
+      "keywords": [
+        "dns",
+        "email",
+        "mx",
+        "spf",
+        "dkim",
+        "dmarc",
+        "domain"
+      ]
+    },
+    {
+      "id": "text-lock-in-approves-wrong-brief",
+      "title": "A text \"Lock in\" approves the wrong brief just fine.",
+      "category": "voice-workflow",
+      "categoryLabel": "Voice & Workflow",
+      "whatBroke": "Written briefs earned fast text approvals even when the mental pictures did not match. One actual screenshot immediately changed the direction.",
+      "ruleNow": "Show a real preview, sketch, or clickable prototype before investing hours in the full build.",
+      "keywords": [
+        "preview",
+        "brief",
+        "screenshot",
+        "prototype",
+        "show-dont-describe"
+      ]
+    },
+    {
+      "id": "reddit-blocks-every-robot",
+      "title": "Reddit blocks every robot we own.",
+      "category": "shipping-ops",
+      "categoryLabel": "Shipping & Ops",
+      "whatBroke": "Automated fetch tools burned time retrying blocked Reddit threads instead of moving the actual research forward.",
+      "ruleNow": "Stop fighting bot walls after the first rejection. Ask the human to paste the thread text and keep going.",
+      "keywords": [
+        "reddit",
+        "crawler",
+        "robots",
+        "research",
+        "blocked",
+        "scrape"
+      ]
+    },
+    {
+      "id": "voice-to-text-is-a-puzzle",
+      "title": "Voice-to-text is a puzzle, not a typo.",
+      "category": "voice-workflow",
+      "categoryLabel": "Voice & Workflow",
+      "whatBroke": "Taking dictated prompts literally sent agents chasing nonexistent tools, like searching for \"Astro 6.2\" when the spoken request meant an image generation model.",
+      "ruleNow": "Read dictated instructions for intent in context first, and only ask to clarify when a misheard word changes what gets built.",
+      "keywords": [
+        "voice",
+        "dictation",
+        "transcription",
+        "intent",
+        "prompts"
+      ]
+    },
+    {
+      "id": "site-changed-clothes-photos-missed-memo",
+      "title": "The site changed clothes; the photos did not get the memo.",
+      "category": "design-taste",
+      "categoryLabel": "Design Taste",
+      "whatBroke": "A bright new storefront theme went live, but the image workflow still asked for the old dark-teal backdrop. Fourteen new product photos arrived dressed for last week's palette.",
+      "ruleNow": "Update photo prompts and asset pipeline instructions on the exact same day the site theme ships.",
+      "keywords": [
+        "photos",
+        "theme",
+        "palette",
+        "assets",
+        "pipeline",
+        "daylight"
+      ]
+    },
+    {
+      "id": "folder-name-testified",
+      "title": "The folder name testified.",
+      "category": "ai-judges",
+      "categoryLabel": "AI Judges",
+      "whatBroke": "Renaming screenshots to neutral letters meant nothing when the critic opened round-2/new/A.jpg and read the version straight out of the directory path.",
+      "ruleNow": "Copy stills into neutral, identically named folders so neither filenames nor parent paths leak which build is which.",
+      "keywords": [
+        "paths",
+        "folders",
+        "blind",
+        "leak",
+        "judges",
+        "screenshots"
+      ]
+    }
+  ]
+}

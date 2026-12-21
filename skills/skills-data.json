@@ -1,0 +1,711 @@
+{
+  "schemaVersion": 1,
+  "section": "skills",
+  "title": "Skills & Storyboards",
+  "contactEmail": "cramirez18444@gmail.com",
+  "categories": [
+    {
+      "id": "",
+      "label": "All",
+      "count": 14
+    },
+    {
+      "id": "orchestration",
+      "label": "Orchestration",
+      "count": 4
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 3
+    },
+    {
+      "id": "web-seo",
+      "label": "Web & SEO",
+      "count": 3
+    },
+    {
+      "id": "ops-tools",
+      "label": "Ops & Tools",
+      "count": 2
+    },
+    {
+      "id": "career",
+      "label": "Career",
+      "count": 2
+    }
+  ],
+  "customSkills": [
+    {
+      "slug": "central-skills",
+      "category": "orchestration",
+      "categoryLabel": "Orchestration",
+      "whyBuilt": "Running multiple coding agents on one computer meant one tool always ran last week's rules while another got the fix.",
+      "description": "One shared skills repository synced via symlinks into every local agent root, paired with a skill map and pre-commit secret checks.",
+      "keywords": [
+        "sync",
+        "symlinks",
+        "rules",
+        "map",
+        "repo",
+        "pre-commit",
+        "48kb",
+        "claude",
+        "codex",
+        "gemini",
+        "hermes"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20central-skills%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Stop rule drift across agents",
+          "text": "Separate local folders let fixes land in one CLI while sibling agents kept repeating outdated workflows."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Pull, symlink, pick, push back",
+          "text": "Start sessions with sync.sh pull, select the matching skill from the map, and push improvements back the same day."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Pre-commit scanner and 48 KB cap",
+          "text": "sync.sh check blocks API keys, .env files, local denylist matches, and any SKILL.md over 48 KB before commit."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Every agent runs today's playbook",
+          "text": "One repo update refreshes every agent root idempotently while keeping existing custom hooks and settings intact."
+        }
+      ]
+    },
+    {
+      "slug": "aware-orchestration",
+      "category": "orchestration",
+      "categoryLabel": "Orchestration",
+      "whyBuilt": "Large builds collide on shared files and burn through subscription limits when agents spawn helpers without ownership lanes or retry caps.",
+      "description": "Coordinates substantial multi-agent work under one dedicated coordinator with non-overlapping file ownership, live quota checks, and a one-recovery cap.",
+      "keywords": [
+        "coordinator",
+        "workers",
+        "worktrees",
+        "delegation",
+        "recovery",
+        "budget",
+        "cross-family",
+        "review",
+        "receipts"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20aware-orchestration%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Prevent colliding writers and retry loops",
+          "text": "Uncoordinated workers overwrite each other's files and silently drain capacity when failures retry unchecked."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Read capacity, brief, dispatch, verify",
+          "text": "One coordinator reads live quota windows, assigns isolated file lanes with verified skill lists, and runs cross-family review."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "One automatic recovery maximum",
+          "text": "Confirm prior attempts are settled before retrying once or switching pools; ask the owner before effort above high or a second recovery."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Predictable parallel delivery",
+          "text": "Independent worktrees finish in parallel with audited skill receipts while preserving reserves and human approval gates."
+        }
+      ]
+    },
+    {
+      "slug": "select-model",
+      "category": "orchestration",
+      "categoryLabel": "Orchestration",
+      "whyBuilt": "Picking models by habit drains specialist weekly allowance on routine tasks and leaves complex reviews without verified headroom.",
+      "description": "Tracks four independent quota pools, ranks Workhorse assignments by weekly headroom per hour until reset, and protects the final 25% Codex reserve.",
+      "keywords": [
+        "quota",
+        "pools",
+        "workhorse",
+        "specialist",
+        "weekly",
+        "reserve",
+        "effort",
+        "ranking",
+        "model",
+        "maker"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20select-model%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Stop treating four pools as one bucket",
+          "text": "Separate subscriptions and shared host allowances reset on different clocks; guessing exhausts specialist capacity early."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Rank weekly headroom per hour",
+          "text": "Refresh live balances, exclude pools at or below 10%, rank Workhorse by weekly percent divided by hours left, and keep specialists on tested roles."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Protect the last 25% weekly reserve",
+          "text": "Lock the final 25% of weekly Codex headroom until 24 hours before reset, cap auto-effort at high, and separate model makers for review."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Verified route per assignment",
+          "text": "Every task records requested and executed model evidence separately so subscription capacity lasts through the full week."
+        }
+      ]
+    },
+    {
+      "slug": "t3-delegation",
+      "category": "orchestration",
+      "categoryLabel": "Orchestration",
+      "whyBuilt": "Hosted or chat-based agents need a safe, one-shot way to hand heavy coding or analysis to local T3 Code without recursion loops.",
+      "description": "Runs a zero-quota preflight check, then pipes one sanitized brief over stdin to a local T3 coordinator for substantial code or analysis.",
+      "keywords": [
+        "t3",
+        "code",
+        "hermes-t3",
+        "stdin",
+        "preflight",
+        "analysis",
+        "delegation",
+        "handoff",
+        "token"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20t3-delegation%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Bridge chat agents to local tooling",
+          "text": "Quick questions stay in chat, while multi-file debugging and deep verification need local repository access and a second model."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Preflight check, then single stdin dispatch",
+          "text": "Verify project access with --check at zero quota cost, pipe a sanitized brief via stdin, and pass any active skill-handoff token."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "No recursion and no shell interpolation",
+          "text": "Block nested launches from workers, hooks, schedules, or T3 sessions, strip private details, and never evaluate brief text as shell code."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Audited result in one reply",
+          "text": "The launcher checks parent linkage, executed model, and plain-line skill receipts before returning one verified answer."
+        }
+      ]
+    },
+    {
+      "slug": "super-cook",
+      "category": "design",
+      "categoryLabel": "Design",
+      "whyBuilt": "First-draft coded pages look fine to the builder until blind critics compare them against the live site on desktop and phone.",
+      "description": "Coded web design workflow combining brand-faithful mirroring, blind multi-critic Cook rounds, a usability checklist, and a modern-web pass.",
+      "keywords": [
+        "coded",
+        "design",
+        "mirror",
+        "blind",
+        "critics",
+        "cook",
+        "loop",
+        "1440px",
+        "390px",
+        "accessibility",
+        "modern",
+        "web"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20super-cook%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Catch what self-review stops seeing",
+          "text": "Builders miss clipped mobile labels, weak contrast, and layout drift until neutral blind critics inspect real captures."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Mirror, build, blind Cook, harden",
+          "text": "Screenshot live pages at 1440px and 390px, build with brand tokens, run at least two reversed-order blind rounds, then run the code pass."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Keep brand tokens and zero AI slop",
+          "text": "Never restyle unasked, store colors in tokens and copy in data files, skip looping gimmicks, and wait for explicit merge approval."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Responsive pages proven before merge",
+          "text": "Ships desktop and phone verification, zero horizontal overflow, keyboard focus, reduced-motion support, and a before/after preview."
+        }
+      ]
+    },
+    {
+      "slug": "reverse-sear",
+      "category": "design",
+      "categoryLabel": "Design",
+      "whyBuilt": "Building a full page before validating the visual direction wastes hours when the real flaw was baked into a text brief.",
+      "description": "Tests open visual directions before coding: numbered reference cards, interactive phone concepts, prompt judging, and order-balanced build rounds.",
+      "keywords": [
+        "vision",
+        "concepts",
+        "reference",
+        "cards",
+        "blind",
+        "judges",
+        "order",
+        "bias",
+        "gain",
+        "stop",
+        "rule",
+        "taste",
+        "record"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20reverse-sear%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Attack the idea before writing code",
+          "text": "Text approvals pass vague briefs; showing real reference cards and phone sketches exposes wrong assumptions before repo work starts."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Three owner gates, balanced judging",
+          "text": "Present numbered reference cards, sketch 2 to 3 phone-first concepts, judge the build prompt, then run order-balanced build rounds."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Neutral paths and order-weighted gain",
+          "text": "Blind every directory name, balance New-first versus Old-first order across three fresh judges, and stop on plateau or negative gain."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Eyes pick the look, judges find faults",
+          "text": "Locks in a direction Chris chose visually and logs every pick and rejection into the persistent taste record for future runs."
+        }
+      ]
+    },
+    {
+      "slug": "arrow-callouts",
+      "category": "design",
+      "categoryLabel": "Design",
+      "whyBuilt": "Text instructions like 'click the gear at the top right' break down on dense dashboards when read on a phone screen.",
+      "description": "Measures exact UI bounding boxes and renders numbered high-contrast arrows on screenshots so every walkthrough step maps one-to-one.",
+      "keywords": [
+        "screenshots",
+        "walkthrough",
+        "numbered",
+        "arrows",
+        "pillow",
+        "bounding",
+        "box",
+        "grid",
+        "rulers",
+        "dashboard"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20arrow-callouts%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Replace prose hunting with visual targets",
+          "text": "Admin dashboards like Cloudflare, Square, and GitHub bury key buttons; numbered arrows eliminate guesswork on mobile."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Measure box, auto-place label, render",
+          "text": "Read exact Playwright bounding boxes or callout.py grid rulers, then run callout.py draw to place badges on the calmest pixels."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Crop secrets and cap at 4 callouts",
+          "text": "Crop out tokens or card numbers before drawing, verify every arrow tip lands on target, and split flows past four steps."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Action-ready annotated walkthroughs",
+          "text": "High-contrast badges with double halos read cleanly on light or dark UIs alongside matching 2-to-5-word action steps."
+        }
+      ]
+    },
+    {
+      "slug": "owner-website-rebuild",
+      "category": "web-seo",
+      "categoryLabel": "Web & SEO",
+      "whyBuilt": "Hosted template editors lock storefront layouts behind rigid drag-and-drop tools while still needing reliable Square checkout underneath.",
+      "description": "Rebuilds a Square-backed storefront into a prompt-editable Astro static site on Cloudflare Pages while keeping Square as the back office.",
+      "keywords": [
+        "astro",
+        "cloudflare",
+        "pages",
+        "square",
+        "storefront",
+        "dns",
+        "mirror",
+        "browser",
+        "qa",
+        "cutover"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20owner-website-rebuild%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Own the front end, keep the back office",
+          "text": "Storefront builders restrict layout and tokens, while Square APIs already handle catalog, inventory, and orders cleanly."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Audit, mirror first, layer one change",
+          "text": "Capture rendered DOM and sitemap URLs, commit a pixel-faithful mirror first, then add each requested visual change separately."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Preserve DNS and fail-closed browser QA",
+          "text": "Keep every MX, SPF, DKIM, and DMARC record intact, test sandbox first, disable preview chat widgets, and block external leaks in QA."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Prompt-editable storefront with safe cutover",
+          "text": "Tokens live in one CSS file, copy and catalog in JSON, and DNS cutover waits for same-day approval with the old site kept as fallback."
+        }
+      ]
+    },
+    {
+      "slug": "add-tune",
+      "category": "web-seo",
+      "categoryLabel": "Web & SEO",
+      "whyBuilt": "Adding one vehicle tune touches fitment caveats, copy rules, studio car photos, Square HTML limits, announcements, and tests.",
+      "description": "End-to-end vehicle tune product workflow for Optimus Tunes: fitment caveat gate, driver-focused copy, Daylight studio posters, and sandbox Square sync.",
+      "keywords": [
+        "optimus",
+        "tunes",
+        "hardware",
+        "fitment",
+        "square",
+        "catalog",
+        "studio",
+        "photo",
+        "product",
+        "standards"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20add-tune%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Zero fitment errors or broken listings",
+          "text": "One missed caveat, disallowed heading tag, or mismatched studio lighting breaks product trust across the site and Square."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Fitment check, copy, poster, dry-run",
+          "text": "Verify the fitment matrix, write plain human copy, generate neutral studio car posters, dry-run the Square plan, and open a draft PR."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Strict caveat gate and Square-safe HTML",
+          "text": "Stop on any unverified fitment caveat, pass product-standards.mjs, allow only Square-safe HTML tags, and never edit Terms."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Tested tune ready for staged release",
+          "text": "Passes unit and site checks, 1440px and 390px visual QA, announcement wiring, and approval-gated Square sync on merge."
+        }
+      ]
+    },
+    {
+      "slug": "search-ai-visibility",
+      "category": "web-seo",
+      "categoryLabel": "Web & SEO",
+      "whyBuilt": "Launching a site once leaves high-impression queries unanswered and lets AI answer engines cite third-party threads instead of the real source.",
+      "description": "Weekly Search Console and AI-citation loop that identifies position 4-to-20 gaps, plans one honest refresh per week, and audits crawler access.",
+      "keywords": [
+        "seo",
+        "search",
+        "console",
+        "ai",
+        "answers",
+        "citations",
+        "robots",
+        "llms.txt",
+        "internal",
+        "links",
+        "freshness"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20search-ai-visibility%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Earn both Google clicks and AI citations",
+          "text": "Pages lose visibility when headings miss buyer phrasing or when bot blocks and client-only rendering hide facts from crawlers."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Export gaps, propose table, track prompts",
+          "text": "Filter 8+ word questions and comparison queries, recommend one weekly refresh plus internal links, and score 30 buyer prompts across AI engines."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Honest facts only, refresh before creating",
+          "text": "Ban mass AI filler pages, verify raw HTML, robots.txt, and llms.txt quarterly, and stop for owner approval before every live edit."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Compounding visibility with dated proof",
+          "text": "Delivers steady weekly refreshes, targeted internal links, and a timestamped changelog showing before-and-after citation gains."
+        }
+      ]
+    },
+    {
+      "slug": "colab-offload",
+      "category": "ops-tools",
+      "categoryLabel": "Ops & Tools",
+      "whyBuilt": "Heavy Blender Cycles renders and open-weight model runs stall a laptop, while ad-hoc notebooks risk orphaned GPUs and leaked compute units.",
+      "description": "Headless Google Colab GPU offload workflow with local scene packing, VRAM and disk fit gates, isolated configs, and guaranteed owned-only teardown.",
+      "keywords": [
+        "google",
+        "colab",
+        "gpu",
+        "blender",
+        "cycles",
+        "headless",
+        "cli",
+        "vram",
+        "teardown",
+        "nvidia-smi"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20colab-offload%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Offload heavy GPU jobs cleanly",
+          "text": "Cloud GPUs speed up Cycles rendering, but manual notebook runs risk silent billing, mismatched hardware, and forgotten sessions."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Pack locally, verify GPU, validate, stop",
+          "text": "Run decide preflight, pack Blender textures with --factory-startup, allocate isolated -s sessions, verify nvidia-smi, download, and validate."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Fail closed and owned-only teardown",
+          "text": "Block private data, forbid public tunnels or stop --all, allow at most one downward GPU fallback after reconciliation, and wrap teardown in finally."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Checksum-verified outputs, zero idle VMs",
+          "text": "Every artifact passes header, dimension, and SHA-256 validation locally before the owned Colab session is confirmed stopped."
+        }
+      ]
+    },
+    {
+      "slug": "google-dorking",
+      "category": "ops-tools",
+      "categoryLabel": "Ops & Tools",
+      "whyBuilt": "Plain keyword searches bury official manuals, agency reports, and dated PDFs under ads and recycled summaries.",
+      "description": "Constructs and refines precision Google operator searches (site:, filetype:, date ranges, exclusions) for intentionally public documents.",
+      "keywords": [
+        "google",
+        "search",
+        "operators",
+        "gdork",
+        "filetype",
+        "pdf",
+        "site",
+        "filter",
+        "public",
+        "manuals",
+        "research"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20google-dorking%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Surface primary public documents fast",
+          "text": "Locating an exact manufacturer manual or public agency PDF takes structured operators instead of paging through noisy summaries."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Preserve quotes and encode via gdork",
+          "text": "Keep exact phrases intact, build URL-encoded queries with the local gdork helper, and loosen one optional constraint at a time if sparse."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Public material only, verify every source",
+          "text": "Decline secret hunting or exposed-host searches, never evaluate user input as shell code, and check issuer and date on the source document."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Copyable queries and direct citations",
+          "text": "Produces clean, reproducible search strings and verified primary-source links with uncertain matches clearly flagged."
+        }
+      ]
+    },
+    {
+      "slug": "cleared-military-resume",
+      "category": "career",
+      "categoryLabel": "Career",
+      "whyBuilt": "Military evaluations mix acronyms, unit details, and PII that confuse civilian hiring managers or create OPSEC risk inside cloud ATS portals.",
+      "description": "Builds, tailors, and reviews unclassified resumes for active-duty or transitioning cleared service members with strict PII/OPSEC scrubs and zero fabrication.",
+      "keywords": [
+        "military",
+        "veteran",
+        "resume",
+        "ats",
+        "opsec",
+        "pii",
+        "scrub",
+        "clearance",
+        "translation",
+        "tailoring"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20cleared-military-resume%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Translate service without OPSEC risk",
+          "text": "Cloud applicant tracking systems are public infrastructure; bullets must read clearly to civilian recruiters while staying strictly unclassified."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Master resume first, tailored variants next",
+          "text": "Convert EPB/1206 lines into Action verb + what + scale + result, map job requirements honestly, and derive focused role variants."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Zero fabrication and dual PII/OPSEC scrub",
+          "text": "Strip SSNs, DoD IDs, rater names, operations, and narrow compilation clues; mark missing metrics [NEED: ...] and remind for SSO review."
+        },
+        {
+          "stage": "Outcome",
+          "title": "ATS-ready single-column resume",
+          "text": "Produces a clean, verifiable document with zero tables or graphics traps, honest keyword coverage, and security review reminders."
+        }
+      ]
+    },
+    {
+      "slug": "perflint",
+      "category": "career",
+      "categoryLabel": "Career",
+      "whyBuilt": "Air Force EPB/myEval character caps and AF Form 1206 line limits fail silently when eyeballed, and hype adjectives weaken real performance statements.",
+      "description": "Deterministic Python linter that counts exact characters and flags hype words, colons, first-person pronouns, legacy ALQ labels, and vague impacts.",
+      "keywords": [
+        "air",
+        "force",
+        "epb",
+        "myeval",
+        "af",
+        "form",
+        "1206",
+        "character",
+        "count",
+        "linter",
+        "acronyms",
+        "mechanical",
+        "check"
+      ],
+      "contactMailto": "mailto:cramirez18444@gmail.com?subject=Interest%20in%20perflint%20skill",
+      "frames": [
+        {
+          "stage": "Why built",
+          "title": "Never eyeball character limits or style",
+          "text": "One extra character breaks a myEval box, and generic hype adjectives trigger late-stage rewrites during review."
+        },
+        {
+          "stage": "Workflow",
+          "title": "Normalize, lint, clear every FAIL",
+          "text": "Run perflint.py with --limit or --lines --cpl, resolve all FAIL flags, verify WARNs against real facts, and check listed acronyms."
+        },
+        {
+          "stage": "Guardrails",
+          "title": "Mechanical rules only; writer owns truth",
+          "text": "Flags length overflow, colons/semicolons, multi-sentence lines, first-person pronouns, hype words, and legacy ALQ labels without inventing claims."
+        },
+        {
+          "stage": "Outcome",
+          "title": "Verified character fit before paste",
+          "text": "Reports exact VERIFIED n/limit character counts so every submitted performance statement fits cleanly on the first try."
+        }
+      ]
+    }
+  ],
+  "thirdPartySkills": [
+    {
+      "slug": "cook",
+      "author": "Leon Lin",
+      "repoLabel": "github.com/Leonxlnx/cook",
+      "repoUrl": "https://github.com/Leonxlnx/cook",
+      "license": "MIT",
+      "howUsed": "Powers the blind judge-and-fix visual loop inside super-cook and standalone layout or image critiques."
+    },
+    {
+      "slug": "humanizer",
+      "author": "Siqi Chen (port by Hermes Agent, Nous Research)",
+      "repoLabel": "github.com/blader/humanizer",
+      "repoUrl": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "howUsed": "Second-pass editing pass to strip stiff AI phrasing and keep written copy sounding natural and direct."
+    },
+    {
+      "slug": "no-ai-slop",
+      "author": "Peter Yang",
+      "repoLabel": "github.com/petergyang/no-ai-slop",
+      "repoUrl": "https://github.com/petergyang/no-ai-slop",
+      "license": "MIT",
+      "howUsed": "First-pass detector and editor that flags AI filler patterns, padded transitions, and generic phrasing before publishing."
+    },
+    {
+      "slug": "i-have-adhd",
+      "author": "Ayoub Ghriss",
+      "repoLabel": "github.com/ayghri/i-have-adhd",
+      "repoUrl": "https://github.com/ayghri/i-have-adhd",
+      "license": "MIT",
+      "howUsed": "Shapes agent replies to be action-first, short, and immediately scannable from a phone screen."
+    },
+    {
+      "slug": "claude-design",
+      "author": "BadTechBandit, via Hermes Agent (Nous Research)",
+      "repoLabel": "github.com/NousResearch/hermes-agent",
+      "repoUrl": "https://github.com/NousResearch/hermes-agent",
+      "license": "MIT",
+      "howUsed": "Used when building quick one-off HTML prototypes, landing experiments, or visual decks."
+    },
+    {
+      "slug": "design-md",
+      "author": "Hermes Agent (Nous Research)",
+      "repoLabel": "github.com/NousResearch/hermes-agent",
+      "repoUrl": "https://github.com/NousResearch/hermes-agent",
+      "license": "MIT",
+      "howUsed": "Authors and validates structured DESIGN.md token specifications when documenting a visual system."
+    },
+    {
+      "slug": "github-pages-publishing",
+      "author": "Hermes Agent (Nous Research)",
+      "repoLabel": "github.com/NousResearch/hermes-agent",
+      "repoUrl": "https://github.com/NousResearch/hermes-agent",
+      "license": "MIT",
+      "howUsed": "Guides clean dist-pages packaging, pre-publish secret and email scans, local testing, and live GitHub Pages verification."
+    },
+    {
+      "slug": "popular-web-designs",
+      "author": "Hermes Agent + Teknium; design systems from VoltAgent",
+      "repoLabel": "github.com/VoltAgent/awesome-design-md",
+      "repoUrl": "https://github.com/VoltAgent/awesome-design-md",
+      "license": "MIT",
+      "howUsed": "Reference library of 54 real-world design systems studied for layout rhythm, density, and typographic proportion."
+    }
+  ],
+  "additionalCredits": [
+    {
+      "component": "reverse-sear/kit/shoot.cjs",
+      "attribution": "Token capture adapted from ui-taste by rob1-alt",
+      "repoUrl": "https://github.com/rob1-alt/ui-taste",
+      "license": "MIT"
+    }
+  ]
+}

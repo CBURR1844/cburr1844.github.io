@@ -23,6 +23,7 @@
   <link rel="preload" href="gallery-data.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../app.css">
+  <link rel="stylesheet" href="../hub.css">
   <link rel="stylesheet" href="gallery.css">
 </head>
 <body>
@@ -32,10 +33,17 @@
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="hero gallery-hero">
-    <nav class="glass nav">
+    <nav class="glass nav" aria-label="Primary">
       <a class="mark" href="../index.html">adhd<span class="caret">_</span></a>
-      <a class="hide-sm" href="#browse">browse</a>
-      <a class="back" href="../index.html">&larr; adhd</a>
+      <div class="nav-links">
+        <a href="../creations/index.html">creations</a>
+        <a href="../skills/index.html">skills</a>
+        <a href="../snippets/index.html">snippets</a>
+        <a href="../lessons/index.html">lessons</a>
+        <a href="index.html" aria-current="page">gallery</a>
+        <a href="../index.html#contact">contact</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">menu</button>
     </nav>
 
     <div class="gallery-hero-body">
@@ -94,9 +102,26 @@
     </div>
   </dialog>
 
+  <dialog id="site-menu" class="menu-dialog" aria-label="Site navigation">
+    <div class="menu-head">
+      <span class="menu-title">adhd<span class="caret">_</span> navigation</span>
+      <button type="button" class="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><a href="../index.html"><span>home</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../creations/index.html"><span>creations</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../skills/index.html"><span>skills &amp; storyboards</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../snippets/index.html"><span>snippets</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../lessons/index.html"><span>lessons learned</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="index.html" aria-current="page"><span>design gallery</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../index.html#contact"><span>contact</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </dialog>
+
   <footer><span class="ps1">$</span> echo "© 2026 ADHD · AI Driven Haptic Design" <span class="sep">·</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></footer>
 
   <script src="../adhd.js"></script>
+  <script src="../hub.js"></script>
   <script src="gallery.js"></script>
 </body>
 </html>

@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en" data-theme="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creations · ADHD</title>
+  <meta name="description" content="Approved creations by Cristopher Ramirez (ADHD): native iPhone and iPad apps, SpriteKit games, design explorations, desktop plugins, and storefront architecture previews.">
+  <meta name="theme-color" content="#06070d">
+  <link rel="canonical" href="https://cburr1844.github.io/creations/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ADHD · AI Driven Haptic Design">
+  <meta property="og:title" content="Creations · ADHD">
+  <meta property="og:description" content="Approved apps, games, public utilities, design explorations, and architecture previews by Cristopher Ramirez.">
+  <meta property="og:url" content="https://cburr1844.github.io/creations/">
+  <meta property="og:image" content="https://cburr1844.github.io/assets/og/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The ADHD wordmark over a glowing field of 0s and 1s">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../app.css">
+  <link rel="stylesheet" href="../hub.css">
+  <style>
+    .creation-card, .creation-body { min-width: 0; }
+    .creation-body { display: grid; gap: 12px; align-content: start; }
+    .creation-note { margin: 0; font-size: 13px; color: var(--text3); line-height: 1.5; }
+    .creation-media img.crop-gate-relay { object-position: center 54% !important; }
+    .creation-media img.crop-brain-kata { object-position: center 36%; }
+    .creation-media img.crop-gallery { object-position: center 12%; }
+    .schematic-svg text { font-family: var(--mono); }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="hero hub-hero">
+    <nav class="glass nav" aria-label="Primary">
+      <a class="mark" href="../index.html">adhd<span class="caret">_</span></a>
+      <div class="nav-links">
+        <a href="../creations/index.html" aria-current="page">creations</a>
+        <a href="../skills/index.html">skills</a>
+        <a href="../snippets/index.html">snippets</a>
+        <a href="../lessons/index.html">lessons</a>
+        <a href="../gallery/index.html">gallery</a>
+        <a href="../index.html#contact">contact</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">menu</button>
+    </nav>
+
+    <div class="hub-hero-body">
+      <div class="app-hero-copy">
+        <p class="prompt"><span class="ps1">~/adhd/creations $</span> <span class="cmd-nowrap">ls --approved<span class="cursor" aria-hidden="true"></span></span></p>
+        <h1 class="app-title">CREATIONS<span class="sub">APPS, GAMES &amp; ARCHITECTURE</span></h1>
+        <p class="lede">Native iPhone and iPad apps, a live-palette design gallery, an open-source Linux bar plugin, and high-level architecture previews for private builds featured on YouTube.</p>
+        <p class="hub-meta-line" aria-label="Creations summary">
+          <span><strong>7</strong> approved builds</span>
+          <span><strong>3</strong> native iOS</span>
+          <span><strong>2</strong> public web &amp; desktop</span>
+          <span><strong>2</strong> private previews</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="hub-main">
+    <section class="glass hub-controls" data-hub-filter="creations-list" data-item-noun="creations" aria-label="Filter creations">
+      <div class="hub-controls-top">
+        <label class="hub-search">
+          <span class="hub-search-label">search</span>
+          <input type="search" class="hub-search-input" placeholder="SwiftUI, Astro, iOS..." autocomplete="off" spellcheck="false" aria-describedby="creations-status">
+        </label>
+        <button type="button" class="hub-btn secondary hub-clear" hidden>clear filters</button>
+      </div>
+      <div class="hub-chip-row" role="group" aria-label="Filter creations by category">
+        <button type="button" class="hub-chip" data-cat="" aria-pressed="true">All <span class="n">7</span></button>
+        <button type="button" class="hub-chip" data-cat="ios-games" aria-pressed="false">iOS &amp; Games <span class="n">3</span></button>
+        <button type="button" class="hub-chip" data-cat="web-storefront" aria-pressed="false">Web &amp; Store <span class="n">2</span></button>
+        <button type="button" class="hub-chip" data-cat="desktop-design" aria-pressed="false">Desktop &amp; Art <span class="n">2</span></button>
+        <button type="button" class="hub-chip hub-chip-status" data-cat="private-preview" aria-pressed="false">Private Preview <span class="n">2</span></button>
+      </div>
+      <p class="hub-status" id="creations-status" aria-live="polite">
+        <span class="hub-status-text">showing 7 of 7 creations</span>
+      </p>
+    </section>
+
+    <h2 class="section-title"><span class="hash">#</span> approved builds</h2>
+
+    <section id="creations-list" class="creations-grid" aria-label="Approved creations">
+      <article class="glass hub-card creation-card" data-filter-item data-category="ios-games" data-search="gate relay iphone one-touch timing game spritekit swiftui ukiyo-e festival art in development">
+        <div class="creation-media">
+          <img class="crop-gate-relay" src="../assets/shots/gate-relay-1.jpg" width="540" height="1174" alt="Gate Relay iPhone gameplay showing a bamboo corridor, prayer-hands gate, and surging ship">
+        </div>
+        <div class="creation-body">
+          <div class="hub-card-head">
+            <h3><a href="../gate-relay/index.html">Gate Relay</a></h3>
+            <span class="hub-badge warm">in development</span>
+          </div>
+          <p class="card-copy">A one-touch timing game played in portrait on iPhone. Built natively with SpriteKit and SwiftUI, pairing a fixed-step 120 Hz simulation with hand-drawn ukiyo-e ink and festival art across five stages.</p>
+          <p class="creation-note">Working title. In development and not on the App Store yet.</p>
+          <ul class="creation-meta" aria-label="Gate Relay stack">
+            <li>iPhone</li>
+            <li>SpriteKit</li>
+            <li>SwiftUI</li>
+            <li>ukiyo-e festival art</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="hub-btn" href="../gate-relay/index.html">open gate relay <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+
+      <article class="glass hub-card creation-card" data-filter-item data-category="ios-games" data-search="brain kata iphone ipad spaced-repetition flashcard app fsrs-6 swiftui internal beta 104 free marketplace decks braino woodblock">
+        <div class="creation-media">
+          <img class="crop-brain-kata" src="../assets/shots/brain-kata-b2-today.jpg" width="644" height="1400" alt="Brain Kata Today screen showing rotating woodblock artwork with Braino, 20 cards ready, and Begin review">
+        </div>
+        <div class="creation-body">
+          <div class="hub-card-head">
+            <h3><a href="../brain-kata/index.html">Brain Kata</a></h3>
+            <span class="hub-badge warm">internal beta</span>
+          </div>
+          <p class="card-copy">Native spaced-repetition flashcard app for iPhone and iPad with FSRS-6 scheduling and SwiftUI. Ships with 104 free marketplace decks, rotating woodblock artwork, warm-up scenes, training belts, and optional iCloud Drive backup.</p>
+          <p class="creation-note">Internal beta development. Not on the App Store yet.</p>
+          <ul class="creation-meta" aria-label="Brain Kata stack">
+            <li>iPhone &amp; iPad</li>
+            <li>FSRS-6</li>
+            <li>SwiftUI</li>
+            <li>104 free decks</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="hub-btn" href="../brain-kata/index.html">open brain kata <span aria-hidden="true">&rarr;</span></a>
+          <a class="hub-btn secondary" href="../brain-kata/updates/index.html">updates <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+
+      <article class="glass hub-card creation-card" data-filter-item data-category="ios-games" data-search="bible study lab iphone app hebrew greek word study 17 versions passage guide notes free offline private">
+        <div class="creation-media">
+          <svg class="schematic-svg" viewBox="0 0 480 300" role="img" aria-label="Schematic diagram of Bible Study Lab showing 17 offline versions, Passage Guide with Hebrew and Greek word study, and private local notes">
+            <rect x="0" y="0" width="480" height="300" fill="var(--frameB)"/>
+            <g stroke="var(--line)" stroke-width="1">
+              <line x1="0" y1="60" x2="480" y2="60"/>
+              <line x1="0" y1="150" x2="480" y2="150"/>
+              <line x1="0" y1="240" x2="480" y2="240"/>
+              <line x1="160" y1="0" x2="160" y2="300"/>
+              <line x1="320" y1="0" x2="320" y2="300"/>
+            </g>
+            <rect x="20" y="18" width="214" height="24" rx="12" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.2"/>
+            <text x="34" y="34" fill="var(--accent)" font-size="11.2" font-weight="700">SCHEMATIC · OFFLINE ENGINE</text>
+            <rect x="356" y="18" width="104" height="24" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="1"/>
+            <text x="372" y="34" fill="var(--text3)" font-size="11.2">IPHONE APP</text>
+
+            <rect x="24" y="76" width="124" height="148" rx="12" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.4"/>
+            <text x="36" y="100" fill="var(--accent)" font-size="11.2" font-weight="700">17 VERSIONS</text>
+            <rect x="36" y="114" width="100" height="16" rx="5" fill="var(--frameA)"/>
+            <rect x="36" y="138" width="84" height="16" rx="5" fill="var(--frameA)"/>
+            <rect x="36" y="162" width="92" height="16" rx="5" fill="var(--frameA)"/>
+            <text x="36" y="206" fill="var(--text3)" font-size="10.4">LOCAL LIBRARY</text>
+
+            <rect x="178" y="76" width="124" height="148" rx="12" fill="var(--bg)" stroke="var(--glow)" stroke-width="1.4"/>
+            <text x="190" y="100" fill="var(--glow)" font-size="11.2" font-weight="700">WORD STUDY</text>
+            <rect x="190" y="116" width="100" height="26" rx="6" fill="var(--frameB)" stroke="var(--glow)" stroke-width="1"/>
+            <text x="202" y="133" fill="var(--ink)" font-size="11.2">HEBREW LEX</text>
+            <rect x="190" y="150" width="100" height="26" rx="6" fill="var(--frameB)" stroke="var(--accent)" stroke-width="1"/>
+            <text x="205" y="167" fill="var(--ink)" font-size="11.2">GREEK LEX</text>
+            <text x="190" y="206" fill="var(--text3)" font-size="10.4">PASSAGE GUIDE</text>
+
+            <rect x="332" y="76" width="124" height="148" rx="12" fill="var(--bg)" stroke="var(--warm)" stroke-width="1.4"/>
+            <text x="344" y="100" fill="var(--warm)" font-size="11.2" font-weight="700">LOCAL NOTES</text>
+            <line x1="344" y1="124" x2="438" y2="124" stroke="var(--text3)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="344" y1="142" x2="424" y2="142" stroke="var(--text3)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="344" y1="160" x2="432" y2="160" stroke="var(--text3)" stroke-width="2" stroke-linecap="round"/>
+            <rect x="344" y="182" width="96" height="24" rx="8" fill="var(--frameB)" stroke="var(--warm)" stroke-width="1"/>
+            <text x="357" y="198" fill="var(--warm)" font-size="10.4">ON-DEVICE</text>
+
+            <path d="M148 150 L178 150" stroke="var(--accent)" stroke-width="2" fill="none"/>
+            <path d="M302 150 L332 150" stroke="var(--glow)" stroke-width="2" fill="none"/>
+            <circle cx="174" cy="150" r="3" fill="var(--accent)"/>
+            <circle cx="328" cy="150" r="3" fill="var(--glow)"/>
+
+            <text x="24" y="272" fill="var(--text2)" font-size="11.2">FREE · OFFLINE · PRIVATE · ZERO ACCOUNT REQUIRED</text>
+          </svg>
+        </div>
+        <div class="creation-body">
+          <div class="hub-card-head">
+            <h3><a href="../bible-study-lab/index.html">Bible Study Lab</a></h3>
+            <span class="hub-badge">live · free</span>
+          </div>
+          <p class="card-copy">Read the Bible, then go as deep as you like. Hebrew and Greek word study, 17 versions, Passage Guide, notes. Free, offline, private.</p>
+          <p class="creation-note">Live on iPhone. Free download with privacy and support pages below.</p>
+          <ul class="creation-meta" aria-label="Bible Study Lab details">
+            <li>iPhone</li>
+            <li>17 versions</li>
+            <li>Hebrew &amp; Greek</li>
+            <li>offline &amp; private</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="hub-btn" href="../bible-study-lab/index.html">open bible study lab <span aria-hidden="true">&rarr;</span></a>
+          <a class="hub-btn secondary" href="../bible-study-lab/privacy/index.html">privacy</a>
+          <a class="hub-btn secondary" href="../bible-study-lab/support/index.html">support</a>
+        </div>
+      </article>
+
+      <article class="glass hub-card creation-card" data-filter-item data-category="web-storefront,desktop-design" data-search="design inspiration gallery 152 ai-generated design explorations 35 styles live page palette recoloring ukiyo-e bauhaus web concept">
+        <div class="creation-media">
+          <img class="crop-gallery" src="../gallery/img/ukiyoe-web-560.webp" width="560" height="374" loading="lazy" alt="AI-generated concept landing page in Ukiyo-e Drift woodblock style from the Design Inspiration Gallery">
+        </div>
+        <div class="creation-body">
+          <div class="hub-card-head">
+            <h3><a href="../gallery/index.html">Design Inspiration Gallery</a></h3>
+            <span class="hub-badge">live web gallery</span>
+          </div>
+          <p class="card-copy">152 AI-generated design explorations across 35 styles, from ukiyo-e and Bauhaus to Art Nouveau and Brutalism. Hover or tap any concept and the entire page recolors live to match its sampled palette.</p>
+          <p class="creation-note">AI-generated concept explorations, not real products.</p>
+          <ul class="creation-meta" aria-label="Design Inspiration Gallery details">
+            <li>152 explorations</li>
+            <li>35 styles</li>
+            <li>live palette recoloring</li>
+            <li>WebP gallery</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="hub-btn" href="../gallery/index.html">open gallery <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+
+      <article class="glass hub-card creation-card" data-filter-item data-category="desktop-design" data-search="omarchy game boy hub native bar plugin gb gbc gba games mgba public repo linux desktop roms">
+        <div class="creation-media">
+          <svg class="schematic-svg" viewBox="0 0 480 300" role="img" aria-label="Schematic diagram of Omarchy Game Boy Hub showing a desktop bar trigger, GB/GBC/GBA slots, and mGBA launcher">
+            <rect x="0" y="0" width="480" height="300" fill="var(--frameB)"/>
+            <rect x="18" y="18" width="444" height="34" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="1.2"/>
+            <text x="34" y="39" fill="var(--text3)" font-size="11.2">OMARCHY BAR</text>
+            <rect x="292" y="23" width="160" height="24" rx="12" fill="var(--frameA)" stroke="var(--accent)" stroke-width="1.3"/>
+            <circle cx="308" cy="35" r="4" fill="var(--accent)"/>
+            <text x="320" y="39" fill="var(--ink)" font-size="11.2" font-weight="700">GAME BOY HUB</text>
+
+            <path d="M372 52 L372 72" stroke="var(--accent)" stroke-width="1.6" fill="none"/>
+
+            <rect x="44" y="72" width="392" height="176" rx="14" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.4"/>
+            <text x="64" y="98" fill="var(--accent)" font-size="11.2" font-weight="700">NATIVE BAR PLUGIN · LAUNCHER</text>
+            <text x="352" y="98" fill="var(--warm)" font-size="11.2">PUBLIC REPO</text>
+
+            <rect x="64" y="116" width="96" height="58" rx="10" fill="var(--frameB)" stroke="var(--glow)" stroke-width="1.2"/>
+            <text x="99" y="143" fill="var(--ink)" font-size="14.5" font-weight="700">GB</text>
+            <text x="76" y="162" fill="var(--text3)" font-size="10.4">CARTRIDGE</text>
+
+            <rect x="174" y="116" width="96" height="58" rx="10" fill="var(--frameB)" stroke="var(--accent)" stroke-width="1.2"/>
+            <text x="206" y="143" fill="var(--ink)" font-size="14.5" font-weight="700">GBC</text>
+            <text x="190" y="162" fill="var(--text3)" font-size="10.4">COLOR SLOT</text>
+
+            <rect x="284" y="116" width="132" height="58" rx="10" fill="var(--frameB)" stroke="var(--hot)" stroke-width="1.2"/>
+            <text x="331" y="143" fill="var(--ink)" font-size="14.5" font-weight="700">GBA</text>
+            <text x="304" y="162" fill="var(--text3)" font-size="10.4">ADVANCE SLOT</text>
+
+            <rect x="64" y="192" width="182" height="36" rx="8" fill="var(--frameA)" stroke="var(--accent)" stroke-width="1"/>
+            <text x="80" y="214" fill="var(--accent)" font-size="11.2" font-weight="700">RUNTIME · mGBA CORE</text>
+
+            <rect x="258" y="192" width="158" height="36" rx="8" fill="var(--frameB)" stroke="var(--line)" stroke-width="1"/>
+            <text x="272" y="214" fill="var(--text2)" font-size="10.4">USER ROM LIBRARY</text>
+
+            <text x="44" y="276" fill="var(--text3)" font-size="11.2">DESKTOP UTILITY · USER SUPPLIES PERMITTED ROMS</text>
+          </svg>
+        </div>
+        <div class="creation-body">
+          <div class="hub-card-head">
+            <h3><a href="https://github.com/CBURR1844/omarchy-game-boy-hub" target="_blank" rel="noopener noreferrer">Omarchy Game Boy Hub</a></h3>
+            <span class="hub-badge">public repo</span>
+          </div>
+          <p class="card-copy">Native Omarchy bar plugin for GB, GBC, and GBA games, powered by mGBA. Keeps handheld libraries one click away directly inside the desktop top bar.</p>
+          <p class="creation-note">Open-source launcher plugin. User supplies permitted ROMs.</p>
+          <ul class="creation-meta" aria-label="Omarchy Game Boy Hub stack">
+            <li>Omarchy bar</li>
+            <li>GB / GBC / GBA</li>
+            <li>mGBA</li>
+            <li>public repo</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="hub-btn" href="https://github.com/CBURR1844/omarchy-game-boy-hub" target="_blank" rel="noopener noreferrer">view on github <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+
+      <article class="glass hub-card creation-card" data-filter-item data-category="private-preview" data-search="romeo codename couples app thoughtful timely nudges date nights small gestures local ideas private repo early build">
+        <div class="creation-media">
+          <svg class="schematic-svg" viewBox="0 0 480 300" role="img" aria-label="Architecture preview schematic for Romeo showing shared signals, timely nudges for date nights and small gestures, and local ideas">
+            <rect x="0" y="0" width="480" height="300" fill="var(--frameB)"/>
+            <g stroke="var(--line)" stroke-width="1">
+              <line x1="0" y1="64" x2="480" y2="64"/>
+              <line x1="0" y1="236" x2="480" y2="236"/>
+            </g>
+            <rect x="20" y="18" width="184" height="24" rx="12" fill="var(--bg)" stroke="var(--hot)" stroke-width="1.3"/>
+            <text x="34" y="34" fill="var(--hot)" font-size="11.2" font-weight="700">ARCHITECTURE PREVIEW</text>
+            <rect x="330" y="18" width="130" height="24" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="1"/>
+            <text x="346" y="34" fill="var(--text3)" font-size="11.2">CODENAME ROMEO</text>
+
+            <rect x="24" y="88" width="124" height="122" rx="12" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.4"/>
+            <text x="38" y="114" fill="var(--accent)" font-size="11.2" font-weight="700">MOMENTS</text>
+            <text x="38" y="138" fill="var(--text2)" font-size="11.2">Preferences</text>
+            <text x="38" y="158" fill="var(--text2)" font-size="11.2">Key dates</text>
+            <text x="38" y="178" fill="var(--text2)" font-size="11.2">Cadence</text>
+            <text x="38" y="198" fill="var(--text3)" font-size="10.4">PRIVATE SYNC</text>
+
+            <rect x="178" y="88" width="124" height="122" rx="12" fill="var(--bg)" stroke="var(--hot)" stroke-width="1.5"/>
+            <text x="192" y="114" fill="var(--hot)" font-size="11.2" font-weight="700">NUDGES</text>
+            <text x="192" y="138" fill="var(--ink)" font-size="11.2">Date nights</text>
+            <text x="192" y="158" fill="var(--ink)" font-size="11.2">Small gestures</text>
+            <text x="192" y="178" fill="var(--ink)" font-size="11.2">Timely prompts</text>
+            <text x="192" y="198" fill="var(--warm)" font-size="10.4">LOW NOISE</text>
+
+            <rect x="332" y="88" width="124" height="122" rx="12" fill="var(--bg)" stroke="var(--glow)" stroke-width="1.4"/>
+            <text x="346" y="114" fill="var(--glow)" font-size="11.2" font-weight="700">LOCAL IDEAS</text>
+            <text x="346" y="138" fill="var(--text2)" font-size="11.2">Nearby spots</text>
+            <text x="346" y="158" fill="var(--text2)" font-size="11.2">Saved plans</text>
+            <text x="346" y="178" fill="var(--text2)" font-size="11.2">Quick pick</text>
+            <text x="346" y="198" fill="var(--text3)" font-size="10.4">READY TO ACT</text>
+
+            <path d="M148 149 L178 149" stroke="var(--accent)" stroke-width="2" fill="none"/>
+            <path d="M302 149 L332 149" stroke="var(--hot)" stroke-width="2" fill="none"/>
+            <circle cx="174" cy="149" r="3" fill="var(--accent)"/>
+            <circle cx="328" cy="149" r="3" fill="var(--hot)"/>
+
+            <text x="24" y="272" fill="var(--text2)" font-size="11.2">PRIVATE REPO · EARLY BUILD · PUBLIC NAME TBD</text>
+          </svg>
+        </div>
+        <div class="creation-body">
+          <div class="hub-card-head">
+            <h3>Romeo (codename)</h3>
+            <span class="hub-badge hot">private preview</span>
+          </div>
+          <p class="card-copy">High-level private-repo preview of a couples app built to help partners stay thoughtful with timely nudges for date nights, small gestures, and local ideas.</p>
+          <p class="creation-note">Early build in a private repository. Public name TBD.</p>
+          <ul class="creation-meta" aria-label="Romeo details">
+            <li>couples app</li>
+            <li>timely nudges</li>
+            <li>early build</li>
+            <li>name TBD</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="hub-btn" href="mailto:cramirez18444@gmail.com?subject=Romeo%20beta%20updates">request beta updates <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+
+      <article class="glass hub-card creation-card" data-filter-item data-category="web-storefront,private-preview" data-search="optimus tunes storefront architecture astro static square back office cloudflare pages prompt-editable design tokens vehicle compatibility lookup automated browser qa">
+        <div class="creation-media">
+          <svg class="schematic-svg" viewBox="0 0 480 300" role="img" aria-label="Schematic diagram of the Optimus Tunes storefront architecture showing prompt-editable design tokens, Astro static pages, vehicle compatibility lookup, Square back office, Cloudflare Pages, and automated browser QA">
+            <rect x="0" y="0" width="480" height="300" fill="var(--frameB)"/>
+            <g stroke="var(--line)" stroke-width="1">
+              <line x1="0" y1="60" x2="480" y2="60"/>
+              <line x1="0" y1="242" x2="480" y2="242"/>
+            </g>
+            <rect x="20" y="18" width="218" height="24" rx="12" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.3"/>
+            <text x="34" y="34" fill="var(--accent)" font-size="11.2" font-weight="700">STOREFRONT ARCHITECTURE</text>
+            <rect x="336" y="18" width="124" height="24" rx="12" fill="var(--bg)" stroke="var(--line)" stroke-width="1"/>
+            <text x="352" y="34" fill="var(--text3)" font-size="11.2">ASTRO + SQUARE</text>
+
+            <rect x="20" y="78" width="202" height="66" rx="10" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.4"/>
+            <text x="32" y="102" fill="var(--accent)" font-size="11.2" font-weight="700">DESIGN TOKENS</text>
+            <text x="32" y="124" fill="var(--text2)" font-size="10.4">Prompt-editable theme + data</text>
+
+            <rect x="258" y="78" width="202" height="66" rx="10" fill="var(--bg)" stroke="var(--glow)" stroke-width="1.4"/>
+            <text x="270" y="102" fill="var(--glow)" font-size="11.2" font-weight="700">ASTRO STATIC SITE</text>
+            <text x="270" y="124" fill="var(--text2)" font-size="10.4">Vehicle compatibility lookup</text>
+
+            <rect x="20" y="162" width="202" height="66" rx="10" fill="var(--bg)" stroke="var(--warm)" stroke-width="1.4"/>
+            <text x="32" y="186" fill="var(--warm)" font-size="11.2" font-weight="700">SQUARE BACK OFFICE</text>
+            <text x="32" y="208" fill="var(--text2)" font-size="10.4">Catalog &amp; checkout sync</text>
+
+            <rect x="258" y="162" width="202" height="66" rx="10" fill="var(--bg)" stroke="var(--hot)" stroke-width="1.4"/>
+            <text x="270" y="186" fill="var(--hot)" font-size="11.2" font-weight="700">CLOUDFLARE PAGES</text>
+            <text x="270" y="208" fill="var(--text2)" font-size="10.4">Automated browser QA gate</text>
+
+            <path d="M222 111 L258 111" stroke="var(--accent)" stroke-width="2" fill="none"/>
+            <path d="M359 144 L359 162" stroke="var(--glow)" stroke-width="2" fill="none"/>
+            <path d="M222 195 L258 195" stroke="var(--warm)" stroke-width="2" fill="none"/>
+            <circle cx="254" cy="111" r="3" fill="var(--accent)"/>
+            <circle cx="359" cy="158" r="3" fill="var(--glow)"/>
+            <circle cx="254" cy="195" r="3" fill="var(--warm)"/>
+
+            <text x="24" y="274" fill="var(--text2)" font-size="11.2">ENGINEERING PREVIEW · STATIC EDGE DEPLOYMENT</text>
+          </svg>
+        </div>
+        <div class="creation-body">
+          <div class="hub-card-head">
+            <h3>Optimus Tunes (Storefront Architecture)</h3>
+            <span class="hub-badge hot">architecture preview</span>
+          </div>
+          <p class="card-copy">High-level engineering preview of a custom Astro static storefront paired with Square back office and Cloudflare Pages, highlighting prompt-editable design tokens, vehicle compatibility lookup architecture, and automated browser QA.</p>
+          <ul class="creation-meta" aria-label="Optimus Tunes storefront stack">
+            <li>Astro static</li>
+            <li>Square back office</li>
+            <li>Cloudflare Pages</li>
+            <li>design tokens</li>
+            <li>browser QA</li>
+          </ul>
+        </div>
+        <div class="card-actions">
+          <a class="hub-btn" href="mailto:cramirez18444@gmail.com?subject=Optimus%20Tunes%20architecture%20walkthrough">request walkthrough <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+    </section>
+
+    <p id="creations-list-empty" class="glass empty-state" hidden>No creations match that search or category. Clear filters to view all 7 approved builds.</p>
+
+    <section class="glass yt-cta" aria-label="Explore the rest of the hub">
+      <h2><span class="hash">#</span> behind the builds</h2>
+      <p>Every creation on this page is backed by repeatable agent workflows, reusable code patterns, and field notes from real builds. Want to walk through an architecture or follow early iOS betas? Reach out directly.</p>
+      <div class="card-actions">
+        <a class="hub-btn" href="../skills/index.html">skills &amp; storyboards <span aria-hidden="true">&rarr;</span></a>
+        <a class="hub-btn secondary" href="../snippets/index.html">snippets <span aria-hidden="true">&rarr;</span></a>
+        <a class="hub-btn secondary" href="../lessons/index.html">lessons learned <span aria-hidden="true">&rarr;</span></a>
+        <a class="hub-btn secondary" href="mailto:cramirez18444@gmail.com">email chris</a>
+      </div>
+      <p class="open"><a href="../index.html"><span class="ps1">$</span> cd .. <span aria-hidden="true">&larr;</span> back to ADHD</a></p>
+    </section>
+  </main>
+
+  <dialog id="site-menu" class="menu-dialog" aria-label="Site navigation">
+    <div class="menu-head">
+      <span class="menu-title">adhd<span class="caret">_</span> navigation</span>
+      <button type="button" class="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><a href="../index.html"><span>home</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../creations/index.html" aria-current="page"><span>creations</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../skills/index.html"><span>skills &amp; storyboards</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../snippets/index.html"><span>snippets</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../lessons/index.html"><span>lessons learned</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../gallery/index.html"><span>design gallery</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../index.html#contact"><span>contact</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </dialog>
+
+  <footer><span class="ps1">$</span> echo "© 2026 ADHD · AI Driven Haptic Design" <span class="sep">·</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></footer>
+
+  <script src="../adhd.js"></script>
+  <script src="../hub.js"></script>
+</body>
+</html>

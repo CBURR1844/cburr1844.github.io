@@ -49,6 +49,20 @@
         frameA: "#2b2f3d", frameB: "#0b0c12", stroke: "rgba(255,255,255,0.85)", shadow: "#000000"
       }
     },
+    // Hub sections: full signature ADHD aurora at calmer glyph gain so dark glass stays crisp.
+    hub: {
+      base: "#05060a",
+      stops: [[0, "#140a3c"], [0.30, "#6e46ff"], [0.55, "#3ef2e0"], [0.78, "#ff3fb4"], [1, "#ffbe5a"]],
+      gain: 0.64,
+      wallA: "#3ef2e0", wallB: "#ff3fb4", heat: "#5af5eb", core: "#ffffff", glow: "#6e46ff",
+      tip: ["#befff8", "#3ef2e0", "#6e46ff"],
+      ui: {
+        bg: "#05060a", ink: "#e8f0ff", dim: "#96a0b6", text2: "#ced7ea", text3: "#b8c1d4",
+        accent: "#3ef2e0", glow: "#9b6bff", hot: "#ff3fb4", warm: "#ffb547",
+        glass: "rgba(11,13,22,0.58)", line: "rgba(255,255,255,0.14)",
+        frameA: "#2b2f3d", frameB: "#0b0c12", stroke: "rgba(255,255,255,0.85)", shadow: "#000000"
+      }
+    },
     // Brain Kata: ukiyo-e woodblock. Indigo night, Prussian waves, washi cream,
     // a vermilion sun and the gold of the brain mascot; ink outlines, not neon.
     brainKata: {

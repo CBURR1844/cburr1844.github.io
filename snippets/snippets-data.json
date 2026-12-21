@@ -1,0 +1,120 @@
+{
+  "section": "snippets",
+  "title": "Snippets & Patterns",
+  "description": "Eight real, sanitized, copy-ready workflow snippets from ADHD builds: blind AI review prompts, CSS @property transitions, Chrome CDP mobile QA, and safe GitHub Pages publishing.",
+  "canonical": "https://cburr1844.github.io/snippets/",
+  "contactEmail": "cramirez18444@gmail.com",
+  "categories": [
+    { "id": "", "label": "All", "count": 8 },
+    { "id": "ai-review", "label": "AI Review", "count": 2 },
+    { "id": "css-ui", "label": "CSS & UI", "count": 2 },
+    { "id": "browser-qa", "label": "Browser QA", "count": 2 },
+    { "id": "github-pages", "label": "GitHub Pages", "count": 2 }
+  ],
+  "snippets": [
+    {
+      "id": "blind-visual-critic-prompt",
+      "title": "Blind Visual Critic Prompt",
+      "category": "ai-review",
+      "categoryLabel": "AI Review",
+      "badgeTone": "default",
+      "filename": "critic-prompt.txt",
+      "language": "Prompt",
+      "why": "Fresh critics with zero build history catch layout and contrast flaws that the builder model rationalizes away. Hiding roles, filenames, and prior scores keeps the verdict honest.",
+      "code": "Read only the listed images: screen-A.png and screen-B.png.\nScore A and B independently against the attached goal and rubric\nbefore ranking them. Do not guess which version is newer.\n\nFor each screen, score 0 to 100 on:\nhierarchy, contrast, layout balance, mobile fit, visual craft.\n\nList consequential visible problems with screen, element, and\nobservable evidence. Write \"clear\" if none. Write \"inaccessible\"\nfor any unreadable image.\n\nLock your scores first, then pick A or B and state the top gap.",
+      "usage": "Send this prompt to a fresh reviewer from a different model family than the builder, with neutral image names and the answer key stored outside the prompt packet.",
+      "tags": ["ai review", "blind critic", "visual qa", "rubric", "prompt", "ab test"]
+    },
+    {
+      "id": "order-balanced-round-gain",
+      "title": "Order-Balanced Round Gain Formula",
+      "category": "ai-review",
+      "categoryLabel": "AI Review",
+      "badgeTone": "default",
+      "filename": "round-gain.js",
+      "language": "JavaScript",
+      "why": "Visual critics show strong presentation-order bias. Splitting presentation order across the panel and averaging each order equally removes that position bias from round-over-round comparisons.",
+      "code": "// 3-critic panel: critics 1 & 3 see A-then-B; critic 2 sees B-then-A.\n// Positive lead means the candidate outscored the baseline.\nexport function balancedThreeCriticGain(lead1, lead2, lead3) {\n  return (((lead1 + lead3) / 2) + lead2) / 2;\n}\n\n// General form for any split panel (equal weight per order)\nexport function orderBalancedGain(orderABLeads, orderBALeads) {\n  const mean = (xs) => xs.reduce((sum, x) => sum + x, 0) / xs.length;\n  if (!orderABLeads.length || !orderBALeads.length) {\n    throw new Error(\"Need at least one critic in each order.\");\n  }\n  return (mean(orderABLeads) + mean(orderBALeads)) / 2;\n}",
+      "usage": "Lock every critic's score before revealing which letter is the candidate. If a round runs only one presentation order, disclose the gap and skip reporting a balanced gain.",
+      "tags": ["ai review", "order bias", "scoring", "formula", "javascript", "python", "critics"]
+    },
+    {
+      "id": "smooth-theme-token-transitions",
+      "title": "Smooth Theme Token Transitions with @property",
+      "category": "css-ui",
+      "categoryLabel": "CSS & UI",
+      "badgeTone": "hot",
+      "filename": "theme-tokens.css",
+      "language": "CSS",
+      "why": "Standard CSS custom properties snap abruptly when swapped because browsers treat them as untyped strings. Registering each color token with @property lets :root cross-fade every surface together.",
+      "code": "@property --bg     { syntax: \"<color>\"; inherits: true; initial-value: #05060a; }\n@property --ink    { syntax: \"<color>\"; inherits: true; initial-value: #e8f0ff; }\n@property --accent { syntax: \"<color>\"; inherits: true; initial-value: #3ef2e0; }\n@property --glow   { syntax: \"<color>\"; inherits: true; initial-value: #9b6bff; }\n\n:root {\n  --bg: #05060a;\n  --ink: #e8f0ff;\n  --accent: #3ef2e0;\n  --glow: #9b6bff;\n  --theme-ease: 0.52s cubic-bezier(0.4, 0, 0.2, 1);\n  transition:\n    --bg var(--theme-ease),\n    --ink var(--theme-ease),\n    --accent var(--theme-ease),\n    --glow var(--theme-ease);\n}\n\n:root.theme-instant { transition: none; }\n\n@media (prefers-reduced-motion: reduce) {\n  :root { --theme-ease: 0.22s linear; }\n}",
+      "usage": "This is the exact pattern powering palette transitions across this site. Toggle .theme-instant during initial boot so returning visitors never see a startup color flash.",
+      "tags": ["css", "ui", "property", "theme", "tokens", "transitions", "reduced motion"]
+    },
+    {
+      "id": "true-390px-mobile-cdp",
+      "title": "True 390px Mobile Emulation via Chrome CDP",
+      "category": "browser-qa",
+      "categoryLabel": "Browser QA",
+      "badgeTone": "warm",
+      "filename": "mobile-cdp-qa.mjs",
+      "language": "Playwright + CDP",
+      "why": "Headless Chrome with a plain --window-size flag can crop a wider layout instead of reflowing to a real phone width. Sending CDP device metrics and asserting innerWidth and scrollWidth catches genuine overflow.",
+      "code": "import assert from \"node:assert/strict\";\nimport { chromium } from \"playwright\";\n\nconst url = process.argv[2] || \"http://127.0.0.1:8080/snippets/\";\nconst browser = await chromium.launch();\nconst context = await browser.newContext({ hasTouch: true, isMobile: true });\nconst page = await context.newPage();\n\nconst cdp = await context.newCDPSession(page);\nawait cdp.send(\"Emulation.setDeviceMetricsOverride\", {\n  width: 390,\n  height: 844,\n  deviceScaleFactor: 2,\n  mobile: true\n});\n\nawait page.goto(url, { waitUntil: \"networkidle\" });\nconst metrics = await page.evaluate(() => ({\n  innerWidth: window.innerWidth,\n  scrollWidth: document.documentElement.scrollWidth\n}));\n\nassert.equal(metrics.innerWidth, 390, `Expected 390px, got ${metrics.innerWidth}`);\nassert.ok(metrics.scrollWidth <= 390, `Overflow: ${metrics.scrollWidth}px`);\nconsole.log(\"PASS mobile 390px:\", metrics);\nawait browser.close();",
+      "usage": "Run this check against a local static server before capturing phone review stills. For hash-linked sections, navigate first and scroll explicitly before taking a screenshot.",
+      "tags": ["browser qa", "playwright", "cdp", "mobile", "390px", "overflow", "viewport"]
+    },
+    {
+      "id": "clipped-label-detector",
+      "title": "Clipped Label Detector",
+      "category": "browser-qa",
+      "categoryLabel": "Browser QA",
+      "badgeTone": "warm",
+      "filename": "clipped-labels.js",
+      "language": "JavaScript",
+      "why": "A page can pass document scrollWidth checks and still slice off the last characters of a button, chip, or heading inside an overflow-clipping parent. Measuring text ranges against clipping ancestors catches it.",
+      "code": "function findClippedLabels(scope = document.body) {\n  const clipped = [];\n  const walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT);\n\n  for (let node = walker.nextNode(); node; node = walker.nextNode()) {\n    const text = node.textContent.trim();\n    const el = node.parentElement;\n    if (!text || !el || !el.getClientRects().length) continue;\n\n    const range = document.createRange();\n    range.selectNodeContents(node);\n    const rect = range.getBoundingClientRect();\n    if (rect.width < 2 || rect.height < 2) continue;\n\n    for (let box = el; box; box = box.parentElement) {\n      const ox = getComputedStyle(box).overflowX;\n      if (ox === \"visible\" || box.clientWidth < 2) continue;\n      if ((ox === \"auto\" || ox === \"scroll\") && box.scrollWidth > box.clientWidth) break;\n      const left = box.getBoundingClientRect().left + box.clientLeft;\n      if (rect.left < left - 1 || rect.right > left + box.clientWidth + 1) {\n        clipped.push({ text: text.slice(0, 40), container: box.tagName.toLowerCase() });\n        break;\n      }\n    }\n  }\n  return clipped;\n}",
+      "usage": "Execute findClippedLabels() inside DevTools or Playwright at both 390px and 1440px. Inspect every flagged label at full resolution to separate intentional ellipsis from real cuts.",
+      "tags": ["browser qa", "dom", "clipped text", "overflow", "accessibility", "audit"]
+    },
+    {
+      "id": "pre-publish-privacy-scan",
+      "title": "Pre-Publish Privacy & Secret Scan",
+      "category": "github-pages",
+      "categoryLabel": "GitHub Pages",
+      "badgeTone": "default",
+      "filename": "pre-publish-scan.sh",
+      "language": "Bash",
+      "why": "Draft folders pick up local workstation paths, internal hostnames, and stray contact addresses. Scanning the staged dist-pages folder before pushing stops private data from reaching a public repository.",
+      "code": "#!/usr/bin/env bash\nset -euo pipefail\n\nDIST=\"${1:-dist-pages}\"\nALLOW_EMAIL=\"${PUBLIC_EMAIL:?Set PUBLIC_EMAIL before scanning}\"\n\n# Pass local patterns via env so the scanner itself holds no private literals\nHOME_PREFIX=\"${HOME_DIR_PREFIX:-<home-dir-prefix>}\"\nPRIVATE_NET=\"${PRIVATE_IP_REGEX:-<private-ip-regex>}\"\nEXTRA_DENY=\"${DENY_PATTERN:-<retired-brand-or-host>}\"\n\necho \"Scanning $DIST for local paths and private patterns...\"\nif grep -rInE \"${HOME_PREFIX}|${PRIVATE_NET}|${EXTRA_DENY}\" \"$DIST\"; then\n  echo \"FAIL: blocked pattern found in $DIST\" >&2\n  exit 1\nfi\n\necho \"Checking email addresses in $DIST...\"\ngrep -rIohE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}' \"$DIST\" \\\n  | sort -u \\\n  | grep -vxF \"$ALLOW_EMAIL\" \\\n  && { echo \"FAIL: unexpected email found\" >&2; exit 1; } || true\n\necho \"PASS: $DIST is clear to stage.\"",
+      "usage": "Run this against your packaged dist-pages/ directory with your own local environment variables set, right after your static link checker passes and before any public git push.",
+      "tags": ["github pages", "privacy", "security", "grep", "bash", "pre-publish", "dist-pages"]
+    },
+    {
+      "id": "github-pages-noreply-identity",
+      "title": "GitHub Pages Noreply Publish Identity",
+      "category": "github-pages",
+      "categoryLabel": "GitHub Pages",
+      "badgeTone": "default",
+      "filename": "publish-pages.sh",
+      "language": "Bash + gh CLI",
+      "why": "Publishing a static site from an isolated staging folder keeps drafts and raw screenshots out of history, while committing with GitHub's numeric noreply identity keeps personal email metadata off public commits.",
+      "code": "#!/usr/bin/env bash\nset -euo pipefail\n\nSTAGE_DIR=\"${1:-dist-pages}\"\nGH_USER=\"$(gh api user --jq .login)\"\nGH_ID=\"$(gh api user --jq .id)\"\nNOREPLY=\"${GH_ID}+${GH_USER}@users.noreply.github.com\"\n\ncd \"$STAGE_DIR\"\ngit init -q -b main\ngit add -A\ngit -c user.name=\"$GH_USER\" -c user.email=\"$NOREPLY\" \\\n  commit -qm \"Publish static site update\"\n\n# Push staged output and check Pages build status\ngit push -q origin HEAD:main\ngh api \"repos/${GH_USER}/${GH_USER}.github.io/pages/builds/latest\" --jq .status",
+      "usage": "Always build and link-check a clean dist-pages/ output first rather than pushing from a working draft tree, then confirm every live route returns HTTP 200 after Pages reports built.",
+      "tags": ["github pages", "git", "noreply", "gh cli", "deploy", "bash"]
+    },
+    {
+      "id": "accessible-dialog-focus-restoration",
+      "title": "Accessible Native <dialog> Focus Restoration",
+      "category": "css-ui",
+      "categoryLabel": "CSS & UI",
+      "badgeTone": "hot",
+      "filename": "dialog-focus.js",
+      "language": "JavaScript",
+      "why": "Native HTML <dialog> provides top-layer stacking, backdrop styling, and Escape dismissal out of the box. Capturing the invoking control and root overflow keeps keyboard focus and scroll position predictable on close.",
+      "code": "function bindModalDialog(triggerBtn, dialogEl) {\n  let invoker = null;\n  let prevOverflow = \"\";\n\n  triggerBtn.addEventListener(\"click\", () => {\n    invoker = document.activeElement || triggerBtn;\n    prevOverflow = document.documentElement.style.overflow;\n    document.documentElement.style.overflow = \"hidden\";\n    triggerBtn.setAttribute(\"aria-expanded\", \"true\");\n    dialogEl.showModal();\n  });\n\n  dialogEl.addEventListener(\"close\", () => {\n    document.documentElement.style.overflow = prevOverflow;\n    triggerBtn.setAttribute(\"aria-expanded\", \"false\");\n    if (invoker && typeof invoker.focus === \"function\") {\n      invoker.focus();\n    }\n    invoker = null;\n  });\n\n  dialogEl.addEventListener(\"click\", (e) => {\n    if (e.target === dialogEl) dialogEl.close();\n  });\n}",
+      "usage": "Attach a visible close button to dialogEl.close() and rely on the native close event so Escape, backdrop clicks, and explicit button clicks all restore focus and scroll state identically.",
+      "tags": ["css", "ui", "dialog", "accessibility", "a11y", "focus", "keyboard", "javascript"]
+    }
+  ]
+}

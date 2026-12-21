@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0",
+  "section": "creations",
+  "title": "Creations · ADHD",
+  "canonical": "https://cburr1844.github.io/creations/",
+  "description": "Approved apps, games, public utilities, design explorations, and architecture previews built by Cristopher Ramirez (ADHD).",
+  "contact": "cramirez18444@gmail.com",
+  "categories": [
+    { "id": "", "label": "All", "count": 7 },
+    { "id": "ios-games", "label": "iOS & Games", "count": 3 },
+    { "id": "web-storefront", "label": "Web & Storefront", "count": 2 },
+    { "id": "desktop-design", "label": "Desktop & Design", "count": 2 },
+    { "id": "private-preview", "label": "Private Preview", "count": 2 }
+  ],
+  "creations": [
+    {
+      "id": "gate-relay",
+      "name": "Gate Relay",
+      "categories": ["ios-games"],
+      "status": "In development",
+      "statusTone": "warm",
+      "platform": "iPhone",
+      "media": {
+        "type": "image",
+        "src": "../assets/shots/gate-relay-1.jpg",
+        "width": 540,
+        "height": 1174,
+        "alt": "Gate Relay iPhone gameplay showing a bamboo corridor, prayer-hands gate, and surging ship"
+      },
+      "summary": "One-touch timing game played in portrait on iPhone. Built natively with SpriteKit and SwiftUI, pairing fixed-step 120 Hz simulation with ukiyo-e ink and festival art across five stages.",
+      "note": "Working title. In development and not on the App Store yet.",
+      "stack": ["iPhone", "SpriteKit", "SwiftUI", "ukiyo-e festival art"],
+      "links": [
+        { "label": "Open Gate Relay", "href": "../gate-relay/index.html", "kind": "primary" }
+      ]
+    },
+    {
+      "id": "brain-kata",
+      "name": "Brain Kata",
+      "categories": ["ios-games"],
+      "status": "Internal beta",
+      "statusTone": "warm",
+      "platform": "iPhone & iPad",
+      "media": {
+        "type": "image",
+        "src": "../assets/shots/brain-kata-b2-today.jpg",
+        "width": 644,
+        "height": 1400,
+        "alt": "Brain Kata Today screen showing rotating woodblock artwork with Braino, 20 cards ready, and Begin review"
+      },
+      "summary": "Native spaced-repetition flashcard app for iPhone and iPad using FSRS-6 scheduling and SwiftUI. Includes 104 free marketplace decks, rotating woodblock artwork, training belts, and optional iCloud Drive backup.",
+      "note": "Internal beta development. Not on the App Store yet.",
+      "stack": ["iPhone & iPad", "FSRS-6", "SwiftUI", "104 free decks"],
+      "links": [
+        { "label": "Open Brain Kata", "href": "../brain-kata/index.html", "kind": "primary" },
+        { "label": "Development updates", "href": "../brain-kata/updates/index.html", "kind": "secondary" }
+      ]
+    },
+    {
+      "id": "bible-study-lab",
+      "name": "Bible Study Lab",
+      "categories": ["ios-games"],
+      "status": "live · free",
+      "statusTone": "accent",
+      "platform": "iPhone",
+      "media": {
+        "type": "svg-schematic",
+        "label": "Offline Bible study schematic",
+        "alt": "Schematic diagram of Bible Study Lab showing 17 offline versions, Passage Guide with Hebrew and Greek word study, and private local notes"
+      },
+      "summary": "Read the Bible, then go as deep as you like. Hebrew and Greek word study, 17 versions, Passage Guide, notes. Free, offline, private.",
+      "note": "No account required. Study notes stay on your device.",
+      "stack": ["iPhone", "17 versions", "Hebrew & Greek", "offline & private"],
+      "links": [
+        { "label": "Open Bible Study Lab", "href": "../bible-study-lab/index.html", "kind": "primary" },
+        { "label": "Privacy", "href": "../bible-study-lab/privacy/index.html", "kind": "secondary" },
+        { "label": "Support", "href": "../bible-study-lab/support/index.html", "kind": "secondary" }
+      ]
+    },
+    {
+      "id": "design-inspiration-gallery",
+      "name": "Design Inspiration Gallery",
+      "categories": ["web-storefront", "desktop-design"],
+      "status": "Live web gallery",
+      "statusTone": "accent",
+      "platform": "Web",
+      "media": {
+        "type": "image",
+        "src": "../gallery/img/ukiyoe-web-560.webp",
+        "width": 560,
+        "height": 374,
+        "alt": "AI-generated concept landing page in Ukiyo-e Drift woodblock style from the Design Inspiration Gallery"
+      },
+      "summary": "152 AI-generated design explorations across 35 visual styles, from ukiyo-e and Bauhaus to Art Nouveau and Brutalism. Hover or tap any concept and the entire page recolors live to its sampled palette.",
+      "note": "AI-generated concept explorations, not real products.",
+      "stack": ["152 explorations", "35 styles", "live palette recoloring", "static web"],
+      "links": [
+        { "label": "Open gallery", "href": "../gallery/index.html", "kind": "primary" }
+      ]
+    },
+    {
+      "id": "omarchy-game-boy-hub",
+      "name": "Omarchy Game Boy Hub",
+      "categories": ["desktop-design"],
+      "status": "Public repo",
+      "statusTone": "accent",
+      "platform": "Linux desktop (Omarchy)",
+      "media": {
+        "type": "svg-schematic",
+        "label": "Omarchy bar plugin schematic",
+        "alt": "Schematic diagram of Omarchy Game Boy Hub showing a desktop bar trigger, GB/GBC/GBA library slots, and mGBA launcher"
+      },
+      "summary": "Native Omarchy bar plugin for launching and organizing GB, GBC, and GBA games, powered by mGBA. Built as a clean desktop utility with fast keyboard and bar access.",
+      "note": "Open-source plugin. User supplies permitted ROMs.",
+      "stack": ["Omarchy bar", "GB / GBC / GBA", "mGBA", "public repo"],
+      "links": [
+        { "label": "View on GitHub", "href": "https://github.com/CBURR1844/omarchy-game-boy-hub", "kind": "primary" }
+      ]
+    },
+    {
+      "id": "romeo-codename",
+      "name": "Romeo (codename)",
+      "categories": ["private-preview"],
+      "status": "Private preview",
+      "statusTone": "hot",
+      "platform": "Mobile app (early build)",
+      "media": {
+        "type": "svg-schematic",
+        "label": "Architecture preview",
+        "alt": "Architecture preview schematic for Romeo showing shared signals, timely nudges for date nights and small gestures, and local ideas"
+      },
+      "summary": "High-level preview of a private-repo couples app built to help partners stay thoughtful with timely nudges for date nights, small gestures, and local ideas.",
+      "note": "Early build in a private repository. Public name TBD.",
+      "stack": ["couples app", "timely nudges", "early build", "name TBD"],
+      "links": [
+        { "label": "Request beta updates", "href": "mailto:cramirez18444@gmail.com?subject=Romeo%20beta%20updates", "kind": "primary" }
+      ]
+    },
+    {
+      "id": "optimus-tunes-storefront",
+      "name": "Optimus Tunes (Storefront Architecture)",
+      "categories": ["web-storefront", "private-preview"],
+      "status": "Architecture preview",
+      "statusTone": "hot",
+      "platform": "Web storefront architecture",
+      "media": {
+        "type": "svg-schematic",
+        "label": "Storefront architecture schematic",
+        "alt": "Schematic diagram of the Optimus Tunes storefront architecture showing prompt-editable design tokens, Astro static pages, vehicle compatibility lookup, Square back office, Cloudflare Pages, and automated browser QA"
+      },
+      "summary": "High-level engineering preview of a custom Astro static storefront paired with Square back office and Cloudflare Pages, highlighting prompt-editable design tokens, vehicle compatibility lookup architecture, and automated browser QA.",
+      "note": "High-level public architecture preview only.",
+      "stack": ["Astro static", "Square back office", "Cloudflare Pages", "design tokens", "browser QA"],
+      "links": [
+        { "label": "Request walkthrough", "href": "mailto:cramirez18444@gmail.com?subject=Optimus%20Tunes%20architecture%20walkthrough", "kind": "primary" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en" data-theme="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lessons Learned Field Manual · ADHD</title>
+  <meta name="description" content="Seventeen real engineering, design, and AI-workflow lessons from building native apps, websites, and agent pipelines, turned into standing house rules by Cristopher Ramirez.">
+  <meta name="theme-color" content="#06070d">
+  <link rel="canonical" href="https://cburr1844.github.io/lessons/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ADHD · AI Driven Haptic Design">
+  <meta property="og:title" content="Lessons Learned Field Manual · ADHD">
+  <meta property="og:description" content="Seventeen hard-won engineering, design, and AI-workflow lessons turned into standing house rules.">
+  <meta property="og:url" content="https://cburr1844.github.io/lessons/">
+  <meta property="og:image" content="https://cburr1844.github.io/assets/og/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The ADHD wordmark over a glowing field of 0s and 1s">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../app.css">
+  <link rel="stylesheet" href="../hub.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="hero hub-hero">
+    <nav class="glass nav" aria-label="Primary">
+      <a class="mark" href="../index.html">adhd<span class="caret">_</span></a>
+      <div class="nav-links">
+        <a href="../creations/index.html">creations</a>
+        <a href="../skills/index.html">skills</a>
+        <a href="../snippets/index.html">snippets</a>
+        <a href="../lessons/index.html" aria-current="page">lessons</a>
+        <a href="../gallery/index.html">gallery</a>
+        <a href="../index.html#contact">contact</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">menu</button>
+    </nav>
+
+    <div class="hub-hero-body">
+      <div class="app-hero-copy">
+        <p class="prompt"><span class="ps1">~/adhd/lessons $</span> <span class="cmd-nowrap">cat ./field-manual.md<span class="cursor" aria-hidden="true"></span></span></p>
+        <h1 class="app-title">LESSONS<span class="sub">LEARNED · FIELD MANUAL</span></h1>
+        <p class="lede">Seventeen real mistakes from shipping native apps, storefronts, and AI agent pipelines, turned into the standing house rules I (Cristopher Ramirez) follow on every build.</p>
+        <p class="hub-meta-line" aria-label="Field manual summary">
+          <span><strong>17</strong> real lessons</span>
+          <span><strong>4</strong> disciplines</span>
+          <span>standing house rules</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="hub-main">
+    <section class="glass hub-controls" id="browse" data-hub-filter="lessons-list" data-item-noun="lessons" aria-label="Search and filter lessons">
+      <div class="hub-controls-top">
+        <label class="hub-search">
+          <span class="hub-search-label">search</span>
+          <input type="search" class="hub-search-input" placeholder="judges, mobile, voice..." autocomplete="off" spellcheck="false" aria-describedby="lessons-status">
+        </label>
+      </div>
+      <div class="hub-chip-row" role="group" aria-label="Filter lessons by category">
+        <button type="button" class="hub-chip" data-cat="" aria-pressed="true">All <span class="n">17</span></button>
+        <button type="button" class="hub-chip" data-cat="ai-judges" aria-pressed="false">AI Judges <span class="n">4</span></button>
+        <button type="button" class="hub-chip" data-cat="design-taste" aria-pressed="false">Design Taste <span class="n">5</span></button>
+        <button type="button" class="hub-chip" data-cat="shipping-ops" aria-pressed="false">Shipping &amp; Ops <span class="n">5</span></button>
+        <button type="button" class="hub-chip" data-cat="voice-workflow" aria-pressed="false">Voice &amp; Workflow <span class="n">3</span></button>
+      </div>
+      <p class="hub-status" id="lessons-status" aria-live="polite">
+        <span class="hub-status-text">showing 17 of 17 lessons</span>
+        <button type="button" class="hub-btn secondary hub-clear" hidden>clear filters</button>
+      </p>
+    </section>
+
+    <h2 class="section-title"><span class="hash">#</span> field manual</h2>
+
+    <section id="lessons-list" class="lessons-grid" aria-label="Lessons learned entries">
+      <article class="glass hub-card lesson-card" id="nine-judges-zero-votes" data-filter-item data-category="ai-judges" data-search="nine judges zero votes one winner ai judges critics daylight taste concept direction">
+        <div class="hub-card-head">
+          <h3>Nine judges, zero votes, one winner.</h3>
+          <span class="hub-badge">AI Judges</span>
+        </div>
+        <p class="card-copy">Nine AI critics ranked the Daylight layout dead last every single time during concept testing. After 97 minutes building their top pick, I looked at the options for two minutes and picked Daylight. Critics score against written specs; they do not predict human taste.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Use AI judges to find faults inside a chosen look. Let human eyes pick the aesthetic direction.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="never-tell-a-judge-old" data-filter-item data-category="ai-judges" data-search="never tell a judge which page is the old one ai judges blind bias labels scores comparison">
+        <div class="hub-card-head">
+          <h3>Never tell a judge which page is the old one.</h3>
+          <span class="hub-badge">AI Judges</span>
+        </div>
+        <p class="card-copy">Labeling one capture live and the other new handed the AI critic a script. It dunked on the older page by 8 points purely because the label said it was old.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Strip version labels and run every comparison blind, or the score does not count.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="judges-love-second" data-filter-item data-category="ai-judges" data-search="judges love whatever they see second ai judges order bias shuffle pairs scores">
+        <div class="hub-card-head">
+          <h3>Judges love whatever they see second.</h3>
+          <span class="hub-badge">AI Judges</span>
+        </div>
+        <p class="card-copy">Showing the exact same two pages in A-then-B order shifted critic scores by 5 to 7 points toward whichever version appeared last. Position bias masqueraded as a design upgrade.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Shuffle presentation order and compare reversed pairs across fresh critics before trusting any score gap.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="basic-is-a-full-sentence" data-filter-item data-category="design-taste" data-search="basic is a full sentence design taste themes mockups generic palette beige knife car show">
+        <div class="hub-card-head">
+          <h3>&ldquo;Basic&rdquo; is a full sentence.</h3>
+          <span class="hub-badge hot">Design Taste</span>
+        </div>
+        <p class="card-copy">Eight safe, templated theme mockups went straight into the bin. Generic grids and timid palettes fail the first glance test on a brand built to stand out.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Bring bold visual conviction on the first pass. Do not bring a beige knife to a car show.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="make-names-not-spreadsheet" data-filter-item data-category="design-taste" data-search="a grid of make names is an excel spreadsheet design taste badges emblems navigation">
+        <div class="hub-card-head">
+          <h3>A grid of make names is an Excel spreadsheet.</h3>
+          <span class="hub-badge hot">Design Taste</span>
+        </div>
+        <p class="card-copy">Plain text grids of vehicle makes looked like a parts ledger instead of a flagship storefront, even after asking for emblems four separate times.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Use crisp make badges sized to read at a glance, never raw text tables dressed up as navigation.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="page-should-not-breathe" data-filter-item data-category="design-taste" data-search="the page should not breathe design taste breathing animation motion slop reduced-motion">
+        <div class="hub-card-head">
+          <h3>The page should not breathe.</h3>
+          <span class="hub-badge hot">Design Taste</span>
+        </div>
+        <p class="card-copy">Pulsing cards, slow-fading glows, and ambient bobbing turned solid layouts into generic AI filler. Motion without intent distracts from the actual product.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Cut idle breathing animations completely. Reserve motion for direct interaction and honor reduced-motion settings.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="put-hard-copy-bans-in-writing" data-filter-item data-category="voice-workflow" data-search="put hard copy bans in writing voice workflow banned words cliches house rules writing">
+        <div class="hub-card-head">
+          <h3>Put hard copy bans in writing.</h3>
+          <span class="hub-badge">Voice &amp; Workflow</span>
+        </div>
+        <p class="card-copy">Left to their own defaults, AI writers keep reaching for the same tired cliches and off-brand buzzwords, even ironically after you tell them to stop in chat.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Put hard word bans in shared house rules and run an automated check on every draft before it ships.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="mirror-first" data-filter-item data-category="design-taste" data-search="mirror first design taste restyle baseline screenshots brand colors dark orange">
+        <div class="hub-card-head">
+          <h3>Mirror first.</h3>
+          <span class="hub-badge hot">Design Taste</span>
+        </div>
+        <p class="card-copy">An agent asked to refine an existing site wandered off and invented a dark orange redesign from scratch. Nobody asked for a restyle.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Capture and mirror the live brand faithfully first, then change only the requested piece one step at a time.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="skill-md-48kb-ceiling" data-filter-item data-category="shipping-ops" data-search="a skill md over 48 kb gets bounced at the door shipping ops size limit kit templates pre-commit">
+        <div class="hub-card-head">
+          <h3>A SKILL.md over 48 KB gets bounced at the door.</h3>
+          <span class="hub-badge warm">Shipping &amp; Ops</span>
+        </div>
+        <p class="card-copy">Reverse Sear v10 grew to 56 KB and was rejected on upload because hosted agent platforms enforce a strict 48 KB limit per skill file.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Keep core skill guides lean, move heavy judge templates into companion kit folders, and enforce the 48 KB cap in pre-commit checks.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="square-eats-your-headings" data-filter-item data-category="shipping-ops" data-search="square eats your headings shipping ops h2 html sanitizer storefront strong">
+        <div class="hub-card-head">
+          <h3>Square eats your headings.</h3>
+          <span class="hub-badge warm">Shipping &amp; Ops</span>
+        </div>
+        <p class="card-copy">Product descriptions written with standard <code>&lt;h2&gt;</code> tags came back stripped empty inside the Square storefront app because its HTML sanitizer drops heading elements.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Stick to Square&apos;s allowed inline markup and format item subheadings with <code>&lt;p&gt;&lt;strong&gt;</code> instead.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="probably-works-not-fitment" data-filter-item data-category="shipping-ops" data-search="probably works is not a fitment shipping ops compatibility caveat hardware verification">
+        <div class="hub-card-head">
+          <h3>&ldquo;Probably works&rdquo; is not a fitment.</h3>
+          <span class="hub-badge warm">Shipping &amp; Ops</span>
+        </div>
+        <p class="card-copy">Treating a footnoted maybe on a hardware compatibility sheet as a green light leads straight to broken installs and bad customer experiences.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Any caveat or footnote on the compatibility sheet is an automatic no. Never list or ship an unverified fitment.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="never-click-reset-dns" data-filter-item data-category="shipping-ops" data-search="never click reset dns records shipping ops email mx spf dkim dmarc domain">
+        <div class="hub-card-head">
+          <h3>Never click &ldquo;Reset DNS records&rdquo;.</h3>
+          <span class="hub-badge warm">Shipping &amp; Ops</span>
+        </div>
+        <p class="card-copy">A single hasty DNS reset wipes MX, SPF, DKIM, and DMARC records and silently kills incoming and outgoing business email.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Back up and preserve every mail verification record before touching domain settings, and never use one-click DNS resets on a live domain.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="text-lock-in-approves-wrong-brief" data-filter-item data-category="voice-workflow" data-search="a text lock in approves the wrong brief just fine voice workflow preview screenshot prototype show dont describe">
+        <div class="hub-card-head">
+          <h3>A text &ldquo;Lock in&rdquo; approves the wrong brief just fine.</h3>
+          <span class="hub-badge">Voice &amp; Workflow</span>
+        </div>
+        <p class="card-copy">Written briefs earned fast text approvals even when the mental pictures did not match. One actual screenshot immediately changed the direction.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Show a real preview, sketch, or clickable prototype before investing hours in the full build.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="reddit-blocks-every-robot" data-filter-item data-category="shipping-ops" data-search="reddit blocks every robot we own shipping ops crawler robots research blocked scrape">
+        <div class="hub-card-head">
+          <h3>Reddit blocks every robot we own.</h3>
+          <span class="hub-badge warm">Shipping &amp; Ops</span>
+        </div>
+        <p class="card-copy">Automated fetch tools burned time retrying blocked Reddit threads instead of moving the actual research forward.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Stop fighting bot walls after the first rejection. Ask the human to paste the thread text and keep going.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="voice-to-text-is-a-puzzle" data-filter-item data-category="voice-workflow" data-search="voice to text is a puzzle not a typo voice workflow dictation transcription intent prompts astro">
+        <div class="hub-card-head">
+          <h3>Voice-to-text is a puzzle, not a typo.</h3>
+          <span class="hub-badge">Voice &amp; Workflow</span>
+        </div>
+        <p class="card-copy">Taking dictated prompts literally sent agents chasing nonexistent tools, like searching for &ldquo;Astro 6.2&rdquo; when the spoken request meant an image generation model.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Read dictated instructions for intent in context first, and only ask to clarify when a misheard word changes what gets built.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="site-changed-clothes-photos-missed-memo" data-filter-item data-category="design-taste" data-search="the site changed clothes the photos did not get the memo design taste theme palette assets pipeline daylight">
+        <div class="hub-card-head">
+          <h3>The site changed clothes; the photos did not get the memo.</h3>
+          <span class="hub-badge hot">Design Taste</span>
+        </div>
+        <p class="card-copy">A bright new storefront theme went live, but the image workflow still asked for the old dark-teal backdrop. Fourteen new product photos arrived dressed for last week&apos;s palette.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Update photo prompts and asset pipeline instructions on the exact same day the site theme ships.</p>
+      </article>
+
+      <article class="glass hub-card lesson-card" id="folder-name-testified" data-filter-item data-category="ai-judges" data-search="the folder name testified ai judges paths folders blind leak screenshots">
+        <div class="hub-card-head">
+          <h3>The folder name testified.</h3>
+          <span class="hub-badge">AI Judges</span>
+        </div>
+        <p class="card-copy">Renaming screenshots to neutral letters meant nothing when the critic opened <code>round-2/new/A.jpg</code> and read the version straight out of the directory path.</p>
+        <p class="lesson-rule"><strong>Rule now:</strong> Copy stills into neutral, identically named folders so neither filenames nor parent paths leak which build is which.</p>
+      </article>
+    </section>
+
+    <p id="lessons-list-empty" class="glass empty-state" hidden>No lessons match that filter. Clear the search or switch back to All to view all 17 entries.</p>
+
+    <section class="glass yt-cta" aria-labelledby="next-steps-heading">
+      <h2 id="next-steps-heading"><span class="hash">#</span> put the rules to work</h2>
+      <p>Every lesson on this page feeds straight into the visual workflows and reusable templates across the ADHD hub. Inspect the structured JSON dataset or jump into the storyboards and snippets built from these rules.</p>
+      <div class="card-actions">
+        <a class="hub-btn" href="../skills/index.html">explore skills &amp; storyboards <span aria-hidden="true">&rarr;</span></a>
+        <a class="hub-btn secondary" href="../snippets/index.html">browse snippets <span aria-hidden="true">&rarr;</span></a>
+        <a class="hub-btn secondary" href="lessons-data.json">lessons-data.json <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="site-menu" class="menu-dialog" aria-label="Site navigation">
+    <div class="menu-head">
+      <span class="menu-title">adhd<span class="caret">_</span> navigation</span>
+      <button type="button" class="menu-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><a href="../index.html"><span>home</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../creations/index.html"><span>creations</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../skills/index.html"><span>skills &amp; storyboards</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../snippets/index.html"><span>snippets</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../lessons/index.html" aria-current="page"><span>lessons learned</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../gallery/index.html"><span>design gallery</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="../index.html#contact"><span>contact</span><span class="m-arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </dialog>
+
+  <footer><span class="ps1">$</span> echo "© 2026 ADHD · AI Driven Haptic Design" <span class="sep">·</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></footer>
+
+  <script src="../adhd.js"></script>
+  <script src="../hub.js"></script>
+</body>
+</html>
