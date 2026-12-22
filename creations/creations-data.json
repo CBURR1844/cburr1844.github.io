@@ -91,9 +91,9 @@
         "height": 374,
         "alt": "AI-generated concept landing page in Ukiyo-e Drift woodblock style from the Design Inspiration Gallery"
       },
-      "summary": "152 AI-generated design explorations across 35 visual styles, from ukiyo-e and Bauhaus to Art Nouveau and Brutalism. Hover or tap any concept and the entire page recolors live to its sampled palette.",
+      "summary": "151 AI-generated design explorations across 35 visual styles, from ukiyo-e and Bauhaus to Art Nouveau and Brutalism. Hover or tap any concept and the entire page recolors live to its sampled palette.",
       "note": "AI-generated concept explorations, not real products.",
-      "stack": ["152 explorations", "35 styles", "live palette recoloring", "static web"],
+      "stack": ["151 explorations", "35 styles", "live palette recoloring", "static web"],
       "links": [
         { "label": "Open gallery", "href": "../gallery/index.html", "kind": "primary" }
       ]
