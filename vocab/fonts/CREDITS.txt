@@ -1,0 +1,19 @@
+TYPEFACES
+
+The pages use two typefaces, kept in this folder with their licenses:
+Rubik
+Atkinson Hyperlegible Next
+
+The letter shapes in the pictures are cut from the typefaces below.
+Thank you to the people who drew them and share them with an open license.
+All of them are at https://fonts.google.com
+
+SIL Open Font License:
+Bangers, Bodoni Moda, Cabin, Caveat, Chonburi, EB Garamond, Gelasio, Graduate,
+Great Vibes, Inter, JetBrains Mono, Jost, Kaushan Script, Libre Baskerville,
+Libre Franklin, Limelight, Modak, Monoton, Nunito, Orbitron, Oswald, Pacifico,
+Press Start 2P, Rokkitt, Rubik, Rye, Sedgwick Ave Display, Shrikhand,
+Source Serif 4, Stardos Stencil, Unbounded, Uncial Antiqua, UnifrakturCook
+
+Apache License 2.0:
+Permanent Marker, Smokum, Special Elite

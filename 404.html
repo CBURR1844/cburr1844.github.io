@@ -25,6 +25,26 @@
     }
     .lost .prompt { color: var(--text3); }
     .lost .ways { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 0; padding: 0; list-style: none; }
+
+    /* inside the dictionary */
+    @font-face { font-family: Rubik; src: url(/vocab/fonts/Rubik.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
+    @font-face { font-family: "Atkinson Hyperlegible Next"; src: url(/vocab/fonts/AtkinsonHyperlegibleNext.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+    .in-vocab body > :not(.no-word) { display: none !important; }
+    .no-word[hidden] { display: none; }
+    .no-word { display: block; box-sizing: border-box; width: 100%; max-width: none; margin: 0; min-height: 100vh; min-height: 100dvh; padding: 16px max(clamp(20px, 4.4vw, 64px), calc(50vw - 620px)) 60px; background: linear-gradient(#bfeaf0, #eefbf1 70%); color: #0b2440; font: 400 21px/1.5 "Atkinson Hyperlegible Next", system-ui, sans-serif; }
+    .no-word :focus-visible { outline: 4px solid #0b2440; outline-offset: 3px; border-radius: 14px; }
+    .nw-mark { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font: 800 21px/1 Rubik, system-ui, sans-serif; letter-spacing: -.025em; color: inherit; text-decoration: none; }
+    .nw-mark img { width: 50px; height: auto; }
+    .nw-in { max-width: 760px; margin-top: clamp(48px, 13vh, 130px); }
+    .no-word h1 { margin: 0; font: 800 clamp(44px, 8vw, 88px)/.95 Rubik, system-ui, sans-serif; letter-spacing: -.045em; color: inherit; text-wrap: balance; }
+    .no-word p { margin: 22px 0 26px; }
+    .no-word form { display: flex; gap: 8px; padding: 9px; border-radius: 40px; background: #fff; }
+    .no-word form:focus-within { box-shadow: 0 0 0 5px #ffd23f; }
+    .no-word input { flex: 1; min-width: 0; height: 58px; padding: 0 12px 0 24px; border: 0; background: none; color: inherit; font: inherit; outline: none; }
+    .no-word button { height: 58px; padding: 0 26px; border: 0; border-radius: 29px; background: #0b2440; color: #fff; font: 700 19px/1 Rubik, system-ui, sans-serif; cursor: pointer; }
+    .no-word ul { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 30px 0 0; padding: 0; list-style: none; }
+    .no-word li a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    .nw-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   </style>
 </head>
 <body>
@@ -54,6 +74,7 @@
         <li><a href="/snippets/"><span class="ps1">$</span> open snippets</a></li>
         <li><a href="/lessons/"><span class="ps1">$</span> open lessons</a></li>
         <li><a href="/gallery/"><span class="ps1">$</span> open gallery</a></li>
+        <li><a href="/vocab/"><span class="ps1">$</span> open what's that called</a></li>
       </ul>
     </div>
   </header>
@@ -75,14 +96,33 @@
 
   <footer><span class="ps1">$</span> echo "© 2026 ADHD · AI Driven Haptic Design" <span class="sep">·</span> <a href="mailto:cramirez18444@gmail.com">cramirez18444@gmail.com</a></footer>
 
+  <!-- A wrong address inside the picture dictionary: its own look, and its search with the words from the address. -->
+  <main class="no-word" hidden>
+    <a class="nw-mark" href="/vocab/"><img src="/vocab/duck.svg" alt="" width="320" height="270"><span>What&rsquo;s that called?</span></a>
+    <div class="nw-in">
+      <h1>That word is not here.</h1>
+      <p>The address may have a slip in it. Look for it here:</p>
+      <form action="/vocab/" method="get" role="search"><label class="nw-sr" for="find-q">Describe it in your own words</label><input id="find-q" name="q" type="search" autocomplete="off"><button>Name it</button></form>
+      <ul><li><a href="/vocab/">Start page</a></li><li><a href="/vocab/all/">All words, A to Z</a></li><li><a href="/vocab/#look">Browse by topic</a></li><li><a href="/">More from adhd_</a></li></ul>
+    </div>
+  </main>
+
   <script>
     // Echo the missing path in the prompt (text only, never parsed as HTML).
     (function () {
       var p = location.pathname;
       if (p && p !== "/" && !/404\.html$/.test(p)) document.getElementById("path").textContent = "." + p;
+      // A wrong address inside the picture dictionary: offer its search, with the words from the address.
+      if (/^\/vocab\//.test(p)) {
+        var word = p.replace(/^\/vocab\/(shelf\/)?|\/.*$/g, ""); try { word = decodeURIComponent(word); } catch (e) { word = ""; }
+        document.getElementById("find-q").value = word.replace(/[-_]+/g, " ").replace(/\.html?$/, "").trim().slice(0, 80);
+        document.title = "That word is not here. What\u2019s that called?"; document.documentElement.className += " in-vocab"; document.querySelector(".no-word").hidden = false;
+      }
     })();
   </script>
-  <script src="/adhd.js"></script>
-  <script src="/hub.js"></script>
+  <script>
+    // The dictionary has its own look, so the effects of the other pages stay out of it: they would swallow taps on its search box.
+    if (document.documentElement.className.indexOf("in-vocab") < 0) document.write('<script src="/adhd.js"><\/script><script src="/hub.js"><\/script>');
+  </script>
 </body>
 </html>

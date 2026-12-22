@@ -1,0 +1,24 @@
+# Copy this file to .github/workflows/check-words.yml. It checks the library, and every new word in
+# vocab-agent/drafts/, on each pull request that changes the vocab or vocab-agent folder.
+name: Check the words
+on:
+  pull_request:
+    paths: ["vocab/**", "vocab-agent/**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node vocab-agent/vocab.mjs check
+      - run: node --test vocab-agent/test.mjs
+      - name: Check new words
+        run: |
+          for f in vocab-agent/drafts/*.json; do
+            [ -e "$f" ] || continue
+            node vocab-agent/vocab.mjs add "$f" || exit 1
+          done

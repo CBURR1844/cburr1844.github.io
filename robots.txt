@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://cburr1844.github.io/sitemap.xml
+Sitemap: https://cburr1844.github.io/vocab/sitemap.xml
